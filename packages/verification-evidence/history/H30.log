@@ -1,0 +1,7 @@
+Collision              E0=4.721753938 rel_drift=1.747e-11 q_late=[0.773619,1.140305] R_late_mean=1.312784 reversal_error=1.3886564936404565e-09
+A alone                E0=2.360876969 rel_drift=1.756e-11 q_late=[-1.000000,-1.000000] R_late_mean=1.000000 reversal_error=None
+B alone                E0=2.360876969 rel_drift=1.756e-11 q_late=[-1.000000,-1.000000] R_late_mean=1.000000 reversal_error=None
+Weak collision         E0=0.424957854 rel_drift=1.756e-11 q_late=[-1.008483,-0.992617] R_late_mean=0.999516 reversal_error=None
+No geometry coupling   E0=4.721753938 rel_drift=1.747e-11 q_late=[0.759688,1.116330] R_late_mean=1.000000 reversal_error=None
+No memory bath         E0=4.721753938 rel_drift=1.829e-11 q_late=[-1.746766,1.748740] R_late_mean=1.103101 reversal_error=None
+Delayed equal-energy control q_end=-1.000001244, R_end=0.999999991

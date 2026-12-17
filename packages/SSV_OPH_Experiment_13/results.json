@@ -1,0 +1,156 @@
+{
+  "main": {
+    "transverse_added_mass": 0.0009170218829068224,
+    "length": 80.0,
+    "k_cutoff": 2.8,
+    "step": 0.025,
+    "straight": {
+      "midpoint_force": 0.0,
+      "midpoint_acceleration": 0.0,
+      "force_ratio": null,
+      "max_force": 0.0,
+      "impulse_balance_error": 0.0,
+      "work_balance_error": 0.0
+    },
+    "prior_then_coast": {
+      "midpoint_force": -1.2285089865844353e-05,
+      "midpoint_acceleration": 0.0,
+      "force_ratio": null,
+      "max_force": 4.696179160105926e-05,
+      "impulse_balance_error": 1.4983841275579803e-11,
+      "work_balance_error": 3.408646698067871e-11
+    },
+    "turn": {
+      "midpoint_force": -1.4121174859667614e-05,
+      "midpoint_acceleration": 0.015749999999999997,
+      "force_ratio": 0.9777111620613833,
+      "max_force": 2.439130189422067e-05,
+      "impulse_balance_error": 2.7482669334552834e-09,
+      "work_balance_error": 8.059847794123572e-13
+    },
+    "prior_turn": {
+      "midpoint_force": -2.6471816891927787e-05,
+      "midpoint_acceleration": 0.015749999999999997,
+      "force_ratio": 1.8328355191752141,
+      "max_force": 6.446955938381142e-05,
+      "impulse_balance_error": 2.749580525440374e-09,
+      "work_balance_error": 6.725788353024938e-11
+    },
+    "slow16": {
+      "midpoint_force": -4.434758384585037e-06,
+      "midpoint_acceleration": 0.004921875,
+      "force_ratio": 0.982561367136821,
+      "max_force": 4.46689108957935e-06,
+      "impulse_balance_error": 2.735876565872616e-09,
+      "work_balance_error": 2.9243515437257844e-13
+    },
+    "slow32": {
+      "midpoint_force": -2.2963769765918097e-06,
+      "midpoint_acceleration": 0.0024609375,
+      "force_ratio": 1.0175667334772711,
+      "max_force": 2.29938784848728e-06,
+      "impulse_balance_error": 2.7345141012131774e-09,
+      "work_balance_error": 7.533180802526881e-15
+    },
+    "slow64": {
+      "midpoint_force": -1.1308470861726829e-06,
+      "midpoint_acceleration": 0.00123046875,
+      "force_ratio": 1.0021981471412138,
+      "max_force": 1.1308543589423295e-06,
+      "impulse_balance_error": 2.7339663279323667e-09,
+      "work_balance_error": 2.2279107669803692e-17
+    },
+    "comparison": {
+      "max_matched_kinematic_discrepancy": 1.1102230246251565e-15,
+      "signed_midpoint_difference": -1.2350642032260173e-05,
+      "midpoint_force_change_fraction": -0.8746185891044822,
+      "largest_positive_fy_after_turn": 2.0541493969948027e-05,
+      "positive_fy_time": 6.525,
+      "fy_at_8": -1.2585767809318148e-06
+    },
+    "residual_control": {
+      "residual_force_on_common_normal": -1.2345907433477299e-05,
+      "raw_difference": -1.2350642032260173e-05,
+      "turn_specific_difference": -4.734598782874086e-09,
+      "residual_fraction": 0.9996166516064099,
+      "fractional_change_in_turn_response": 0.00033528363113729826
+    }
+  },
+  "refined": {
+    "transverse_added_mass": 0.0009170218829068394,
+    "length": 120.0,
+    "k_cutoff": 3.4,
+    "step": 0.0125,
+    "straight": {
+      "midpoint_force": 0.0,
+      "midpoint_acceleration": 0.0,
+      "force_ratio": null,
+      "max_force": 0.0,
+      "impulse_balance_error": 0.0,
+      "work_balance_error": 0.0
+    },
+    "prior_then_coast": {
+      "midpoint_force": -1.2285539482201447e-05,
+      "midpoint_acceleration": 0.0,
+      "force_ratio": null,
+      "max_force": 4.6963075561463144e-05,
+      "impulse_balance_error": 3.746023310128828e-12,
+      "work_balance_error": 8.521949674593029e-12
+    },
+    "turn": {
+      "midpoint_force": -1.4121948539234765e-05,
+      "midpoint_acceleration": 0.015749999999999997,
+      "force_ratio": 0.9777647294986486,
+      "max_force": 2.439342047644571e-05,
+      "impulse_balance_error": 6.870595421388309e-10,
+      "work_balance_error": 2.0155293250802818e-13
+    },
+    "prior_turn": {
+      "midpoint_force": -2.6473042861432616e-05,
+      "midpoint_acceleration": 0.015749999999999997,
+      "force_ratio": 1.8329204019190828,
+      "max_force": 6.447151576585086e-05,
+      "impulse_balance_error": 6.873883967474096e-10,
+      "work_balance_error": 1.681517710199959e-11
+    },
+    "slow16": {
+      "midpoint_force": -4.434998395522535e-06,
+      "midpoint_acceleration": 0.004921875,
+      "force_ratio": 0.9826145437598393,
+      "max_force": 4.467125524718545e-06,
+      "impulse_balance_error": 6.839615191703174e-10,
+      "work_balance_error": 7.310855761205754e-14
+    },
+    "slow32": {
+      "midpoint_force": -2.2964987724732197e-06,
+      "midpoint_acceleration": 0.0024609375,
+      "force_ratio": 1.0176207034649594,
+      "max_force": 2.2995096312636785e-06,
+      "impulse_balance_error": 6.836208897481732e-10,
+      "work_balance_error": 1.883850327331069e-15
+    },
+    "slow64": {
+      "midpoint_force": -1.1309075366041834e-06,
+      "midpoint_acceleration": 0.00123046875,
+      "force_ratio": 1.0022517205298385,
+      "max_force": 1.1309149641066788e-06,
+      "impulse_balance_error": 6.834839446462037e-10,
+      "work_balance_error": 6.334980092030226e-18
+    },
+    "comparison": {
+      "max_matched_kinematic_discrepancy": 4.6629367034256575e-15,
+      "signed_midpoint_difference": -1.2351094322197851e-05,
+      "midpoint_force_change_fraction": -0.8746027000369687,
+      "largest_positive_fy_after_turn": 2.0542025939963503e-05,
+      "positive_fy_time": 6.525,
+      "fy_at_8": -1.2586615665999099e-06
+    },
+    "residual_control": {
+      "residual_force_on_common_normal": -1.2346359423445544e-05,
+      "raw_difference": -1.2351094322197851e-05,
+      "turn_specific_difference": -4.734898752307873e-09,
+      "residual_fraction": 0.9996166413575356,
+      "fractional_change_in_turn_response": 0.00033528650378189566
+    }
+  }
+}

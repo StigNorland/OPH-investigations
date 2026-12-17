@@ -1,0 +1,1371 @@
+{
+  "stages": [
+    {
+      "stage": "DEV-01",
+      "status": "PASS",
+      "checks": [
+        {
+          "name": "profile derivative jump equals source",
+          "passed": true
+        },
+        {
+          "name": "dressing kinetic integral",
+          "passed": true
+        }
+      ],
+      "mass": 0.4364669421487604
+    },
+    {
+      "stage": "DEV-02",
+      "status": "PASS",
+      "checks": [
+        {
+          "name": "acceleration correction solves elliptic equation",
+          "passed": true
+        },
+        {
+          "name": "reaction derivative coefficient",
+          "passed": true
+        },
+        {
+          "name": "retarded low-frequency coefficient",
+          "passed": true
+        },
+        {
+          "name": "interaction energy makes total dressing negative",
+          "passed": true
+        }
+      ],
+      "field_energy": 0.24999999999999997,
+      "total_dressing": -0.25
+    },
+    {
+      "stage": "DEV-03",
+      "status": "PASS",
+      "checks": [
+        {
+          "name": "kink energy",
+          "passed": true
+        },
+        {
+          "name": "collective inertia",
+          "passed": true
+        },
+        {
+          "name": "boosted energy",
+          "passed": true
+        }
+      ],
+      "E0": 0.942809041582063,
+      "boosted_energy": 1.1785113019775788
+    },
+    {
+      "stage": "DEV-04",
+      "status": "PASS",
+      "checks": [
+        {
+          "name": "force projection",
+          "passed": true
+        },
+        {
+          "name": "shape forcing overlap",
+          "passed": true
+        },
+        {
+          "name": "shape eigenfrequency",
+          "passed": true
+        }
+      ],
+      "projected_force": 0.26666666666666666,
+      "shape_force": -0.03534291735288515
+    },
+    {
+      "stage": "DEV-05",
+      "status": "PASS",
+      "checks": [
+        {
+          "name": "universal lapse energy derivative",
+          "passed": true
+        },
+        {
+          "name": "lapse-only deflection half tensor",
+          "passed": true
+        }
+      ],
+      "deflection_scalar": 2.0,
+      "deflection_tensor": 4.0
+    },
+    {
+      "stage": "DEV-06",
+      "status": "PASS",
+      "checks": [
+        {
+          "name": "trace reversal equal temporal spatial response",
+          "passed": true
+        },
+        {
+          "name": "closure deflection ratios",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "stage": "DEV-07",
+      "status": "PASS",
+      "checks": [
+        {
+          "name": "nearest-neighbor spectrum",
+          "passed": true
+        },
+        {
+          "name": "hexagonal deficit derivative",
+          "passed": true
+        }
+      ],
+      "deficit_slope": 6.9282024295347355
+    },
+    {
+      "stage": "DEV-08",
+      "status": "PASS",
+      "checks": [
+        {
+          "name": "Fourier determinant",
+          "passed": true
+        },
+        {
+          "name": "Yukawa radial equations off source",
+          "passed": true
+        },
+        {
+          "name": "asymptotic ratio free lambda",
+          "passed": true
+        }
+      ],
+      "screening_length": 1.4787119128764732
+    },
+    {
+      "stage": "DEV-09",
+      "status": "PASS",
+      "checks": [
+        {
+          "name": "conserved gauge operator coefficient nullspace",
+          "passed": true
+        },
+        {
+          "name": "unique ratio within ansatz",
+          "passed": true
+        }
+      ],
+      "nullspace": "one dimensional, proportional to (1,-1,1,1,-1)"
+    },
+    {
+      "stage": "DEV-10",
+      "status": "PASS",
+      "checks": [
+        {
+          "name": "four independent embedding shifts",
+          "passed": true
+        },
+        {
+          "name": "flat deficits",
+          "passed": true
+        },
+        {
+          "name": "curvature derivative kills embedding directions",
+          "passed": true
+        },
+        {
+          "name": "single curvature-sensitive direction",
+          "passed": true
+        },
+        {
+          "name": "curvature squared dynamics has quartic stiffness",
+          "passed": true
+        }
+      ],
+      "max_DG": 2.3092645792504433e-09,
+      "singular_values": [
+        53.03300859574945,
+        1.9207845902087635e-09,
+        1.2212015452638001e-09,
+        1.0572853031074937e-09,
+        5.971935353134487e-10
+      ]
+    },
+    {
+      "stage": "DEV-11",
+      "status": "PASS",
+      "checks": [
+        {
+          "name": "flat inhomogeneous closure alpha=1/2",
+          "passed": true
+        },
+        {
+          "name": "flat inhomogeneous closure alpha=2/5",
+          "passed": true
+        },
+        {
+          "name": "alpha coefficient selects one half",
+          "passed": true
+        }
+      ],
+      "boundary": "Flat periodic inhomogeneous diagnostic of conditional closure; not a full nonlinear ADM proof."
+    },
+    {
+      "stage": "DEV-12",
+      "status": "PASS",
+      "checks": [
+        {
+          "name": "linear coordinate equal sum",
+          "passed": true
+        },
+        {
+          "name": "finite curvature mismatch survives",
+          "passed": true
+        },
+        {
+          "name": "printed exact deficits",
+          "passed": true
+        }
+      ],
+      "deficits": [
+        0.1487436236077997,
+        0.14883969342664471
+      ],
+      "difference": -9.606981884502375e-05
+    },
+    {
+      "stage": "DEV-13",
+      "status": "PASS",
+      "checks": [
+        {
+          "name": "canonical bracket proportional constraint",
+          "passed": true
+        },
+        {
+          "name": "non-proportional rate bracket printed value",
+          "passed": true
+        }
+      ],
+      "sample": 0.001147842056932966
+    },
+    {
+      "stage": "SCREEN-01",
+      "status": "PASS",
+      "checks": [
+        {
+          "name": "oscillator squared frequencies",
+          "passed": true
+        },
+        {
+          "name": "step first passage",
+          "passed": true
+        },
+        {
+          "name": "doublewell first passage",
+          "passed": true
+        },
+        {
+          "name": "conservative added inertia positive",
+          "passed": true
+        }
+      ],
+      "switch_time": 1.5611623820541656
+    },
+    {
+      "stage": "SCREEN-02",
+      "status": "PASS",
+      "checks": [
+        {
+          "name": "stationary chain",
+          "passed": true
+        },
+        {
+          "name": "printed equilibrium",
+          "passed": true
+        },
+        {
+          "name": "printed stored energy",
+          "passed": true
+        },
+        {
+          "name": "positive Hessian",
+          "passed": true
+        },
+        {
+          "name": "controlled write retained through 120",
+          "passed": true
+        },
+        {
+          "name": "printed postwrite energy",
+          "passed": true
+        },
+        {
+          "name": "postwrite energy conservation",
+          "passed": true
+        }
+      ],
+      "energy": 0.18495530172816674,
+      "minimum_hessian": 1.4650530160573314,
+      "write_durations": [
+        2.396395457804381,
+        1.782292509970899
+      ],
+      "postwrite_energy": 0.18564397974668456,
+      "center_range": [
+        0.874881628812491,
+        0.9060022251293179
+      ]
+    },
+    {
+      "stage": "SCREEN-03",
+      "status": "PASS",
+      "checks": [
+        {
+          "name": "switched radial deficits",
+          "passed": true
+        },
+        {
+          "name": "flat shifted control",
+          "passed": true
+        },
+        {
+          "name": "printed dynamic interval sequence",
+          "passed": true
+        }
+      ],
+      "deficits": [
+        0.038149485277413575,
+        0.038149485277413575,
+        0.03814948527741269,
+        0.038149485277413575,
+        0.08595300010340523,
+        0.08595300010340523,
+        0.08595300010340523,
+        0.08595300010340523,
+        0.08595300010340612,
+        0.08595300010340523
+      ],
+      "intervals": [
+        7.936293462576651e-07,
+        1.2397850355405738e-05,
+        6.032201778233617e-05,
+        0.00018041434069812577,
+        0.00041057171184795876
+      ]
+    },
+    {
+      "stage": "SCREEN-04",
+      "status": "PASS",
+      "checks": [
+        {
+          "name": "Poisson site (0, 0, 0)",
+          "passed": true
+        },
+        {
+          "name": "Poisson site (0, 0, 1)",
+          "passed": true
+        },
+        {
+          "name": "Poisson site (0, 0, 2)",
+          "passed": true
+        },
+        {
+          "name": "Poisson site (0, 1, 0)",
+          "passed": true
+        },
+        {
+          "name": "Poisson site (0, 1, 1)",
+          "passed": true
+        },
+        {
+          "name": "Poisson site (0, 1, 2)",
+          "passed": true
+        },
+        {
+          "name": "Poisson site (0, 2, 0)",
+          "passed": true
+        },
+        {
+          "name": "Poisson site (0, 2, 1)",
+          "passed": true
+        },
+        {
+          "name": "Poisson site (0, 2, 2)",
+          "passed": true
+        },
+        {
+          "name": "Poisson site (1, 0, 0)",
+          "passed": true
+        },
+        {
+          "name": "Poisson site (1, 0, 1)",
+          "passed": true
+        },
+        {
+          "name": "Poisson site (1, 0, 2)",
+          "passed": true
+        },
+        {
+          "name": "Poisson site (1, 1, 0)",
+          "passed": true
+        },
+        {
+          "name": "Poisson site (1, 1, 1)",
+          "passed": true
+        },
+        {
+          "name": "Poisson site (1, 1, 2)",
+          "passed": true
+        },
+        {
+          "name": "Poisson site (1, 2, 0)",
+          "passed": true
+        },
+        {
+          "name": "Poisson site (1, 2, 1)",
+          "passed": true
+        },
+        {
+          "name": "Poisson site (1, 2, 2)",
+          "passed": true
+        },
+        {
+          "name": "Poisson site (2, 0, 0)",
+          "passed": true
+        },
+        {
+          "name": "Poisson site (2, 0, 1)",
+          "passed": true
+        },
+        {
+          "name": "Poisson site (2, 0, 2)",
+          "passed": true
+        },
+        {
+          "name": "Poisson site (2, 1, 0)",
+          "passed": true
+        },
+        {
+          "name": "Poisson site (2, 1, 1)",
+          "passed": true
+        },
+        {
+          "name": "Poisson site (2, 1, 2)",
+          "passed": true
+        },
+        {
+          "name": "Poisson site (2, 2, 0)",
+          "passed": true
+        },
+        {
+          "name": "Poisson site (2, 2, 1)",
+          "passed": true
+        },
+        {
+          "name": "Poisson site (2, 2, 2)",
+          "passed": true
+        },
+        {
+          "name": "unrestricted uniform energy runaway sample",
+          "passed": true
+        },
+        {
+          "name": "full reciprocal zero mode unstable",
+          "passed": true
+        }
+      ],
+      "poisson_center": 0.2156862745098039,
+      "full_zero_eigenvalues": [
+        -0.4142135623730951,
+        2.414213562373095
+      ],
+      "boundary": "Independent fixed-source coefficients and instability checks; #154 working record not rewritten."
+    },
+    {
+      "stage": "SCREEN-05",
+      "status": "PASS",
+      "checks": [
+        {
+          "name": "gradient energy gauge directions absent",
+          "passed": true
+        },
+        {
+          "name": "TT restriction energy positive",
+          "passed": true
+        },
+        {
+          "name": "constraint preservation alpha",
+          "passed": true
+        },
+        {
+          "name": "printed long-wave lattice frequency",
+          "passed": true
+        },
+        {
+          "name": "centered derivative Nyquist artifact",
+          "passed": true
+        }
+      ],
+      "longest_frequency": 0.0980171403295606
+    },
+    {
+      "stage": "SCREEN-06",
+      "status": "PASS",
+      "checks": [
+        {
+          "name": "exact local energy/work balance",
+          "passed": true
+        },
+        {
+          "name": "closed global work balance",
+          "passed": true
+        },
+        {
+          "name": "mutation reversed current detected",
+          "passed": true
+        }
+      ],
+      "max_balance_error": 8.881784197001252e-16
+    },
+    {
+      "stage": "SCREEN-07",
+      "status": "PASS",
+      "checks": [
+        {
+          "name": "exact flat realizability invariant",
+          "passed": true
+        },
+        {
+          "name": "printed switched invariant",
+          "passed": true
+        },
+        {
+          "name": "original coupling symmetry failure",
+          "passed": true
+        }
+      ],
+      "invariant": 0.0019000000000002626,
+      "variation": -0.004000000000117191
+    },
+    {
+      "stage": "SCREEN-08",
+      "status": "PASS",
+      "checks": [
+        {
+          "name": "exact loop gradient complex",
+          "passed": true
+        },
+        {
+          "name": "three loop combinations and three gauge gradients",
+          "passed": true
+        },
+        {
+          "name": "completed correlated write",
+          "passed": true
+        },
+        {
+          "name": "Gauss preservation",
+          "passed": true
+        },
+        {
+          "name": "printed max transient energy",
+          "passed": true
+        },
+        {
+          "name": "gapped loop physical Hessian",
+          "passed": true
+        }
+      ],
+      "final_loop": [
+        -0.9999999999976137,
+        -0.9999999999976135,
+        1.0000000000000009,
+        1.0000000000000007
+      ],
+      "energy_max": 0.554931640625,
+      "end_energy": 1.2592357142864074e-23
+    },
+    {
+      "stage": "SCREEN-09",
+      "status": "PASS",
+      "checks": [
+        {
+          "name": "noncommuting loop nonzero holonomy",
+          "passed": true
+        },
+        {
+          "name": "printed first passage",
+          "passed": true
+        },
+        {
+          "name": "barrier height",
+          "passed": true
+        },
+        {
+          "name": "frequency inertia table",
+          "passed": true
+        },
+        {
+          "name": "translation changes squared displacement with rotational holonomy",
+          "passed": true
+        }
+      ],
+      "holonomy_angle": 0.03986750437804584,
+      "switch_time": 1.148609809762982,
+      "verification_turn94": "Included: first-passage, counterexample, and scope separation; rotational inertia is not translational mass."
+    },
+    {
+      "stage": "SCREEN-10",
+      "status": "PASS",
+      "checks": [
+        {
+          "name": "printed curvature",
+          "passed": true
+        },
+        {
+          "name": "added generalized inertia",
+          "passed": true
+        },
+        {
+          "name": "completed controlled geometric endpoint",
+          "passed": true
+        },
+        {
+          "name": "printed early deficits",
+          "passed": true
+        },
+        {
+          "name": "curvature independent of kinetic mass",
+          "passed": true
+        }
+      ],
+      "write_coefficients": [
+        1.5114481782236416e-08,
+        -22.43331552202441
+      ],
+      "write_endpoint": [
+        0.6173502691896031,
+        6.147009596398202e-14
+      ],
+      "deficits": [
+        3.5927994499473925e-06,
+        5.71401696145557e-05,
+        0.000892431283404882,
+        0.012948137726356279
+      ],
+      "scope": "Internal generalized inertia, independent M still tunable; no translation."
+    },
+    {
+      "stage": "SCREEN-11",
+      "status": "PASS",
+      "checks": [
+        {
+          "name": "nonlinear profile mass and cone table",
+          "passed": true
+        },
+        {
+          "name": "canonical kink inertia without cone change",
+          "passed": true
+        },
+        {
+          "name": "hyperbolic core branch",
+          "passed": true
+        }
+      ],
+      "mass_speed_table": [
+        [
+          0.9428090415820634,
+          1.0
+        ],
+        [
+          0.9386718277904349,
+          0.9729233765447394
+        ],
+        [
+          0.9343192479653587,
+          0.940657435988329
+        ],
+        [
+          0.9247787271474183,
+          0.8489753942583532
+        ]
+      ]
+    },
+    {
+      "stage": "SCREEN-12",
+      "status": "PASS",
+      "checks": [
+        {
+          "name": "static longitudinal kink stress",
+          "passed": true
+        },
+        {
+          "name": "domain wall active source negative",
+          "passed": true
+        },
+        {
+          "name": "conditional GR trace reversal equal 00 and ii",
+          "passed": true
+        }
+      ],
+      "wall_energy_per_area": 0.942809041582063,
+      "active_source": -0.942809041582063,
+      "scope": "Conditional GR source/stress checks; localized Laue result requires boundary assumptions not demonstrated by planar wall."
+    },
+    {
+      "stage": "SCREEN-13",
+      "status": "PASS",
+      "checks": [
+        {
+          "name": "variational energy coefficients",
+          "passed": true
+        },
+        {
+          "name": "radial kinetic coefficients",
+          "passed": true
+        },
+        {
+          "name": "printed response frequency",
+          "passed": true
+        },
+        {
+          "name": "printed impulse response",
+          "passed": true
+        }
+      ],
+      "coefficients": [
+        50.69303871694056,
+        106.91398949538755,
+        146.1136365510036,
+        53.35113246955272
+      ],
+      "radius": 1.452255751780135,
+      "radial_mass": 248.93110255515748,
+      "frequency": 0.5295756725730152
+    },
+    {
+      "stage": "SCREEN-14",
+      "status": "PASS",
+      "checks": [
+        {
+          "name": "ring stationary winding",
+          "passed": true
+        },
+        {
+          "name": "ring finite barrier",
+          "passed": true
+        },
+        {
+          "name": "simplex pair energy",
+          "passed": true
+        },
+        {
+          "name": "interpolation singularity at one fifth",
+          "passed": true
+        },
+        {
+          "name": "pair alignment lowers energy immediately",
+          "passed": true
+        }
+      ],
+      "ring_barrier": 0.17157287525377685,
+      "interpolation_singularity": 1.4332917616497527e-16
+    },
+    {
+      "stage": "SCREEN-15",
+      "status": "PASS",
+      "checks": [
+        {
+          "name": "shared determinant identity",
+          "passed": true
+        },
+        {
+          "name": "printed simplex energy",
+          "passed": true
+        },
+        {
+          "name": "full tangent Hessian spectrum",
+          "passed": true
+        },
+        {
+          "name": "erasure path barrier",
+          "passed": true
+        }
+      ],
+      "eigenvalues": [
+        -2.1014842612947722e-08,
+        -1.2390318247295308e-08,
+        3.878110107887025e-08,
+        5.696077796600137e-08,
+        9.900277280607973e-08,
+        1.343986856619449e-07,
+        1.578124944686645,
+        1.578125022850293,
+        1.5781250459928038,
+        1.578125090269137,
+        7.812499891950156,
+        7.812499911413596,
+        7.812499933276368,
+        7.812499957833912,
+        7.812499974392797
+      ],
+      "erasure_barrier": 0.03403166032498772,
+      "scope": "Energetic stability of selected internal-state model, not absolute topology."
+    },
+    {
+      "stage": "SCREEN-16",
+      "status": "PASS",
+      "checks": [
+        {
+          "name": "3-cell full tangent Hessian no negative mode",
+          "passed": true
+        },
+        {
+          "name": "3-cell lowest positive",
+          "passed": true
+        },
+        {
+          "name": "3-cell finite-step refinement",
+          "passed": true
+        },
+        {
+          "name": "5-cell full tangent Hessian no negative mode",
+          "passed": true
+        },
+        {
+          "name": "5-cell lowest positive",
+          "passed": true
+        },
+        {
+          "name": "5-cell finite-step refinement",
+          "passed": true
+        },
+        {
+          "name": "printed equilibrium",
+          "passed": true
+        },
+        {
+          "name": "localized energy",
+          "passed": true
+        },
+        {
+          "name": "prescribed transfer path upper bound",
+          "passed": true
+        }
+      ],
+      "root": -0.23977775318949274,
+      "localized_energy": 0.2933586497735521,
+      "spectra": {
+        "3": {
+          "min": -3.955734901659609e-08,
+          "lowest_positive": 1.229453590092566e-05,
+          "refinement_max": 1.2002901383922904e-07
+        },
+        "5": {
+          "min": -3.923868057804268e-08,
+          "lowest_positive": 1.1057358049379592e-05,
+          "refinement_max": 1.200290125069614e-07
+        }
+      },
+      "path_barrier": 0.03185566216832203,
+      "scope": "Finite-difference geodesic tangent Hessian reconstructs unavailable Torch cells; no global-vacuum conclusion."
+    },
+    {
+      "stage": "SCREEN-17",
+      "status": "PASS",
+      "checks": [
+        {
+          "name": "kappa=0.4, kick=0.025: conservative dynamics",
+          "passed": true
+        },
+        {
+          "name": "kappa=0.4, kick=0.025: preparation energy",
+          "passed": true
+        },
+        {
+          "name": "small impulse retains original center",
+          "passed": true
+        },
+        {
+          "name": "kappa=0.4, kick=0.05: conservative dynamics",
+          "passed": true
+        },
+        {
+          "name": "kappa=0.4, kick=0.05: preparation energy",
+          "passed": true
+        },
+        {
+          "name": "kappa=0.4, kick=0.1: conservative dynamics",
+          "passed": true
+        },
+        {
+          "name": "kappa=0.4, kick=0.1: preparation energy",
+          "passed": true
+        },
+        {
+          "name": "kappa=0.4, kick=0.2: conservative dynamics",
+          "passed": true
+        },
+        {
+          "name": "kappa=0.4, kick=0.2: preparation energy",
+          "passed": true
+        },
+        {
+          "name": "kappa=0.4, kick=0.4: conservative dynamics",
+          "passed": true
+        },
+        {
+          "name": "kappa=0.4, kick=0.4: preparation energy",
+          "passed": true
+        },
+        {
+          "name": "kappa=0.35, kick=0.025: conservative dynamics",
+          "passed": true
+        },
+        {
+          "name": "kappa=0.35, kick=0.025: preparation energy",
+          "passed": true
+        },
+        {
+          "name": "kappa=0.35, kick=0.05: conservative dynamics",
+          "passed": true
+        },
+        {
+          "name": "kappa=0.35, kick=0.05: preparation energy",
+          "passed": true
+        },
+        {
+          "name": "kappa=0.35, kick=0.1: conservative dynamics",
+          "passed": true
+        },
+        {
+          "name": "kappa=0.35, kick=0.1: preparation energy",
+          "passed": true
+        },
+        {
+          "name": "kappa=0.35, kick=0.2: conservative dynamics",
+          "passed": true
+        },
+        {
+          "name": "kappa=0.35, kick=0.2: preparation energy",
+          "passed": true
+        },
+        {
+          "name": "reduced trajectory independently matches full 25-point dynamics",
+          "passed": true
+        },
+        {
+          "name": "competing original phase negative",
+          "passed": true
+        },
+        {
+          "name": "revised localized energy",
+          "passed": true
+        },
+        {
+          "name": "tested revised competitor removed",
+          "passed": true
+        },
+        {
+          "name": "revised full tangent Hessian stable locally",
+          "passed": true
+        },
+        {
+          "name": "restricted transfer upper bound",
+          "passed": true
+        },
+        {
+          "name": "restricted path grid refinement",
+          "passed": true
+        }
+      ],
+      "dynamics": [
+        {
+          "kappa": 0.4,
+          "kick": 0.025,
+          "added_energy": 0.0025000000000000022,
+          "energy_drift": 3.6193270602780103e-14,
+          "final_weights": [
+            0.0,
+            0.0,
+            0.9999999932194149,
+            6.780585129201093e-09,
+            0.0
+          ],
+          "origin_peak_fraction": 1.0
+        },
+        {
+          "kappa": 0.4,
+          "kick": 0.05,
+          "added_energy": 0.010000000000000009,
+          "energy_drift": 5.012235071433224e-11,
+          "final_weights": [
+            0.0,
+            0.0,
+            0.9999993095237683,
+            6.904762316272561e-07,
+            0.0
+          ],
+          "origin_peak_fraction": 1.0
+        },
+        {
+          "kappa": 0.4,
+          "kick": 0.1,
+          "added_energy": 0.040000000000000036,
+          "energy_drift": 6.00638427883382e-11,
+          "final_weights": [
+            0.0,
+            0.0,
+            0.9993722692959787,
+            0.0006277307040214503,
+            0.0
+          ],
+          "origin_peak_fraction": 0.9954586739327884
+        },
+        {
+          "kappa": 0.4,
+          "kick": 0.2,
+          "added_energy": 0.16000000000000003,
+          "energy_drift": 1.040824648690375e-10,
+          "final_weights": [
+            0.0,
+            0.0,
+            0.9997966713755373,
+            0.00020332862446271403,
+            0.0
+          ],
+          "origin_peak_fraction": 0.9854677565849228
+        },
+        {
+          "kappa": 0.4,
+          "kick": 0.4,
+          "added_energy": 0.6400000000000001,
+          "energy_drift": 2.994132719535969e-10,
+          "final_weights": [
+            0.0,
+            0.0,
+            0.501358939571643,
+            0.498641060428357,
+            0.0
+          ],
+          "origin_peak_fraction": 0.555858310626703
+        },
+        {
+          "kappa": 0.35,
+          "kick": 0.025,
+          "added_energy": 0.0025000000000000022,
+          "energy_drift": 2.020605904817785e-14,
+          "final_weights": [
+            0.0,
+            0.0,
+            0.9999999932759112,
+            6.724088813012675e-09,
+            0.0
+          ],
+          "origin_peak_fraction": 1.0
+        },
+        {
+          "kappa": 0.35,
+          "kick": 0.05,
+          "added_energy": 0.010000000000000009,
+          "energy_drift": 4.390793284514416e-11,
+          "final_weights": [
+            0.0,
+            0.0,
+            0.9999994915799313,
+            5.084200686968519e-07,
+            0.0
+          ],
+          "origin_peak_fraction": 0.9881925522252498
+        },
+        {
+          "kappa": 0.35,
+          "kick": 0.1,
+          "added_energy": 0.040000000000000036,
+          "energy_drift": 3.5362768269209255e-11,
+          "final_weights": [
+            0.0,
+            0.0,
+            0.9997771051139313,
+            0.00022289488606870247,
+            0.0
+          ],
+          "origin_peak_fraction": 0.9527702089009991
+        },
+        {
+          "kappa": 0.35,
+          "kick": 0.2,
+          "added_energy": 0.16000000000000003,
+          "energy_drift": 6.16428019739601e-11,
+          "final_weights": [
+            0.0,
+            0.0,
+            0.9999996321738049,
+            3.6782619512019196e-07,
+            0.0
+          ],
+          "origin_peak_fraction": 0.9654859218891917
+        }
+      ],
+      "phase_energies": [
+        {
+          "kappa": 0.4,
+          "localized": 0.29335864977355225,
+          "competing_uniform": -0.031020273201065193,
+          "c_competing": 0.4358690445692063
+        },
+        {
+          "kappa": 0.35,
+          "localized": 0.415399601372956,
+          "competing_uniform": 0,
+          "c_competing": 0.4625640200341631
+        }
+      ],
+      "full_reduced_max_error": 3.552713678800501e-15,
+      "restricted_barriers": [
+        0.0017457096074461331,
+        0.0017633574895102866
+      ],
+      "scope": "Finite internal-state trajectories and tested phases; no spatial-momentum or global-vacuum proof. No sustained free translation claim."
+    },
+    {
+      "stage": "SCREEN-18",
+      "status": "FAIL",
+      "checks": [
+        {
+          "name": "eta=0.28: conserved norm and energy",
+          "passed": true
+        },
+        {
+          "name": "eta=0.28: solver tolerance refinement",
+          "passed": true
+        },
+        {
+          "name": "eta=0.28: periodic rest symmetry control",
+          "passed": true
+        },
+        {
+          "name": "eta=0.28: source reported displacement",
+          "passed": true
+        },
+        {
+          "name": "eta=0.28: source reported peak displacement",
+          "passed": true
+        },
+        {
+          "name": "eta=1.4: conserved norm and energy",
+          "passed": true
+        },
+        {
+          "name": "eta=1.4: solver tolerance refinement",
+          "passed": true
+        },
+        {
+          "name": "eta=1.4: periodic rest symmetry control",
+          "passed": true
+        },
+        {
+          "name": "eta=1.4: source reported displacement",
+          "passed": false
+        },
+        {
+          "name": "eta=1.4: source reported peak displacement",
+          "passed": false
+        },
+        {
+          "name": "wide moves farther than narrow",
+          "passed": true
+        },
+        {
+          "name": "wide transport preparation energy",
+          "passed": true
+        }
+      ],
+      "high_accuracy_runs": [
+        {
+          "eta": 0.28,
+          "k": 0.4,
+          "rtol": 1e-10,
+          "norm_error": 6.661338147750939e-16,
+          "energy_drift": 6.938893903907228e-18,
+          "raw_center_displacement": 23.7586712448183,
+          "circular_center_displacement": 23.758639169358176,
+          "peak_displacement": 24.0,
+          "initial_energy": 0.037171307860591286
+        },
+        {
+          "eta": 0.28,
+          "k": 0.4,
+          "rtol": 1e-12,
+          "norm_error": 2.220446049250313e-16,
+          "energy_drift": 6.938893903907228e-18,
+          "raw_center_displacement": 23.758671244818267,
+          "circular_center_displacement": 23.75863916935817,
+          "peak_displacement": 24.0,
+          "initial_energy": 0.037171307860591286
+        },
+        {
+          "eta": 0.28,
+          "k": 0,
+          "rtol": 1e-12,
+          "norm_error": 0.0,
+          "energy_drift": 5.204170427930421e-18,
+          "raw_center_displacement": 4.541121256806946e-09,
+          "circular_center_displacement": -4.523455546970335e-15,
+          "peak_displacement": 0.0,
+          "initial_energy": -0.007334031124743074
+        },
+        {
+          "eta": 1.4,
+          "k": 0.4,
+          "rtol": 1e-10,
+          "norm_error": 1.4654943925052066e-14,
+          "energy_drift": 1.1657341758564144e-14,
+          "raw_center_displacement": 3.244397932047015,
+          "circular_center_displacement": 1.8644718240687457,
+          "peak_displacement": 2.5,
+          "initial_energy": -0.7595363549600938
+        },
+        {
+          "eta": 1.4,
+          "k": 0.4,
+          "rtol": 1e-12,
+          "norm_error": 5.329070518200751e-15,
+          "energy_drift": 3.3306690738754696e-16,
+          "raw_center_displacement": 3.2443979320487344,
+          "circular_center_displacement": 1.8644718240706455,
+          "peak_displacement": 2.5,
+          "initial_energy": -0.7595363549600938
+        },
+        {
+          "eta": 1.4,
+          "k": 0,
+          "rtol": 1e-12,
+          "norm_error": 0.0,
+          "energy_drift": 1.3322676295501878e-15,
+          "raw_center_displacement": 0.11519495122659862,
+          "circular_center_displacement": 0.0,
+          "peak_displacement": 0.0,
+          "initial_energy": -0.9655492568266871
+        }
+      ],
+      "scope": "Source finite-step RK4 result reproduces in source-replay.json. Independent high-accuracy ODE result disagrees for the narrow pulse; original split-step refinement and raw-rest-centroid failure preserved in first-complete-independent-checks.json and transport-refinement.json. Same model and initial state; no scientific repair."
+    },
+    {
+      "stage": "SCREEN-19",
+      "status": "PASS",
+      "checks": [
+        {
+          "name": "I=0.25: RK4 max versus energy bound",
+          "passed": true
+        },
+        {
+          "name": "I=0.25: sampled maximum time",
+          "passed": true
+        },
+        {
+          "name": "I=0.25: invariants",
+          "passed": true
+        },
+        {
+          "name": "I=0.25: step refinement",
+          "passed": true
+        },
+        {
+          "name": "I=1.0: RK4 max versus energy bound",
+          "passed": true
+        },
+        {
+          "name": "I=1.0: sampled maximum time",
+          "passed": true
+        },
+        {
+          "name": "I=1.0: invariants",
+          "passed": true
+        },
+        {
+          "name": "I=1.0: step refinement",
+          "passed": true
+        },
+        {
+          "name": "I=4.0: RK4 max versus energy bound",
+          "passed": true
+        },
+        {
+          "name": "I=4.0: sampled maximum time",
+          "passed": true
+        },
+        {
+          "name": "I=4.0: invariants",
+          "passed": true
+        },
+        {
+          "name": "I=4.0: step refinement",
+          "passed": true
+        }
+      ],
+      "results": [
+        {
+          "I": 0.25,
+          "energy_bound": 0.682327803828082,
+          "quadrature_tmax": 1.1612202913946736,
+          "rk4": [
+            {
+              "dt": 0.001,
+              "max": 0.6823277244674617,
+              "sampled_tmax": 1.161,
+              "invariant_error": 3.523847880160247e-13
+            },
+            {
+              "dt": 0.0005,
+              "max": 0.6823277244675361,
+              "sampled_tmax": 1.161,
+              "invariant_error": 2.475797344914099e-14
+            }
+          ]
+        },
+        {
+          "I": 1.0,
+          "energy_bound": 0.9469316154582524,
+          "quadrature_tmax": 1.4949765733734572,
+          "rk4": [
+            {
+              "dt": 0.001,
+              "max": 0.946931614851181,
+              "sampled_tmax": 1.495,
+              "invariant_error": 3.9690473130349346e-14
+            },
+            {
+              "dt": 0.0005,
+              "max": 0.9469316148511959,
+              "sampled_tmax": 1.495,
+              "invariant_error": 5.9674487573602164e-15
+            }
+          ]
+        },
+        {
+          "I": 4.0,
+          "energy_bound": 0.9961388236738116,
+          "quadrature_tmax": 1.5651235729309279,
+          "rk4": [
+            {
+              "dt": 0.001,
+              "max": 0.9961388082856159,
+              "sampled_tmax": 1.565,
+              "invariant_error": 2.4202861936828413e-14
+            },
+            {
+              "dt": 0.0005,
+              "max": 0.9961388082856161,
+              "sampled_tmax": 1.565,
+              "invariant_error": 8.770761894538737e-15
+            }
+          ]
+        }
+      ],
+      "scope": "Independent RK4 confirms the separate issue156 DOP853/energy certificate; still two addresses."
+    }
+  ],
+  "scope": "Independent source-equation tests, not original-code replay, human review, or physical adoption."
+}

@@ -1,0 +1,13 @@
+Reversible erase map B -> (local,carrier): [(0, 0, 0), (1, 0, 1)]
+Restored local state with outgoing signals (time,site,x1,pol1,x2,pol2):
+  (0, 0, 0.0, 1, None, None)
+  (6, 0, 6.0, 1, None, None)
+  (12, 1, 12.0, 1, 0.0, 0)
+  (20, 1, 20.0, 1, 8.0, 0)
+  (40, 1, 40.0, 1, 28.0, 0)
+  (80, 1, 80.0, 1, 68.0, 0)
+Unit smooth wave-pulse energy: 3.0842513753404246
+Late paired wave energy: 6.168502750680849
+At t=40 support first=[38,40], later=[26,28], zero elsewhere.
+Signals emitted 12 units apart never catch at c; slower .6 signal catch at t=30 x=18.
+All symbolic checks and numerical quadratures passed.

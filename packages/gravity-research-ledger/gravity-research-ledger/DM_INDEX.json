@@ -1,0 +1,247 @@
+[
+  {
+    "id": "DM-01",
+    "model": "Finite-speed scalar field, uniformly moving source",
+    "reported_outcome": "Anisotropy O(v²/c²), still inverse-square; too small. Reject translation alone.",
+    "evidence": "A",
+    "status": "historical record"
+  },
+  {
+    "id": "DM-02",
+    "model": "Translational field kinetic energy",
+    "reported_outcome": "Ratio v²/(3c²), radius independent; insufficient.",
+    "evidence": "A",
+    "status": "historical record"
+  },
+  {
+    "id": "DM-03",
+    "model": "Local nonlinear time-gradient × space-gradient coupling",
+    "reported_outcome": "Effective signed source; weak-field suppression, no monopole for common translation.",
+    "evidence": "A",
+    "status": "historical record"
+  },
+  {
+    "id": "DM-04",
+    "model": "Relaxing susceptibility driven by time variation",
+    "reported_outcome": "Enhancement scales roughly as (v/c)²(g/g*)², falls rapidly at large radii.",
+    "evidence": "A",
+    "status": "historical record"
+  },
+  {
+    "id": "DM-05",
+    "model": "Additional Poisson source proportional to ‖grad Φ‖²",
+    "reported_outcome": "Cross terms exist but finite source integral, ordinary inverse-square far tail; mass scaling wrong. p=3 AQUAL considered as comparator, not derived.",
+    "evidence": "A",
+    "status": "historical record"
+  },
+  {
+    "id": "DM-06",
+    "model": "Positive auxiliary response, continuum of inverse lengths m ∈ (0,Λ)",
+    "reported_outcome": "Uniform distribution gives K~k³ in IR, k² UV; flat velocity scaling v_f²∝GMΛ, BTFR requires Λ∝M^(-1/2). Spectrum assumed.",
+    "evidence": "A",
+    "status": "historical record"
+  },
+  {
+    "id": "DM-07",
+    "model": "Positive nearest-neighbour auxiliary chain, discrete harmonic extension",
+    "reported_outcome": "K=k²(1−exp(−κ)), cosh κ=1+a²k²/2. IR a‖k‖³; finite free/pinned boundaries alter tail. 1D auxiliary spectral dimension needed in ordinary Laplacian case.",
+    "evidence": "A",
+    "status": "historical record"
+  },
+  {
+    "id": "DM-08",
+    "model": "Variational domain-size selection E=ηGM²/(2a)+4πεa³/3",
+    "reported_outcome": "a∝√M; conditional BTFR exponent, imposed energy terms and coupling; diffuse system failure.",
+    "evidence": "A,H",
+    "status": "historical record"
+  },
+  {
+    "id": "DM-09-OPH",
+    "model": "Quadratic agreement Hessian L=BᵀWB and resolvent probe",
+    "reported_outcome": "Ordinary Laplacian stiffness; positive spectral density with effective d_s=1 can give K~‖k‖³. Cycle offsets do not alter quadratic Hessian. OPH-inspired, not native derivation.",
+    "evidence": "A",
+    "status": "historical record"
+  },
+  {
+    "id": "DM-10",
+    "model": "Adaptive convex agreement penalty with uniformly positive bounded weights",
+    "reported_outcome": "Susceptibility changes, uniform ellipticity preserves asymptotic dimension; anisotropy can give intermediate regime only.",
+    "evidence": "A",
+    "status": "historical record"
+  },
+  {
+    "id": "DM-11",
+    "model": "Fixed total relation capacity, competing directional weights",
+    "reported_outcome": "Symmetry breaking/channel formation in toy constitutive law, including disconnection. No natural scale-free response derived.",
+    "evidence": "A,H",
+    "status": "historical record"
+  },
+  {
+    "id": "DM-12",
+    "model": "Sliding sector with mixed transverse/longitudinal derivative",
+    "reported_outcome": "Line of zero modes yields R~1/‖k‖; ordinary transverse term cuts off effect. Symmetry-invariant longitudinal probe loses singularity.",
+    "evidence": "A",
+    "status": "historical record"
+  },
+  {
+    "id": "DM-13",
+    "model": "Transverse difference probe",
+    "reported_outcome": "IR coupling nonzero but independent shift symmetry broken; anchoring restores k². Joint gravitational shift proposed.",
+    "evidence": "A,R",
+    "status": "historical record"
+  },
+  {
+    "id": "DM-14",
+    "model": "Accelerated-frame joint symmetry",
+    "reported_outcome": "Static joint invariance possible; dynamical invariance and protection of soft sector not established.",
+    "evidence": "A",
+    "status": "historical record"
+  },
+  {
+    "id": "DM-15",
+    "model": "Positive kinetic and potential energy, retarded Schur complement",
+    "reported_outcome": "Conditional collective ω²∝‖k‖³; local principal speed bound in model, not Lorentz covariant.",
+    "evidence": "A",
+    "status": "historical record"
+  },
+  {
+    "id": "DM-16",
+    "model": "Moving source coupled to retarded slow mode",
+    "reported_outcome": "Possible very long-wave Cherenkov resonance; estimated drag small; steady-state assumption and physical interpretation unverified.",
+    "evidence": "A,R",
+    "status": "historical record"
+  },
+  {
+    "id": "DM-17",
+    "model": "Cluster collision response, linear driven collective field",
+    "reported_outcome": "Model follows source too quickly for reported cluster offset; driven lag insufficient.",
+    "evidence": "A,R",
+    "status": "historical record"
+  },
+  {
+    "id": "DM-18",
+    "model": "Derrick scaling; internally rotating complex scalar Q-ball alternative",
+    "reported_outcome": "Ordinary static scalar lumps unstable; fixed charge can stabilize. Not derived from screen/OPH.",
+    "evidence": "A",
+    "status": "historical record"
+  },
+  {
+    "id": "DM-19",
+    "model": "1D colliding neutral waves in Q-ball-like model",
+    "reported_outcome": "Opposite charged remnant binding reported; executable evidence not recovered.",
+    "evidence": "R",
+    "status": "historical record"
+  },
+  {
+    "id": "DM-20",
+    "model": "3D version",
+    "reported_outcome": "Local charge but no robust binding; variational candidate only.",
+    "evidence": "R",
+    "status": "historical record"
+  },
+  {
+    "id": "DM-21",
+    "model": "Gravity-assisted collisions",
+    "reported_outcome": "No robust binding; source prescription ‖χ‖² unphysical and energy scaling pathological.",
+    "evidence": "R,A",
+    "status": "historical record"
+  },
+  {
+    "id": "DM-22",
+    "model": "Shared weak metric, matter/EM source and UV test",
+    "reported_outcome": "Scalar metric with Ψ=γΦ couples to T00+γTii in static ansatz; γ=1 assumed. UV extra constant acceleration conflicts with solar-system constraints when BTFR normalized.",
+    "evidence": "A",
+    "status": "historical record"
+  },
+  {
+    "id": "DM-23",
+    "model": "Tensor exchange, positive relativistic spectrum, static network force",
+    "reported_outcome": "Positive Källén–Lehmann exchange cannot yield required IR increase. Positive direct network probe yields maximal extra absolute acceleration at short r. TT-only coupling cannot source static cold matter. Restricted no-go, not all nonlinear theories.",
+    "evidence": "A",
+    "status": "historical record"
+  },
+  {
+    "id": "DM-24",
+    "model": "Landau organization q, local tidal trace ratio trigger",
+    "reported_outcome": "Small/extended distinction for smooth inputs; uniform sphere critical R=3πℓ/4 in strong limit. Granular stars fail because trace vanishes in vacuum. Fixed-source causal toy, no self-sustaining phase.",
+    "evidence": "A,R",
+    "status": "historical record"
+  },
+  {
+    "id": "DM-25",
+    "model": "Local agreement u−ℓ²∇²u=d; q instability driven by u",
+    "reported_outcome": "Dynamically realizable Yukawa smoothing; granular convergence reported, small-source Hardy bound; finite correlation length, no fractional gravitational response.",
+    "evidence": "A,R",
+    "status": "historical record"
+  },
+  {
+    "id": "DM-26",
+    "model": "Prescribed hierarchy λ_j=b^(−zj), weights ∝b^(−dj)",
+    "reported_outcome": "For d<z, K~‖k‖^(4−2d/z), desired z=2d (d_s=1). Discrete-scale log-periodic corrections possible. Arbitrary partitions affect response; finite boundary conditions matter.",
+    "evidence": "A,R",
+    "status": "historical record"
+  },
+  {
+    "id": "DM-27",
+    "model": "Effective stiffness between internally relaxed blocks; series cycle constraint",
+    "reported_outcome": "Ordinary parallel/point contacts insufficient; fixed cumulative mismatch on N series edges gives W=1/N. Need actual extended independent cycles and probe overlap; mean-state stiffness not automatically full eigenvalue.",
+    "evidence": "A,R,V (fixed-sum control only)",
+    "status": "historical record"
+  },
+  {
+    "id": "DM-28",
+    "model": "Abelian square lattice cycle projection and holonomy defects",
+    "reported_outcome": "Exact gradients have no circulation. Fixed defects spread but energy grows log L; torus global holonomy constant stiffness. Cycle existence does not imply IR softness. Square only a control.",
+    "evidence": "A,R",
+    "status": "historical record"
+  },
+  {
+    "id": "DM-28b",
+    "model": "Icosahedral 12-port graph; conservative local repair",
+    "reported_outcome": "Spectrum 0,5−√5,6,5+√5 with multiplicities 1,3,5,3. Cycle dim 19, filled sphere has no harmonic 1-cycle. Unit edge residual energy 19/60. Cost-based repair can settle with residual; remove offset and residual vanishes.",
+    "evidence": "A,R,V (graph only)",
+    "status": "historical record"
+  },
+  {
+    "id": "DM-28c",
+    "model": "12-port carrier federations, periodic and spherical refinements",
+    "reported_outcome": "Soft acoustic modes scale L^−2, sphere gap N^−1. Scalar averaging preserves total load but erases localized identity. Not native typed OPH.",
+    "evidence": "A,R",
+    "status": "historical record"
+  },
+  {
+    "id": "DM-29",
+    "model": "Tidal traceless invariant χ=1−6I3²/I2³; phase trigger χI2/(I2+H*²)",
+    "reported_outcome": "Two overlapping sources can produce nonadditive trigger in vacuum. χ=0 for spherical configurations, so fails as universal trigger.",
+    "evidence": "A,R",
+    "status": "historical record"
+  },
+  {
+    "id": "DM-30",
+    "model": "Yukawa internal state plus reciprocal q phase",
+    "reported_outcome": "Equal-mass spheres share exterior Newtonian potential but different u and stability; reported nonlinear minima in radial model. Finite-range, source-following, not history memory. Derrick obstruction in source-free scalar model.",
+    "evidence": "A,R,V (exterior formula only)",
+    "status": "historical record"
+  },
+  {
+    "id": "DM-31",
+    "model": "Closed two-coordinate scalar substrate, double-well q and departing p excitation",
+    "reported_outcome": "Temporary independent persistence; finite spherical domains collapse due to wall tension even at equal vacuum energies. No external matter deletion. Need richer structural mechanism.",
+    "evidence": "A,R",
+    "status": "historical record"
+  },
+  {
+    "id": "DM-32",
+    "model": "Older SSV tetrahedral vector configurations with fixed microscopic couplings, adjacent defects",
+    "reported_outcome": "Reported local binding, positive Hessian, increasingly soft modes and exponential compensation of collective orientation amplitudes. Full metric coupling, continuum mobility and IR probe weights unresolved.",
+    "evidence": "R,A",
+    "status": "historical record"
+  },
+  {
+    "id": "DM-33",
+    "model": "Weighted susceptibility of organized composites in constraint-preserving tensor response",
+    "reported_outcome": "**Not executed. Hold pending evidence recovery and cross-model action/metric bridge.**",
+    "evidence": "H",
+    "status": "planned"
+  }
+]

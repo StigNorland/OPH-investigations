@@ -1,0 +1,10 @@
+CONTINUUM CONTROL:
+  time of same-direction configuration return 6.303388527506544
+  local q/p after return -1.4839966056676704e-16 0.6039456417496556
+  wave energy after return 0.31762483090579835
+  initial/final total energy 0.5 0.5
+  sample wave at distance 3 -0.11602230249698357
+  wave outside causal front at distance 7 0.0
+REVERSIBLE SCATTERER:
+  {'local_final': 0, 'outgoing_at_layer_10': [(9, 0), (6, 1)], 'local_path': [0, 1, 0], 'total_signal_energy_initial': 2.0, 'total_signal_energy_final': 2.0}
+  mapping is bijective and all events can be reversed by access to emitted waves

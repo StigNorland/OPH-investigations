@@ -1,0 +1,27 @@
+delta=0 |overlap|=1, optimal_error=0.5, decision_info=0
+delta=0.01 |overlap|=0.999950000417, optimal_error=0.495000083333, decision_info=7.21335497986e-05
+delta=0.05 |overlap|=0.998750260395, optimal_error=0.475010415365, decision_info=0.00180261739742
+delta=0.1 |overlap|=0.995004165278, optimal_error=0.450083291677, decision_info=0.00720145274004
+delta=0.2 |overlap|=0.980066577841, optimal_error=0.400665334602, decision_info=0.0286615400029
+delta=0.5 |overlap|=0.87758256189, optimal_error=0.260287230698, decision_info=0.172820501706
+delta=0.78539816 |overlap|=0.707106781187, optimal_error=0.146446609407, decision_info=0.399123963307
+delta=1.5707963 |overlap|=6.12323399574e-17, optimal_error=0, decision_info=1
+T 300 Landauer limit joules 2.870978885078724e-21
+T 1 Landauer limit joules 9.569929616929079e-24
+T 0.01 Landauer limit joules 9.56992961692908e-26
+U†U-I 0.0
+out0 [1] out1 [3] overlap 0j
+mixture global entropy 1.0 1.0
+full-reset entropy -0.0
+phase encoding vectors two-mode +/- [0.70710678 0.70710678] [ 0.70710678 -0.70710678]
+kraus sum K†K - I 0.0
+b mixed initial entropy 1.0 reset entropy -0.0
+two erasure outputs identical norm 0.0
+final 3? outgoing distinct microstates from event+b
+[(0, 0, (0, 0, 0)), (0, 1, (1, 0, 0)), (1, 0, (0, 0, 1)), (1, 1, (0, 0, 1))]
+Initial Shannon 2, final entropy 1.5
+marker entropy 1.0 b info after erasure event 0
+phase diff 0.02 mean E 0.9999999999999997 0.9999999999999997 inner 0.999950000416665
+phase diff 0.2 mean E 0.9999999999999998 0.9999999999999998 inner 0.9950041652780256
+phase diff 1.5707963267948966 mean E 0.9999999999999998 0.9999999999999998 inner 0.7071067811865475
+phase diff 3.141592653589793 mean E 0.9999999999999998 0.9999999999999998 inner 6.123233995736765e-17

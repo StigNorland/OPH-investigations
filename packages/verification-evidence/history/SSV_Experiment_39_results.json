@@ -1,0 +1,161 @@
+{
+  "experiment": 39,
+  "local_capacity_bits": 8,
+  "preexisting_carriers": 12,
+  "conserved_carrier_energy": 12.0,
+  "scenario": "C=8 blank local bits, N=12 distinct 1-energy carriers with degenerate polarizations; local reversible SWAPs",
+  "independent_history_growth": {
+    "0": {
+      "histories": 1,
+      "locally_distinguishable": 1,
+      "globally_distinguishable": 1,
+      "history_bits": 0,
+      "local_bits": 0,
+      "locally_lost_bits": 0
+    },
+    "1": {
+      "histories": 2,
+      "locally_distinguishable": 2,
+      "globally_distinguishable": 2,
+      "history_bits": 1,
+      "local_bits": 1,
+      "locally_lost_bits": 0
+    },
+    "3": {
+      "histories": 8,
+      "locally_distinguishable": 8,
+      "globally_distinguishable": 8,
+      "history_bits": 3,
+      "local_bits": 3,
+      "locally_lost_bits": 0
+    },
+    "6": {
+      "histories": 64,
+      "locally_distinguishable": 64,
+      "globally_distinguishable": 64,
+      "history_bits": 6,
+      "local_bits": 6,
+      "locally_lost_bits": 0
+    },
+    "8": {
+      "histories": 256,
+      "locally_distinguishable": 256,
+      "globally_distinguishable": 256,
+      "history_bits": 8,
+      "local_bits": 8,
+      "locally_lost_bits": 0
+    },
+    "9": {
+      "histories": 512,
+      "locally_distinguishable": 256,
+      "globally_distinguishable": 512,
+      "history_bits": 9,
+      "local_bits": 8,
+      "locally_lost_bits": 1
+    },
+    "10": {
+      "histories": 1024,
+      "locally_distinguishable": 256,
+      "globally_distinguishable": 1024,
+      "history_bits": 10,
+      "local_bits": 8,
+      "locally_lost_bits": 2
+    },
+    "12": {
+      "histories": 4096,
+      "locally_distinguishable": 256,
+      "globally_distinguishable": 4096,
+      "history_bits": 12,
+      "local_bits": 8,
+      "locally_lost_bits": 4
+    }
+  },
+  "full_12_history": {
+    "distinct_initial_histories": 4096,
+    "distinct_local_final_states": 256,
+    "distinct_global_final_states": 4096,
+    "histories_per_local_state": 16,
+    "local_entropy_bits": 8,
+    "joint_entropy_bits": 12,
+    "historical_distinctions_transported_outward_bits": 4
+  },
+  "correlated_history_growth": {
+    "0": {
+      "distinct_histories": 1,
+      "global_distinct_states": 1,
+      "min_bits_for_exact_history": 0
+    },
+    "1": {
+      "distinct_histories": 2,
+      "global_distinct_states": 2,
+      "min_bits_for_exact_history": 1
+    },
+    "2": {
+      "distinct_histories": 4,
+      "global_distinct_states": 4,
+      "min_bits_for_exact_history": 2
+    },
+    "3": {
+      "distinct_histories": 8,
+      "global_distinct_states": 8,
+      "min_bits_for_exact_history": 3
+    },
+    "6": {
+      "distinct_histories": 8,
+      "global_distinct_states": 8,
+      "min_bits_for_exact_history": 3
+    },
+    "8": {
+      "distinct_histories": 8,
+      "global_distinct_states": 8,
+      "min_bits_for_exact_history": 3
+    },
+    "12": {
+      "distinct_histories": 8,
+      "global_distinct_states": 8,
+      "min_bits_for_exact_history": 3
+    }
+  },
+  "linear_history_rank_GF2": 3,
+  "causal_transport": {
+    "observation_layer": 20,
+    "carrier_positions_from_source": {
+      "0": 20,
+      "1": 19,
+      "2": 18,
+      "3": 17,
+      "4": 16,
+      "5": 15,
+      "6": 14,
+      "7": 13,
+      "8": 12,
+      "9": 11,
+      "10": 10,
+      "11": 9
+    },
+    "motion": "one address per causal layer; no return before a boundary/reflection"
+  },
+  "marker_only": {
+    "final_marker_all_fixed_length_histories": 1,
+    "original_history_bits_available_in_marker": 0,
+    "event_count_min_bits_for_0_through_12": 4,
+    "mod_16_counter_is_reversible": true,
+    "event_count_0_equals_16_in_4bit_counter": true
+  },
+  "hypothetical_local_geometry": {
+    "assumption": "saturated capacity of 1 independent bit per area-unit",
+    "local_initial_area_units": 8,
+    "minimum_area_units_if_all_12_must_be_local": 12,
+    "required_area_ratio_under_assumption": 1.5,
+    "required_linear_scale_ratio_under_2D_assumption": 1.224744871391589,
+    "required_local_area_growth_with_4_evicted_bits_outside": 0,
+    "warning": "These geometry values are imposed-capacity conditionals, not derived expansion."
+  },
+  "limitations": [
+    "All N history-bearing input carriers already exist; no information is generated from nothing.",
+    "The energy unit belongs to every carrier regardless of its bit; state capacity can be energetically degenerate.",
+    "Global causal export requires the remote outgoing carrier degrees of freedom to exist.",
+    "Reversible update and zero extra local energy do not derive quantum/gravitational holography.",
+    "History is distinguishability across possible preparations, not monotonically growing fine-grained entropy of a closed deterministic universe."
+  ]
+}

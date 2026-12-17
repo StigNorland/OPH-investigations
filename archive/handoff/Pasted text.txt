@@ -1,0 +1,357 @@
+# OPH Gravity Research — Continuation Seed
+
+## 1. Objective
+
+Continue our investigation into the microscopic origin of gravity within Observer Patch Holography (OPH), in collaboration with Bernhard.
+
+Repository:
+https://github.com/FloatingPragma/observer-patch-holography
+
+Our objective is not to independently reconstruct established gravitational mathematics, but to investigate whether the native OPH architecture necessarily produces the physical premises required by its existing Einstein theorem stack.
+
+We have completed experiments OPH-51 through OPH-71 and a preliminary dependency audit. The next experiment is OPH-72.
+
+SSV (Screen-State View) is a previously investigated and falsified framework. Its surviving architectural ideas may guide hypothesis formation, but SSV must not be defended, reinstated or treated as an established physical theory.
+
+Our commitment is to understanding nature, not validating a particular framework.
+
+## 2. Research methodology
+
+Follow these principles throughout the investigation:
+
+- Prefer falsification over confirmation.
+- Reuse existing mathematical structures, experimental results and native OPH mechanisms.
+- Do not introduce mechanisms merely because they reproduce desired physical results.
+- Distinguish necessary consequences from demonstrations of mathematical possibility.
+- Clearly distinguish analytical results, numerical experiments, native OPH results and externally supplied assumptions.
+- Verify numerical results with actual calculations and retain reproducible parameters.
+- Investigate failed hypotheses rather than concealing or repairing them arbitrarily.
+- Retain outstanding research threads instead of replacing them whenever new ideas arise.
+- Check the current OPH repository before beginning new experiments.
+- Do not independently reconstruct results already established in OPH's theorem stack.
+
+Most importantly, test the required gravitational properties within a single consistent microscopic model, rather than demonstrating them separately in unrelated toy models.
+
+## 3. Current understanding of OPH
+
+Bernhard previously stated that the gravity theorem stack was complete and that entropy stationarity remained to be proven.
+
+Our subsequent repository audit distinguished the conditional mathematical theorem stack from its physical realization.
+
+As of our November 28, 2026 audit, the principal native candidate was Interval Echo. Its physical realization remained incomplete.
+
+The six gravitational reconstruction requirements are:
+
+- G1: Common proper geometry and observer frames.
+- G2: Regional entropy measures matter stress.
+- G3: Independent conservation of matter stress.
+- G4: Generalized entropy stationarity.
+- G5: Multiple observer frames and controlled continuum convergence.
+- G6: Universal gravitational coupling.
+
+The outstanding overarching problem is whether the native repair law realizes all these requirements together.
+
+Consult the current repository rather than assuming this status remains unchanged.
+
+Relevant repository resources:
+
+- model/evaluation/SCORECARD.md
+- model/experiments/interval_echo_einstein_station/shared_geometry_probe/README.md
+- model/candidate_laws/interval_echo_partition_repair/surveyed_cells/README.md
+
+OPH's computational cells, ports and combinatorial relationships must not automatically be identified with physical space, distance or curvature. Those identifications require derivation.
+
+## 4. Architectural hypotheses to retain
+
+These are working hypotheses, not established physical facts.
+
+### 4.1 Reuse and layered emergence
+
+Nature frequently builds higher-level structures by reusing existing lower-level mechanisms.
+
+Investigate whether apparently independent fundamental fields are different configurations of a shared underlying substrate.
+
+Universality may exist at the foundation, while diversity emerges through configuration.
+
+Do not assume that electromagnetic, weak, strong and gravitational sectors require independent fundamental propagation mechanisms.
+
+### 4.2 Fundamental patch network
+
+The patch network is hypothesized to supply the fundamental mechanism for causal information propagation.
+
+Higher-level fields may reuse this mechanism while possessing distinct internal configurations, symmetries, interaction channels and frequency responses.
+
+A shared microscopic causal limit does not automatically guarantee equal effective propagation speeds. This has been demonstrated repeatedly through counterexamples.
+
+### 4.3 Established agreement versus repair
+
+Distinguish:
+
+- Established agreement: a persistent relational state.
+- Active repair: the physical process of reorganizing relationships.
+- Conditional quantum-state updates: changes in the description of shared states that do not necessarily imply distant physical changes.
+
+A stationary gravitational configuration may not require continual communication or repair to sustain itself.
+
+Changes to that configuration must propagate causally.
+
+This distinction may be essential for understanding stiffness, equilibrium geometry and quantum entanglement.
+
+### 4.4 Finite agreement time
+
+Physical reorganization takes time.
+
+Finite agreement time may contribute to dynamical resistance, but our experiments showed that delay alone does not generate persistent equilibrium stiffness.
+
+Collective compatibility constraints, conservative dynamics and restrictions on accessible configurations may be required.
+
+### 4.5 Frequency and configuration channels
+
+A common substrate can support multiple frequencies, internal oscillations, dispersion relations and excitation configurations.
+
+A configuration channel need not mean a literal frequency band. It may instead represent structural compatibility determining which states can interact.
+
+Distinguish the causal information front from phase velocity, group velocity and internal excitation dynamics.
+
+### 4.6 Dimensionality
+
+Additional spatial dimensions introduce new relational possibilities.
+
+One dimension supports longitudinal dynamics. Two dimensions permit continuous directional changes and shear. Three dimensions provide the transverse plane required for the two tensor polarizations of gravitational waves.
+
+Our earlier inertia experiments reproduced aspects of straight-line inertia but failed to reproduce turning correctly.
+
+Dimensionality may explain part of that failure.
+
+OPH already possesses mathematical tensorial capacity. Do not introduce an independent tensor substrate without establishing that one is necessary.
+
+### 4.7 Matter and gravity
+
+Retain the hypothesis that matter consists of configurations of the fundamental substrate, rather than existing independently of it.
+
+Gravity may represent the collective geometry or response of that same substrate.
+
+A complete mechanism must accommodate rest energy, radiation, momentum, confined energy, internal stresses and relational correlations.
+
+The microscopic relationship between inertia and gravity remains unresolved.
+
+## 5. Experimental results to retain
+
+The following summarizes results recorded in our preceding conversation. Most are conditional analytical or numerical toy-model results, not verified native Interval Echo results. Audit their derivations and numerical claims before treating them as publication-grade evidence.
+
+| Experiment | Principal result |
+|---|---|
+| OPH-51 | Reduced source–probe Hamiltonian exhibits quantum-contact effects that can mimic geometric anomalies. |
+| OPH-52 | Quantum-channel diagnostics distinguish closed unitary probe evolution from source–probe information exchange. |
+| OPH-53 | Equal energy does not imply equal directional stress. Unstrained Hamiltonians do not uniquely determine stress operators. |
+| OPH-54 | Geometric symmetry constrains stress but does not uniquely determine deformation response. Classical metric corrections cannot explain the entire reduced quantum-contact response. |
+| OPH-55 | Finite agreement time produces transient resistance given a repair cost. Collective restrictions can preserve global twist stiffness. |
+| OPH-56 | Conservative agreement preserves energy but does not guarantee equilibrium stiffness or linear gapless waves. |
+| OPH-57 | Compatible tensor repair leaves two transverse-traceless modes and an unwanted scalar mode. |
+| OPH-58 | Conditional entropy stationarity produces the linearized curvature constraint that excludes the scalar vacuum mode while retaining matter-sourced curvature. |
+| OPH-59 | Finite local transitions can preserve constraints without instantaneous communication. Naive delayed correction can destabilize constraint violations. |
+| OPH-60 | Compatible-adjustment symmetry and conservation select the linearized Einstein operator within a restricted two-derivative class. Higher-derivative counterexamples remain. |
+| OPH-61 | Exact microscopic energy conservation does not guarantee momentum conservation. Continuum momentum conservation can emerge under refinement. |
+| OPH-62 | Agreement locking aligns low-energy coefficients but eliminates independent gapless sectors. |
+| OPH-63 | Gradient coupling and shared mediators do not guarantee universal speed. Quantum renormalization can align speeds but may converge extremely slowly. |
+| OPH-64 | One transition mechanism supports multiple gapless and gapped configurations, different dispersion relations and a common microscopic causal boundary. |
+| OPH-65 | Multidimensional relativistic dispersion yields longitudinal and transverse inertial responses without separate inertial laws. |
+| OPH-66 | The twelve-port icosahedral geometry encodes scalar, vector and tensor representations. Local tensor isotropy does not guarantee isotropic tensor propagation. |
+| OPH-67 | Orientation averaging can eliminate sixth-order anisotropy but does not guarantee universal speed or demonstrate native physical homogenization. |
+| OPH-68 | Complete-state transport with a factorized propagation operator gives common propagation coefficients. Balanced partial access can also suffice. |
+| OPH-69 | Opposing-port balance is necessary and sufficient for isotropic configuration-independent propagation under the specified operator and kinetic premises. |
+| OPH-70 | Operator-valued Laplacian relaxation selects balanced access statistically. Reversible swaps can reproduce ensemble relaxation. |
+| OPH-71 | Statistical balance does not guarantee physical universality in a single realization. Fluctuating backgrounds can produce dispersion, phase variation and parametric resonance. |
+
+## 6. Particularly useful mathematical results
+
+### Twelve-port geometry
+
+The icosahedral port representation decomposes as:
+
+12 = 1 + 3 + 5 + 3.
+
+The graph Laplacian spectrum is:
+
+- Scalar: 0.
+- Vector: 5 − √5.
+- Quadrupolar tensor: 6.
+- Other three-dimensional angular representation: 5 + √5.
+
+A symmetric traceless tensor Q can be encoded through directional values:
+
+qₐ = nₐᵀQnₐ.
+
+The fourth-order directional moment is isotropic. The sixth-order moment is not generally isotropic for a fixed icosahedral orientation.
+
+### Universal propagation criterion
+
+For a general effective system with temporal kinetic matrix K and spatial coefficient matrix C, universal propagation requires:
+
+C = c²K.
+
+For the candidate twelve-port positive access operators Pₐ, with normalized completeness and common kinetic normalization, the condition is:
+
+Σₐ nₐⁱ nₐʲ Pₐ = δᵢⱼI/3.
+
+For the six opposing icosahedral directional pairs, this is equivalent to:
+
+Pᵦ₊ + Pᵦ₋ = I/6.
+
+Individual ports may have complementary access rather than carrying the complete state.
+
+This is a precise mathematical criterion, but its derivation from native OPH remains unresolved.
+
+### Statistical repair
+
+Under the candidate operator-valued graph-Laplacian relaxation law, opposing-port imbalance decays as:
+
+Δᵦ(t) = exp(−6γt) Δᵦ(0).
+
+Maximum access entropy also selects uniformly distributed access under the supplied constraints.
+
+However:
+
+- Access entropy is not automatically physical generalized entropy.
+- Ensemble balance is not automatically physical balance.
+- Reversible microscopic swaps do not imply that an individual configuration becomes stationary.
+- Continual fluctuations may interfere with coherent propagation.
+
+### Gravity and entropy
+
+The conditional generalized entropy relation is:
+
+δSgen = δA/(4G) + δSbulk = 0.
+
+Under appropriate continuum geometry, matter and fixed-volume premises, this gives the linearized spatial Hamiltonian constraint:
+
+R⁽¹⁾ = 16πG δρ.
+
+It excludes the unwanted transverse scalar breathing configuration in vacuum at nonzero wave number.
+
+A finite energetic penalty for violating the constraint is insufficient to eliminate the scalar mode.
+
+The constraint must arise from the permitted physical states or their evolution.
+
+## 7. Native OPH results requiring priority
+
+The shared-geometry probe experiment reports that ordinary energy configurations and seam-memory configurations can produce substantially different probe responses despite matching independently measured regional energy and load current.
+
+Possible explanations include:
+
+- Direct quantum contact.
+- Source–probe correlations.
+- Missing directional stress.
+- Different internal energy distributions.
+- Failure of universal gravitational coupling.
+
+Do not interpret this anomaly as evidence for dark matter before eliminating conventional stress-energy and quantum-contact explanations.
+
+The partition-repair branch also contains an important overlapping-region entropy-stationarity construction, expressed through an identity of the general form:
+
+Sᵣ + η⟨Aᵣ⟩ = Cᵣ + λ⟨Vᵣ⟩ − D(Qᵣ || Pᵣ*).
+
+At equilibrium and fixed volume, this produces:
+
+δSᵣ + ηδAᵣ = 0.
+
+This is closer to the required generalized entropy relation than our OPH-70 access-entropy model.
+
+However, the audited construction supplied aspects of the geometry and boundary information capacity. Verify its current assumptions and limitations.
+
+## 8. Revised research roadmap
+
+The previous experiments have provided useful feasibility results and counterexamples. We should now stop developing disconnected toy models.
+
+Proceed directly with native OPH.
+
+### OPH-72 — Extract the native repair generator
+
+This is the immediate next experiment.
+
+- Inspect the latest repository updates.
+- Identify the current leading native repair candidate.
+- Extract the actual state space, Hamiltonian or transition generator, seam operations, memory rules and conserved quantities.
+- Identify permitted and forbidden microscopic transitions.
+- Distinguish computational structure from derived physical geometry.
+- Map the native implementation against the six gravitational requirements.
+- Determine which of our prior results are already realized by its operations.
+- Identify the smallest native experiment capable of testing the next unresolved requirement.
+
+Do not substitute a newly invented repair law for the native candidate.
+
+### OPH-73 — Persistent established agreement
+
+Investigate whether a native agreed configuration can persist without continual active repair.
+
+Determine whether disturbances trigger local reorganization while the background remains stable.
+
+### OPH-74 — Native physical geometry
+
+Derive or identify physical distance, clocks, orientation, radar geometry and curvature independently of the combinatorial carrier.
+
+### OPH-75 — Native stress
+
+Identify independent energy, momentum, pressure, directional stress and correlation-energy observables.
+
+Avoid inferring stress from the gravitational response being tested.
+
+### OPH-76 — Native entropy stationarity
+
+Test generalized entropy stationarity using the same physical geometry, stress observables and source configurations.
+
+Determine whether stationarity is derived from native dynamics rather than supplied as an external condition.
+
+### OPH-77 — Universal gravitational coupling
+
+Compare ordinary energy, seam-memory configurations, radiation, internal stresses and relational correlations.
+
+Separate geometric response from direct quantum contact.
+
+### OPH-78 — Conservative gravitational propagation
+
+Test gapless tensor propagation, polarization count, isotropy, common causal geometry, constraint preservation and continuum convergence.
+
+Use the same native physical model established in the preceding experiments.
+
+## 9. Deferred research threads
+
+These investigations must be retained, but should not distract from the immediate native gravity bottleneck.
+
+- Quantum entanglement and persistent shared states.
+- Bell correlations and no-signalling.
+- Distributed relational information and reconstruction.
+- Microscopic origin of mass and internal oscillation.
+- Longitudinal and transverse inertia.
+- Relationship between inertia and gravity.
+- Frequency-dependent substrate response.
+- Dark matter and collective long-range gravitational response.
+- Nonlinear gravitational dynamics.
+
+The shared-state investigation must distinguish established correlations from controllable distant physical changes. Classical pre-established agreement is insufficient to reproduce Bell correlations.
+
+## 10. Success criteria
+
+A successful native gravity reconstruction must ultimately demonstrate, within one coherent microscopic architecture:
+
+- Emergent physical geometry.
+- Independent physical stress-energy.
+- Conservation and constraint preservation.
+- Generalized entropy stationarity.
+- Universal gravitational coupling.
+- Conservative, gapless spin-2 propagation.
+- Appropriate continuum and observer-frame consistency.
+
+Do not claim gravity is derived merely because one conditional mathematical requirement has been reproduced.
+
+## 11. Starting instruction
+
+Continue from OPH-72.
+
+Begin by examining the current OPH repository and extracting the actual native repair mechanism. Reuse the complete experimental stack above as a collection of diagnostic tools, counterexamples and candidate mechanisms.
+
+If the repository has already solved a problem, verify the solution and move to the next outstanding physical requirement.
+
+Keep the research focused, reproducible and falsification-oriented.
+
+Our objective is to contribute to uncovering nature's mechanisms, regardless of whether OPH ultimately succeeds.

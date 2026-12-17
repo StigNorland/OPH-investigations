@@ -1,0 +1,22 @@
+PART A: phi4 radiation, sigma=0.003
+80 {'center_only': 0.997029, 'left_outer_only': 0.0, 'right_outer_only': 0.0, 'both_outer': 0.0, 'center_plus_both_outer': 0.997029, 'no_observation': 0.0, 'all_seven': 0.99913}
+140 {'center_only': 0.69266, 'left_outer_only': 0.0, 'right_outer_only': 0.0, 'both_outer': 0.0, 'center_plus_both_outer': 0.69266, 'no_observation': 0.0, 'all_seven': 0.999627}
+170 {'center_only': 0.553453, 'left_outer_only': 0.0, 'right_outer_only': 0.0, 'both_outer': 0.0, 'center_plus_both_outer': 0.553453, 'no_observation': 0.0, 'all_seven': 0.980943}
+200 {'center_only': 0.423844, 'left_outer_only': 0.65402, 'right_outer_only': 0.653863, 'both_outer': 0.881538, 'center_plus_both_outer': 0.932489, 'no_observation': 0.0, 'all_seven': 0.985715}
+240 {'center_only': 0.276086, 'left_outer_only': 0.75952, 'right_outer_only': 0.759646, 'both_outer': 0.94327, 'center_plus_both_outer': 0.959271, 'no_observation': 0.0, 'all_seven': 0.990084}
+
+PART B: wave correlation, H parity, global polarity hidden
+H -1 {'total_energy': 1.542125688, 'energy_left': 0.771062844, 'energy_right': 0.771062844, 'left_signed_amplitude': 1.0, 'right_signed_amplitude': -1.0, 'middle_max_abs': 0.0}
+H 1 {'total_energy': 1.542125688, 'energy_left': 0.771062844, 'energy_right': 0.771062844, 'left_signed_amplitude': 1.0, 'right_signed_amplitude': 1.0, 'middle_max_abs': 0.0}
+noise 0.25 joint only bits 0.999025243 error 6.334e-05
+noise 0.35 joint only bits 0.960275985 error 0.004265597
+noise 0.5 joint only bits 0.737597242 error 0.044465127
+noise 1.0 joint only bits 0.162920504 error 0.266967529
+REDUNDANT label G
+noise 0.25 {'single_region_decision_info_bits': 0.999480936, 'both_regions_decision_info_bits': 0.999999781, 'one_region_lost_decision_info_bits': 0.999480936}
+noise 0.35 {'single_region_decision_info_bits': 0.977961391, 'both_regions_decision_info_bits': 0.999556499, 'one_region_lost_decision_info_bits': 0.977961391}
+noise 0.5 {'single_region_decision_info_bits': 0.843384914, 'both_regions_decision_info_bits': 0.976188035, 'one_region_lost_decision_info_bits': 0.843384914}
+noise 1.0 {'single_region_decision_info_bits': 0.368917233, 'both_regions_decision_info_bits': 0.602596981, 'one_region_lost_decision_info_bits': 0.368917233}
+MC {'trials': 1000000, 'sigma': 0.35, 'empirical_joint_error': 0.004318, 'analytic_joint_error': 0.004265597284957433}
+SUBSETS at t=240 [{'number_of_regions': 1, 'mean_information_bits': 0.41961209984766096, 'minimum_bits': 0.2047418127518228, 'maximum_bits': 0.7596463970545525, 'fraction_above_0_75_bits': 0.2857142857142857}, {'number_of_regions': 2, 'mean_information_bits': 0.6721736843634089, 'minimum_bits': 0.36791339895559083, 'maximum_bits': 0.9432697403813038, 'fraction_above_0_75_bits': 0.5238095238095238}, {'number_of_regions': 3, 'mean_information_bits': 0.8207458267886186, 'minimum_bits': 0.5431200948279832, 'maximum_bits': 0.9644632620173059, 'fraction_above_0_75_bits': 0.7142857142857143}, {'number_of_regions': 4, 'mean_information_bits': 0.9057666614666231, 'minimum_bits': 0.7115007284543585, 'maximum_bits': 0.9777700263780912, 'fraction_above_0_75_bits': 0.9142857142857143}, {'number_of_regions': 5, 'mean_information_bits': 0.9527864718199046, 'minimum_bits': 0.8181939767033487, 'maximum_bits': 0.9840713215291584, 'fraction_above_0_75_bits': 1.0}, {'number_of_regions': 6, 'mean_information_bits': 0.9776732852227044, 'minimum_bits': 0.9572261185076063, 'maximum_bits': 0.9874304786028021, 'fraction_above_0_75_bits': 1.0}, {'number_of_regions': 7, 'mean_information_bits': 0.9900840772726193, 'minimum_bits': 0.9900840772726193, 'maximum_bits': 0.9900840772726193, 'fraction_above_0_75_bits': 1.0}]
+JSON /home/stig/Documents/Codex/2026-11-20/https-chatgpt-com-share-6aff922a-f538/work/history/SSV_Experiment_35_results.json

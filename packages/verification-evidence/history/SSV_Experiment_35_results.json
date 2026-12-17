@@ -1,0 +1,583 @@
+{
+  "recovery_phi4": {
+    "noise_sigma": 0.003,
+    "measurements": [
+      {
+        "time": 80,
+        "delta_energy_by_region": {
+          "center": 0.021100915334137854,
+          "left_inner": 0.0067877272597815,
+          "right_inner": 0.006784865189076355,
+          "left_middle": 1.0714000187144864e-07,
+          "right_middle": 1.0777274635200352e-07,
+          "left_outer": 0.0,
+          "right_outer": 0.0
+        },
+        "views": {
+          "center_only": {
+            "P_error": 0.0002183755652440584,
+            "decision_information_bits": 0.997029341439901,
+            "signal_norm": 0.021100915334137854
+          },
+          "left_outer_only": {
+            "P_error": 0.5,
+            "decision_information_bits": 0.0,
+            "signal_norm": 0.0
+          },
+          "right_outer_only": {
+            "P_error": 0.5,
+            "decision_information_bits": 0.0,
+            "signal_norm": 0.0
+          },
+          "both_outer": {
+            "P_error": 0.5,
+            "decision_information_bits": 0.0,
+            "signal_norm": 0.0
+          },
+          "center_plus_both_outer": {
+            "P_error": 0.0002183755652440584,
+            "decision_information_bits": 0.997029341439901,
+            "signal_norm": 0.021100915334137854
+          },
+          "no_observation": {
+            "P_error": 0.5,
+            "decision_information_bits": 0.0,
+            "signal_norm": 0.0
+          },
+          "all_seven": {
+            "P_error": 5.588900057696208e-05,
+            "decision_information_bits": 0.9991298233050706,
+            "signal_norm": 0.023180946161636046
+          }
+        },
+        "random_subset_statistics": [
+          {
+            "number_of_regions": 1,
+            "mean_information_bits": 0.26965088881158467,
+            "minimum_bits": 0.0,
+            "maximum_bits": 0.997029341439901,
+            "fraction_above_0_75_bits": 0.14285714285714285
+          },
+          {
+            "number_of_regions": 2,
+            "mean_information_bits": 0.48763597962213945,
+            "minimum_bits": 0.0,
+            "maximum_bits": 0.9983915282515381,
+            "fraction_above_0_75_bits": 0.2857142857142857
+          },
+          {
+            "number_of_regions": 3,
+            "mean_information_bits": 0.6595711398517384,
+            "minimum_bits": 1.4642842494083652e-10,
+            "maximum_bits": 0.9991298233048022,
+            "fraction_above_0_75_bits": 0.42857142857142855
+          },
+          {
+            "number_of_regions": 4,
+            "mean_information_bits": 0.7910722369188274,
+            "minimum_bits": 2.9459157335764985e-10,
+            "maximum_bits": 0.9991298233049372,
+            "fraction_above_0_75_bits": 0.5714285714285714
+          },
+          {
+            "number_of_regions": 5,
+            "mean_information_bits": 0.8877551382402243,
+            "minimum_bits": 0.4451251621438187,
+            "maximum_bits": 0.9991298233050706,
+            "fraction_above_0_75_bits": 0.7142857142857143
+          },
+          {
+            "number_of_regions": 6,
+            "mean_information_bits": 0.9552357112311184,
+            "minimum_bits": 0.6933484620615903,
+            "maximum_bits": 0.9991298233050706,
+            "fraction_above_0_75_bits": 0.8571428571428571
+          },
+          {
+            "number_of_regions": 7,
+            "mean_information_bits": 0.9991298233050706,
+            "minimum_bits": 0.9991298233050706,
+            "maximum_bits": 0.9991298233050706,
+            "fraction_above_0_75_bits": 1.0
+          }
+        ]
+      },
+      {
+        "time": 140,
+        "delta_energy_by_region": {
+          "center": 0.009588214271668661,
+          "left_inner": 0.008886152835040394,
+          "right_inner": 0.008887134341189776,
+          "left_middle": 0.01324596634219224,
+          "right_middle": 0.013244285105209783,
+          "left_outer": -8.983620139913193e-08,
+          "right_outer": -8.993534712415982e-08
+        },
+        "views": {
+          "center_only": {
+            "P_error": 0.055017514772726164,
+            "decision_information_bits": 0.6926597845975596,
+            "signal_norm": 0.009588214271668661
+          },
+          "left_outer_only": {
+            "P_error": 0.4999940267568254,
+            "decision_information_bits": 1.0294964880586122e-10,
+            "signal_norm": 8.983620139913193e-08
+          },
+          "right_outer_only": {
+            "P_error": 0.4999940201645885,
+            "decision_information_bits": 1.0317702248130445e-10,
+            "signal_norm": 8.993534712415982e-08
+          },
+          "both_outer": {
+            "P_error": 0.49999154789579064,
+            "decision_information_bits": 2.0612667128716566e-10,
+            "signal_norm": 1.2711770035745813e-07
+          },
+          "center_plus_both_outer": {
+            "P_error": 0.05501751475709937,
+            "decision_information_bits": 0.6926597846616658,
+            "signal_norm": 0.009588214272511305
+          },
+          "no_observation": {
+            "P_error": 0.5,
+            "decision_information_bits": 0.0,
+            "signal_norm": 0.0
+          },
+          "all_seven": {
+            "P_error": 2.2036686996202978e-05,
+            "decision_information_bits": 0.9996273064643627,
+            "signal_norm": 0.02451010881714343
+          }
+        },
+        "random_subset_statistics": [
+          {
+            "number_of_regions": 1,
+            "mean_information_bits": 0.5368614806302017,
+            "minimum_bits": 1.0294964880586122e-10,
+            "maximum_bits": 0.8959801881331816,
+            "fraction_above_0_75_bits": 0.2857142857142857
+          },
+          {
+            "number_of_regions": 2,
+            "mean_information_bits": 0.8068413350820052,
+            "minimum_bits": 2.0612667128716566e-10,
+            "maximum_bits": 0.9896121235722972,
+            "fraction_above_0_75_bits": 0.6666666666666666
+          },
+          {
+            "number_of_regions": 3,
+            "mean_information_bits": 0.9283797038960991,
+            "minimum_bits": 0.6366944595399265,
+            "maximum_bits": 0.9969310345360923,
+            "fraction_above_0_75_bits": 0.9142857142857143
+          },
+          {
+            "number_of_regions": 4,
+            "mean_information_bits": 0.9764724465801001,
+            "minimum_bits": 0.8693461919381853,
+            "maximum_bits": 0.9989286365193798,
+            "fraction_above_0_75_bits": 1.0
+          },
+          {
+            "number_of_regions": 5,
+            "mean_information_bits": 0.9932071420407999,
+            "minimum_bits": 0.9606987310981921,
+            "maximum_bits": 0.999627306464282,
+            "fraction_above_0_75_bits": 1.0
+          },
+          {
+            "number_of_regions": 6,
+            "mean_information_bits": 0.9982990890100618,
+            "minimum_bits": 0.9961267650738795,
+            "maximum_bits": 0.9996273064643223,
+            "fraction_above_0_75_bits": 1.0
+          },
+          {
+            "number_of_regions": 7,
+            "mean_information_bits": 0.9996273064643627,
+            "minimum_bits": 0.9996273064643627,
+            "maximum_bits": 0.9996273064643627,
+            "fraction_above_0_75_bits": 1.0
+          }
+        ]
+      },
+      {
+        "time": 170,
+        "delta_energy_by_region": {
+          "center": 0.007933475259682505,
+          "left_inner": 0.008300224234801317,
+          "right_inner": 0.008301561300804491,
+          "left_middle": 0.0072386685490809545,
+          "right_middle": 0.007194571982269417,
+          "left_outer": 1.8590228755249135e-07,
+          "right_outer": 1.8113199987576976e-07
+        },
+        "views": {
+          "center_only": {
+            "P_error": 0.0930431444970487,
+            "decision_information_bits": 0.5534533141613729,
+            "signal_norm": 0.007933475259682505
+          },
+          "left_outer_only": {
+            "P_error": 0.4999876392862473,
+            "decision_information_bits": 4.4085091133183596e-10,
+            "signal_norm": 1.8590228755249135e-07
+          },
+          "right_outer_only": {
+            "P_error": 0.4999879564644878,
+            "decision_information_bits": 4.185164437231492e-10,
+            "signal_norm": 1.8113199987576976e-07
+          },
+          "both_outer": {
+            "P_error": 0.49998274213246036,
+            "decision_information_bits": 8.593672440326827e-10,
+            "signal_norm": 2.5955435248950275e-07
+          },
+          "center_plus_both_outer": {
+            "P_error": 0.09304314437926747,
+            "decision_information_bits": 0.5534533145482917,
+            "signal_norm": 0.00793347526392834
+          },
+          "no_observation": {
+            "P_error": 0.5,
+            "decision_information_bits": 0.0,
+            "signal_norm": 0.0
+          },
+          "all_seven": {
+            "P_error": 0.0018055366993244898,
+            "decision_information_bits": 0.9809430144535994,
+            "signal_norm": 0.01746166831989059
+          }
+        },
+        "random_subset_statistics": [
+          {
+            "number_of_regions": 1,
+            "mean_information_bits": 0.38563694883564337,
+            "minimum_bits": 4.185164437231492e-10,
+            "maximum_bits": 0.5865010167567583,
+            "fraction_above_0_75_bits": 0.0
+          },
+          {
+            "number_of_regions": 2,
+            "mean_information_bits": 0.6333111274819765,
+            "minimum_bits": 8.593672440326827e-10,
+            "maximum_bits": 0.8302787654837107,
+            "fraction_above_0_75_bits": 0.42857142857142855
+          },
+          {
+            "number_of_regions": 3,
+            "mean_information_bits": 0.7871535617883729,
+            "minimum_bits": 0.48446218863304336,
+            "maximum_bits": 0.9252195385671688,
+            "fraction_above_0_75_bits": 0.8
+          },
+          {
+            "number_of_regions": 4,
+            "mean_information_bits": 0.8796136985423411,
+            "minimum_bits": 0.7375614410398099,
+            "maximum_bits": 0.9623494399245577,
+            "fraction_above_0_75_bits": 0.9714285714285714
+          },
+          {
+            "number_of_regions": 5,
+            "mean_information_bits": 0.9335056868529706,
+            "minimum_bits": 0.8840207133228998,
+            "maximum_bits": 0.9809430144366764,
+            "fraction_above_0_75_bits": 1.0
+          },
+          {
+            "number_of_regions": 6,
+            "mean_information_bits": 0.9640546595293005,
+            "minimum_bits": 0.9528489025917657,
+            "maximum_bits": 0.9809430144453578,
+            "fraction_above_0_75_bits": 1.0
+          },
+          {
+            "number_of_regions": 7,
+            "mean_information_bits": 0.9809430144535994,
+            "minimum_bits": 0.9809430144535994,
+            "maximum_bits": 0.9809430144535994,
+            "fraction_above_0_75_bits": 1.0
+          }
+        ]
+      },
+      {
+        "time": 200,
+        "delta_energy_by_region": {
+          "center": 0.0065651560342163085,
+          "left_inner": 0.00698739551915204,
+          "right_inner": 0.0069870227042081465,
+          "left_middle": 0.0032091071274305016,
+          "right_middle": 0.0032003951591145687,
+          "left_outer": 0.009096940130880277,
+          "right_outer": 0.009095004603568888
+        },
+        "views": {
+          "center_only": {
+            "P_error": 0.13693524227849652,
+            "decision_information_bits": 0.42384413454313163,
+            "signal_norm": 0.0065651560342163085
+          },
+          "left_outer_only": {
+            "P_error": 0.06473986843234442,
+            "decision_information_bits": 0.6540201003669266,
+            "signal_norm": 0.009096940130880277
+          },
+          "right_outer_only": {
+            "P_error": 0.0647806535016382,
+            "decision_information_bits": 0.6538629899358226,
+            "signal_norm": 0.009095004603568888
+          },
+          "both_outer": {
+            "P_error": 0.016018796847338104,
+            "decision_information_bits": 0.8815383042357657,
+            "signal_norm": 0.012863647557507137
+          },
+          "center_plus_both_outer": {
+            "P_error": 0.008041660769669888,
+            "decision_information_bits": 0.9324888955602353,
+            "signal_norm": 0.014442115573466587
+          },
+          "no_observation": {
+            "P_error": 0.5,
+            "decision_information_bits": 0.0,
+            "signal_norm": 0.0
+          },
+          "all_seven": {
+            "P_error": 0.0012945011825388729,
+            "decision_information_bits": 0.9857149867590186,
+            "signal_norm": 0.018076442746772982
+          }
+        },
+        "random_subset_statistics": [
+          {
+            "number_of_regions": 1,
+            "mean_information_bits": 0.41524482466711216,
+            "minimum_bits": 0.12255816362225591,
+            "maximum_bits": 0.6540201003669266,
+            "fraction_above_0_75_bits": 0.0
+          },
+          {
+            "number_of_regions": 2,
+            "mean_information_bits": 0.6657203931474373,
+            "minimum_bits": 0.2307818919848782,
+            "maximum_bits": 0.8815383042357657,
+            "fraction_above_0_75_bits": 0.3333333333333333
+          },
+          {
+            "number_of_regions": 3,
+            "mean_information_bits": 0.8133065293895664,
+            "minimum_bits": 0.5574679636675195,
+            "maximum_bits": 0.9373566364723325,
+            "fraction_above_0_75_bits": 0.7142857142857143
+          },
+          {
+            "number_of_regions": 4,
+            "mean_information_bits": 0.8981790881627283,
+            "minimum_bits": 0.7642762901035856,
+            "maximum_bits": 0.9669688961657025,
+            "fraction_above_0_75_bits": 1.0
+          },
+          {
+            "number_of_regions": 5,
+            "mean_information_bits": 0.9457896344394732,
+            "minimum_bits": 0.8749007356646985,
+            "maximum_bits": 0.9812685438586639,
+            "fraction_above_0_75_bits": 1.0
+          },
+          {
+            "number_of_regions": 6,
+            "mean_information_bits": 0.9718315917489425,
+            "minimum_bits": 0.9575495027848941,
+            "maximum_bits": 0.9836473459996272,
+            "fraction_above_0_75_bits": 1.0
+          },
+          {
+            "number_of_regions": 7,
+            "mean_information_bits": 0.9857149867590186,
+            "minimum_bits": 0.9857149867590186,
+            "maximum_bits": 0.9857149867590186,
+            "fraction_above_0_75_bits": 1.0
+          }
+        ]
+      },
+      {
+        "time": 240,
+        "delta_energy_by_region": {
+          "center": 0.00502843565415217,
+          "left_inner": 0.005972618465952285,
+          "right_inner": 0.0059728347173111035,
+          "left_middle": 0.004235368379553776,
+          "right_middle": 0.00423528591304718,
+          "left_outer": 0.010531703148551997,
+          "right_outer": 0.01053363144116235
+        },
+        "views": {
+          "center_only": {
+            "P_error": 0.2009949626935924,
+            "decision_information_bits": 0.2760864373053702,
+            "signal_norm": 0.00502843565415217
+          },
+          "left_outer_only": {
+            "P_error": 0.039605383070964,
+            "decision_information_bits": 0.75952004926585,
+            "signal_norm": 0.010531703148551997
+          },
+          "right_outer_only": {
+            "P_error": 0.03957791842829001,
+            "decision_information_bits": 0.7596463970545525,
+            "signal_norm": 0.01053363144116235
+          },
+          "both_outer": {
+            "P_error": 0.00652185777968104,
+            "decision_information_bits": 0.9432697403813038,
+            "signal_norm": 0.01489544099875744
+          },
+          "center_plus_both_outer": {
+            "P_error": 0.004393692159736269,
+            "decision_information_bits": 0.9592710382576637,
+            "signal_norm": 0.0157213017169512
+          },
+          "no_observation": {
+            "P_error": 0.5,
+            "decision_information_bits": 0.0,
+            "signal_norm": 0.0
+          },
+          "all_seven": {
+            "P_error": 0.0008519555208828715,
+            "decision_information_bits": 0.9900840772726193,
+            "signal_norm": 0.018825043045139198
+          }
+        },
+        "random_subset_statistics": [
+          {
+            "number_of_regions": 1,
+            "mean_information_bits": 0.41961209984766096,
+            "minimum_bits": 0.2047418127518228,
+            "maximum_bits": 0.7596463970545525,
+            "fraction_above_0_75_bits": 0.2857142857142857
+          },
+          {
+            "number_of_regions": 2,
+            "mean_information_bits": 0.6721736843634089,
+            "minimum_bits": 0.36791339895559083,
+            "maximum_bits": 0.9432697403813038,
+            "fraction_above_0_75_bits": 0.5238095238095238
+          },
+          {
+            "number_of_regions": 3,
+            "mean_information_bits": 0.8207458267886186,
+            "minimum_bits": 0.5431200948279832,
+            "maximum_bits": 0.9644632620173059,
+            "fraction_above_0_75_bits": 0.7142857142857143
+          },
+          {
+            "number_of_regions": 4,
+            "mean_information_bits": 0.9057666614666231,
+            "minimum_bits": 0.7115007284543585,
+            "maximum_bits": 0.9777700263780912,
+            "fraction_above_0_75_bits": 0.9142857142857143
+          },
+          {
+            "number_of_regions": 5,
+            "mean_information_bits": 0.9527864718199046,
+            "minimum_bits": 0.8181939767033487,
+            "maximum_bits": 0.9840713215291584,
+            "fraction_above_0_75_bits": 1.0
+          },
+          {
+            "number_of_regions": 6,
+            "mean_information_bits": 0.9776732852227044,
+            "minimum_bits": 0.9572261185076063,
+            "maximum_bits": 0.9874304786028021,
+            "fraction_above_0_75_bits": 1.0
+          },
+          {
+            "number_of_regions": 7,
+            "mean_information_bits": 0.9900840772726193,
+            "minimum_bits": 0.9900840772726193,
+            "maximum_bits": 0.9900840772726193,
+            "fraction_above_0_75_bits": 1.0
+          }
+        ]
+      }
+    ]
+  },
+  "wave_correlation_control": {
+    "fixed_time": 65,
+    "sample_dx": 0.1,
+    "histories": {
+      "-1": {
+        "total_energy": 1.5421256876702998,
+        "energy_left": 0.7710628438351499,
+        "energy_right": 0.77106284383515,
+        "left_signed_amplitude": 1.0,
+        "right_signed_amplitude": -1.0,
+        "middle_max_abs": 0.0
+      },
+      "1": {
+        "total_energy": 1.5421256876702998,
+        "energy_left": 0.7710628438351499,
+        "energy_right": 0.77106284383515,
+        "left_signed_amplitude": 1.0,
+        "right_signed_amplitude": 1.0,
+        "middle_max_abs": 0.0
+      }
+    },
+    "joint_relative_phase_history": {
+      "0.25": {
+        "single_region_information_bits": 0.0,
+        "combined_sign_parity_error": 6.334047753112123e-05,
+        "combined_sign_decision_info_bits": 0.9990252431250608,
+        "after_losing_either_region_bits": 0.0
+      },
+      "0.35": {
+        "single_region_information_bits": 0.0,
+        "combined_sign_parity_error": 0.004265597284957433,
+        "combined_sign_decision_info_bits": 0.9602759846088079,
+        "after_losing_either_region_bits": 0.0
+      },
+      "0.5": {
+        "single_region_information_bits": 0.0,
+        "combined_sign_parity_error": 0.04446512688903926,
+        "combined_sign_decision_info_bits": 0.7375972416746943,
+        "after_losing_either_region_bits": 0.0
+      },
+      "1.0": {
+        "single_region_information_bits": 0.0,
+        "combined_sign_parity_error": 0.2669675286628039,
+        "combined_sign_decision_info_bits": 0.16292050436330452,
+        "after_losing_either_region_bits": 0.0
+      }
+    },
+    "redundant_global_polarity_history": {
+      "0.25": {
+        "single_region_decision_info_bits": 0.9994809356079342,
+        "both_regions_decision_info_bits": 0.9999997811244765,
+        "one_region_lost_decision_info_bits": 0.9994809356079342
+      },
+      "0.35": {
+        "single_region_decision_info_bits": 0.9779613914726621,
+        "both_regions_decision_info_bits": 0.9995564989451736,
+        "one_region_lost_decision_info_bits": 0.9779613914726621
+      },
+      "0.5": {
+        "single_region_decision_info_bits": 0.8433849138748962,
+        "both_regions_decision_info_bits": 0.9761880351141595,
+        "one_region_lost_decision_info_bits": 0.8433849138748962
+      },
+      "1.0": {
+        "single_region_decision_info_bits": 0.36891723259445797,
+        "both_regions_decision_info_bits": 0.6025969807153309,
+        "one_region_lost_decision_info_bits": 0.36891723259445797
+      }
+    },
+    "monte_carlo": {
+      "trials": 1000000,
+      "sigma": 0.35,
+      "empirical_joint_error": 0.004318,
+      "analytic_joint_error": 0.004265597284957433
+    }
+  }
+}

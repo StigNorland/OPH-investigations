@@ -1,0 +1,27 @@
+{
+  "checks": [
+    {
+      "name": "M1: reversed force loses scalar-source residual",
+      "passed": true
+    },
+    {
+      "name": "M2: omitted reciprocal mixed Hessian hides full instability",
+      "passed": true
+    },
+    {
+      "name": "M3: fourth independent K4 loop rejected",
+      "passed": true
+    },
+    {
+      "name": "M4: local stability cannot certify global vacuum",
+      "passed": true
+    },
+    {
+      "name": "M5: source replay not independent evidence",
+      "passed": true,
+      "boundary": "Independent stage certificate requires an inventory-keyed stages list; original-source replay carries cells and is refused as that certificate."
+    }
+  ],
+  "status": "PASS",
+  "boundary": "M5 is a manual provenance boundary; the other four are mathematical counterexample sensitivity checks, not runtime mutation of every stage."
+}

@@ -1,0 +1,145 @@
+Running phi4 collision
+start/end energy 3.2721937500174363 3.272141620247933 max energy drift 5.937833269431536e-05
+ t 0 cores [-24.  24.] radiation 1.642834873039241e-16 inner 8.280556544823302e-17
+ t 30 cores [-6.62  6.62] radiation 9.350780775096754e-07 inner 8.795241894652209e-08
+ t 55 cores [-6.75  6.75] radiation 1.6440782639915654e-06 inner 3.971014134845659e-07
+ t 80 cores [-18.59  18.59] radiation 0.03540910106162147 inner 0.006787957004951047
+ t 110 cores [-32.8  32.8] radiation 0.05054897917310219 inner 0.0046708221950849645
+ t 140 cores [-47.05  47.05] radiation 0.06080752617687924 inner 0.008886205387102584
+ t 170 cores [-61.29  61.29] radiation 0.06960566421946139 inner 0.008300257529301438
+ t 200 cores [-75.51  75.51] radiation 0.07731198867770497 inner 0.006987420186518404
+ t 240 cores [-94.48  94.48] radiation 0.08614035037084102 inner 0.005972641558358723
+Running phi4 separating
+start/end energy 3.2721937500174363 3.2721937573743674 max energy drift 8.324098521583778e-08
+ t 0 cores [-24.  24.] radiation 1.642834873039241e-16 inner 8.280556544823302e-17
+ t 30 cores [-41.38  41.38] radiation 1.2262611811067913e-06 inner 5.380622790244185e-08
+ t 55 cores [-55.86  55.86] radiation 1.5844373926181157e-06 inner 2.850983444149484e-07
+ t 80 cores [-70.34  70.34] radiation 1.6386838992720532e-06 inner 2.2974516954723096e-07
+ t 110 cores [-87.72  87.72] radiation 1.66253929022264e-06 inner 8.581217267291209e-08
+ t 140 cores [-105.1  105.1] radiation 1.5702380258182702e-06 inner 5.255206218933576e-08
+ t 170 cores [-122.48  122.48] radiation 1.4623916087361396e-06 inner 3.329450011994868e-08
+ t 200 cores [-139.86  139.86] radiation 1.4789109074658952e-06 inner 2.4667366364192807e-08
+ t 240 cores [-163.03  163.03] radiation 1.5493897038169685e-06 inner 2.3092406437695706e-08
+Running sine_gordon collision
+start/end energy 19.637816780946284 19.637816778465996 max energy drift 6.41388240296692e-08
+ t 0 cores [-24.  24.] radiation 1.1335768331837336e-07 inner 5.6594382448786775e-08
+ t 30 cores [-6.61  6.61] radiation 1.4795334315822509e-06 inner 1.9465119324355053e-07
+ t 55 cores [-8.77  8.77] radiation 7.137546311623327e-06 inner 2.8796012303513153e-06
+ t 80 cores [-23.26  23.26] radiation 2.2684342979670528e-05 inner 6.980627809535217e-06
+ t 110 cores [-40.66  40.66] radiation 2.6979929062607758e-05 inner 1.5498684437185693e-06
+ t 140 cores [-58.05  58.05] radiation 2.813205447037902e-05 inner 8.746822228944352e-07
+ t 170 cores [-75.44  75.44] radiation 2.8882119426110042e-05 inner 3.173154440854481e-07
+ t 200 cores [-92.83  92.83] radiation 2.9199381398828494e-05 inner 1.3272931029927268e-07
+ t 240 cores [-116.02  116.02] radiation 2.9449415217757508e-05 inner 9.243822351899276e-08
+Running sine_gordon separating
+start/end energy 19.637816780946284 19.637816745726752 max energy drift 5.672691116842543e-08
+ t 0 cores [-24.  24.] radiation 1.1335768331837336e-07 inner 5.6594382448786775e-08
+ t 30 cores [-41.39  41.39] radiation 5.479665914193228e-06 inner 1.6930160425096293e-07
+ t 55 cores [-55.88  55.88] radiation 7.2789611868511975e-06 inner 5.658785620808968e-07
+ t 80 cores [-70.38  70.38] radiation 7.509820117410683e-06 inner 2.1909032171896324e-07
+ t 110 cores [-87.77  87.77] radiation 7.797376791624865e-06 inner 8.97194144837632e-08
+ t 140 cores [-105.16  105.16] radiation 7.347147949559798e-06 inner 7.906697034791862e-08
+ t 170 cores [-122.55  122.55] radiation 7.7713188081478e-06 inner 4.898976914712169e-08
+ t 200 cores [-139.94  139.94] radiation 7.910094521282718e-06 inner 4.743533454612644e-08
+ t 240 cores [-163.13  163.13] radiation 8.037739776873297e-06 inner 4.071983606308148e-08
+
+Measured distinguishability: phi4 vs outward equal-energy control
+TIME 0 cores [-24.  24.]
+center dE= 0.0 MI_noisy_hard= 0.0
+left_inner dE= 0.0 MI_noisy_hard= 0.0
+right_inner dE= 0.0 MI_noisy_hard= 0.0
+left_middle dE= 0.0 MI_noisy_hard= 0.0
+right_middle dE= 0.0 MI_noisy_hard= 0.0
+left_outer dE= 0.0 MI_noisy_hard= 0.0
+right_outer dE= 0.0 MI_noisy_hard= 0.0
+TIME 30 cores [-6.62  6.62]
+center dE= -8e-07 MI_noisy_hard= 0.0
+left_inner dE= 0.0 MI_noisy_hard= 0.0
+right_inner dE= 0.0 MI_noisy_hard= 0.0
+left_middle dE= 0.0 MI_noisy_hard= 0.0
+right_middle dE= 0.0 MI_noisy_hard= 0.0
+left_outer dE= 0.0 MI_noisy_hard= 0.0
+right_outer dE= 0.0 MI_noisy_hard= 0.0
+TIME 55 cores [-6.75  6.75]
+center dE= -2e-07 MI_noisy_hard= 0.0
+left_inner dE= 1e-07 MI_noisy_hard= 0.0
+right_inner dE= 1e-07 MI_noisy_hard= 0.0
+left_middle dE= -0.0 MI_noisy_hard= 0.0
+right_middle dE= -0.0 MI_noisy_hard= 0.0
+left_outer dE= 0.0 MI_noisy_hard= 0.0
+right_outer dE= 0.0 MI_noisy_hard= 0.0
+TIME 80 cores [-18.59  18.59]
+center dE= 0.0211009 MI_noisy_hard= 0.40102
+left_inner dE= 0.0067877 MI_noisy_hard= 0.05153
+right_inner dE= 0.0067849 MI_noisy_hard= 0.05149
+left_middle dE= 1e-07 MI_noisy_hard= 0.0
+right_middle dE= 1e-07 MI_noisy_hard= 0.0
+left_outer dE= 0.0 MI_noisy_hard= 0.0
+right_outer dE= 0.0 MI_noisy_hard= 0.0
+TIME 110 cores [-32.8  32.8]
+center dE= 0.0122142 MI_noisy_hard= 0.15754
+left_inner dE= 0.0046707 MI_noisy_hard= 0.02474
+right_inner dE= 0.0046702 MI_noisy_hard= 0.02473
+left_middle dE= 0.0003486 MI_noisy_hard= 0.00014
+right_middle dE= 0.0003137 MI_noisy_hard= 0.00011
+left_outer dE= -0.0 MI_noisy_hard= 0.0
+right_outer dE= -0.0 MI_noisy_hard= 0.0
+TIME 140 cores [-47.05  47.05]
+center dE= 0.0095882 MI_noisy_hard= 0.10022
+left_inner dE= 0.0088862 MI_noisy_hard= 0.08671
+right_inner dE= 0.0088871 MI_noisy_hard= 0.08672
+left_middle dE= 0.013246 MI_noisy_hard= 0.18261
+right_middle dE= 0.0132443 MI_noisy_hard= 0.18257
+left_outer dE= -1e-07 MI_noisy_hard= 0.0
+right_outer dE= -1e-07 MI_noisy_hard= 0.0
+TIME 170 cores [-61.29  61.29]
+center dE= 0.0079335 MI_noisy_hard= 0.06974
+left_inner dE= 0.0083002 MI_noisy_hard= 0.07608
+right_inner dE= 0.0083016 MI_noisy_hard= 0.0761
+left_middle dE= 0.0072387 MI_noisy_hard= 0.0584
+right_middle dE= 0.0071946 MI_noisy_hard= 0.05771
+left_outer dE= 2e-07 MI_noisy_hard= 0.0
+right_outer dE= 2e-07 MI_noisy_hard= 0.0
+TIME 200 cores [-75.51  75.51]
+center dE= 0.0065652 MI_noisy_hard= 0.04829
+left_inner dE= 0.0069874 MI_noisy_hard= 0.05453
+right_inner dE= 0.006987 MI_noisy_hard= 0.05452
+left_middle dE= 0.0032091 MI_noisy_hard= 0.01175
+right_middle dE= 0.0032004 MI_noisy_hard= 0.01169
+left_outer dE= 0.0090969 MI_noisy_hard= 0.09068
+right_outer dE= 0.009095 MI_noisy_hard= 0.09064
+TIME 240 cores [-94.48  94.48]
+center dE= 0.0050284 MI_noisy_hard= 0.02862
+left_inner dE= 0.0059726 MI_noisy_hard= 0.04013
+right_inner dE= 0.0059728 MI_noisy_hard= 0.04014
+left_middle dE= 0.0042354 MI_noisy_hard= 0.02039
+right_middle dE= 0.0042353 MI_noisy_hard= 0.02039
+left_outer dE= 0.0105317 MI_noisy_hard= 0.11964
+right_outer dE= 0.0105336 MI_noisy_hard= 0.11968
+
+L2 field distinguishability at fixed late times
+t 140
+center 0.1168899
+left_inner 0.1125192
+right_inner 0.1125192
+left_middle 10.9662988
+right_middle 10.9498594
+left_outer 0.0007647
+right_outer 0.0007647
+t 200
+center 0.1024312
+left_inner 0.084106
+right_inner 0.084106
+left_middle 7.5482371
+right_middle 7.5242751
+left_outer 8.8501006
+right_outer 8.8501006
+t 240
+center 0.0661435
+left_inner 0.0928254
+right_inner 0.0928254
+left_middle 0.0783508
+right_middle 0.0781574
+left_outer 11.8343007
+right_outer 11.8343007
+DONE

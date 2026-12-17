@@ -1,0 +1,20 @@
+DM-28b graph control: vertices 12 edges 30 cycle rank 19
+Laplacian eigenvalues [-0.          2.76393202  2.76393202  2.76393202  6.          6.
+  6.          6.          6.          7.23606798  7.23606798  7.23606798]
+unit-edge residual energy 0.3166666666666666 nonzero edges 26
+divergence error 7.602127518412197e-16
+slab 0.01 free K/k=0.009999674376 error=7.696e-07
+slab 0.01 pinned K/k=100.0033333 error=4.241e-11
+slab 0.1 free K/k=0.09966799446 error=1.62e-09
+slab 0.1 pinned K/k=10.03331115 error=1.656e-09
+slab 1.0 free K/k=0.7615942337 error=1.021e-07
+slab 1.0 pinned K/k=1.31303548 error=1.48e-07
+slab 5.0 free K/k=0.999912328 error=3.124e-06
+slab 5.0 pinned K/k=1.00009393 error=3.126e-06
+maximum slab relative error 3.125940525317006e-06
+DM-27 fixed-sum uniform residual control: passed
+DM-30 at x 2.1 u_compact 1.7603355897823696 u_extended 2.556844939931902
+DM-30 at x 4.0 u_compact 0.13822775585441127 u_extended 0.2007724777967978
+DM-30 at x 6.0 u_compact 0.012471394993145398 u_extended 0.01811440009916411
+DM-30 ratio extended/compact 1.4524758544750007
+Scope: no dynamic repair, defect Hessian, phase formation, tensor or physical gravity simulation rerun.
