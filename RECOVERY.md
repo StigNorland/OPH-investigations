@@ -31,7 +31,7 @@ The Nov 11 evening EM sequence uses 33 independently of the earlier atom–dimer
 | E040 | Nov 12 08:36 | Pinned five-site equilibrium changes from (0.05, 0.10, 0.05) to (0.06, 0.12, 0.06). |
 | E041 | Nov 14 09:36 | One anchored particle and another uniform over eleven other ports give 35/198 at port zero. |
 | E042 | Nov 14 09:44 | Eight-site source with a Z₀ kick. Energy change 1.82586119506 and initial contrast 0.67095014. |
-| E043 | Nov 14 10:20 | Nearest contrast −0.621905 at t = 1 and stationary exterior difference +0.184973 at t = 0.5. Check index order in the [new results](results/reconstructed/response.json). |
+| E043 | Nov 14 10:20 | Nearest contrast −0.621905 at t = 1 and stationary exterior difference +0.184973 at t = 0.5. A focused reading of the earlier correction gives χ₀₁ for the nearest-neighbor table. [Direct kick checks](FOLLOWUP.md) confirm the order. |
 | E044–045 | Nov 14 10:57 and 11:15 | Edge and face waves. Vertex tensor divergence applied to neighboring differences has rank 36. Seven modes at squared frequency 6. |
 
 ## Time series
@@ -49,7 +49,7 @@ The [bridge record](results/reconstructed/bridge.json) follows the separate time
 
 Oct 12–15 structural SSV replies supply the pinned scalar field, local energy identity, simplex flatness function, radial trial profile and the early tetrahedral model. In particular, the Oct 13 replies at 22:05, 22:16 and 23:02 separate the isolated simplex, the five-cell equilibrium and the transfer test. The October coupling 0.4 differs from the later DM-32 value 0.35.
 
-Nov 18 replies at 17:37, 18:21 and 23:41 identify the signed-density expression, the agreement resolvent and the capacity energy. Nov 19 replies at 07:00, 08:37 and 08:46 identify the collision equation, pulse scales, 3D box and candidate gravity kernels. The exact initial data and remnant estimator remain missing. See [collision choices](METHODS.md#dark-matter).
+Nov 18 replies at 17:37, 18:21 and 23:41 identify the signed-density expression, the agreement resolvent and the capacity energy. Nov 19 replies at 07:00, 08:37 and 08:46 identify the collision equation, pulse scales, 3D box and candidate gravity kernels. At the four spacings 0.2, 0.1, 0.05, 0.025 the reported charges were 2.033, 2.269, 2.330, 2.461 and the corresponding rest-energy ratios 0.857, 0.801, 0.791, 0.786. The exact initial data and remnant estimator remain missing. See [collision choices](METHODS.md#dark-matter).
 
 ## Geometry and propagation
 

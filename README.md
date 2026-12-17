@@ -1,6 +1,6 @@
 # OPH investigations
 
-[Run record](results/README.md) · [Methods and coverage](METHODS.md) · [Research recap](RECAP.md) · [Inventory](INVENTORY.md) · [Recovery notes](RECOVERY.md)
+[Follow-up findings](FOLLOWUP.md) · [Run record](results/README.md) · [Methods and coverage](METHODS.md) · [Research recap](RECAP.md) · [Inventory](INVENTORY.md) · [Recovery notes](RECOVERY.md)
 
 Independent research notes and experiments on [Observer Patch Holography](https://github.com/FloatingPragma/observer-patch-holography), gravity, dark matter and inertia. This local collection includes separate Screen-State View (SSV) models. It is incomplete.
 
@@ -23,6 +23,17 @@ python -m unittest discover -s tests -v
 Use `python run.py all` for the full run, including long simulations and a local C++ build. Each invocation verifies the archive, creates a new directory under `.scratch/` and prints its location. Use `--out .scratch/my-run` to choose a new path. Each suite writes a JSON report. The packaged replays also leave working files and logs. The runner executes trusted archived Python and C++ locally. Its fresh working directories prevent accidental overwrites but do not sandbox those programs.
 
 Exit 0 means every requested check passed. Exit 1 signals comparisons requiring review, currently expected for `bridge` and `bridge12`. Exit 2 indicates a suite execution or command-line error. Inspect the individual checks even when the command succeeds. The included unit tests check archive and result integrity as well as fast numerical controls.
+
+## Follow-up diagnostics
+
+The [follow-up](FOLLOWUP.md) adds 33 independent checks in four suites. All passed, including the check that the literal E101 mismatch is retained. The three original discrepancies remain in the baseline. The follow-up distinguishes preparation and time-step sensitivity, recalculates both cube models, checks probe direction with physical kicks, computes E071 statistics and tests local charge at four spatial resolutions.
+
+```sh
+python3 -m instruments.followup --list
+python3 -m instruments.followup all
+```
+
+The E219 refinement suite requires g++ with C++17. Its [plot](results/followup/collision-readout.png) illustrates why the binding criterion is sensitive to the measurement window.
 
 ## Scope
 

@@ -32,6 +32,12 @@ The [November audit](archive/gravity/OPH_Gravity_Red_Team.md) and [corrections](
 * **E020.** The corrected finite run reports near-minus-far phase 0.11666169 radians at τ = 2, replacing 0.11389 for that comparison. In a separate diagnostic, reversing the Weyl hopping sign at fixed coordinates reproduces the older far-source values. This isolates a candidate convention difference. The original program is missing.
 * **E022.** The cutoff estimate applies to the specified exchange operator. Extending it to the native operator requires control of omitted channels. The later [three-body work](INVENTORY.md#three-body-follow-up) should be reviewed under its own assumptions.
 
+## Further numerical corrections
+
+The [follow-up calculations](FOLLOWUP.md) distinguish the direction of the transient E043 response and the hopping choices behind E107. The quoted −0.621905 is the change read at site 0 after probing site 1. In the reverse direction the value is −0.406173. For E107, both independently solved cubes satisfy the lower-bound inequality. The four old numbers combine coefficients from the signed model with the spectrum of the ordinary cube. They should be retired as a model-specific table.
+
+The reconstructed one-dimensional DM-19 collision has two charge concentrations of different sign in each half-box. Selection and time-step sensitivity preclude a robust claim of binding from these runs.
+
 ## Question for the maintainers
 
 Which current native preparation and observable should represent a persistent gravitating source and a calibrated exterior clock? A mapping to the current law would let us test whether the zero-contact control survives and identify the mechanism responsible for any departure. The first contribution to consider is a version-pinned clock replay with both controls, after the [method and revision review](METHODS.md).

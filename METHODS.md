@@ -1,6 +1,6 @@
 # Reconstruction notebook
 
-17 December 2026 · [Run instructions](README.md) · [Comparison results](results/README.md) · [Catalogue](INVENTORY.md)
+17 December 2026 · [Follow-up diagnostics](FOLLOWUP.md) · [Run instructions](README.md) · [Comparison results](results/README.md) · [Catalogue](INVENTORY.md)
 
 Each name in the second column is an argument to `python3 run.py`. **Replay** runs surviving code. **Reconstruction** implements reported mathematics or a protocol afresh. **Control** tests a narrower statement. **Alternative** fills a gap with explicit choices. A single suite can contain more than one kind of evidence. The code and the recorded inputs take precedence over summaries. All quantities use the original model units unless indicated. Complex numbers in JSON are pairs of real and imaginary parts.
 
@@ -51,7 +51,7 @@ The torus has 24,804 three-fermion basis vectors, 1,404 contact configurations a
 | E072–074 | native | Single-edge Echo, memory selection rules, an isolated-cell clock and propagation scan, double-load count and adjacency cost. No complete federation evolution or event history. |
 | E079 | clock | Replay of the historical [stationary exterior clock](archive/audit/oph-stationary-field-replay/protocol.md) including overlap and changed preparation. The source has no calibrated gravitational mass in this test. |
 
-**Protected spin response.** Use the cube edges once, staggered sign (−1) to the Hamming weight, spin exchange Sᵢ·Sⱼ − 1/4 and transverse term −εᵢ Sᵢˣ/4. The excited state is Z₀ applied to the ground state. Time averaging preserves coherence inside each degenerate energy block, grouped within 10⁻¹⁰. For χᵢⱼ = −i⟨[Xᵢ(t),Xⱼ]⟩, i is read and j is driven. The retrieved table labeled 10 fits **read 0, drive 1**. At t = 1 its difference is −0.621905. The other direction gives −0.406173. The stationary site-1 difference at t = 0.5 is +0.184973. Both directions are saved.
+**Protected spin response.** Use the cube edges once, staggered sign (−1) to the Hamming weight, spin exchange Sᵢ·Sⱼ − 1/4 and transverse term −εᵢ Sᵢˣ/4. The excited state is Z₀ applied to the ground state. Time averaging preserves coherence inside each degenerate energy block, grouped within 10⁻¹⁰. For χᵢⱼ = −i⟨[Xᵢ(t),Xⱼ]⟩, i is read and j is driven. An early summary labeled the table 10. The [ordering check](FOLLOWUP.md) and a later retrieval agree on **read 0, drive 1**, or χ₀₁. At t = 1 its difference is −0.621905. The other direction gives −0.406173. The stationary site-1 difference at t = 0.5 is +0.184973. Both directions are saved.
 
 **Tensor test.** Sum the contraction of unit edge direction with each neighboring tensor difference. The 36 independent rows act on 60 symmetric traceless components. Of 24 admissible configurations, five constant and seven oscillating modes are individually preserved Laplacian eigenmodes. The latter have squared frequency 6. Projecting the Laplacian onto the allowed subspace closes the constraints at the cost of a nonlocal projection.
 
