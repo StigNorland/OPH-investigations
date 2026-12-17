@@ -1,4 +1,6 @@
-# Instrument audit and rerun order
+# Original instrument audit and rerun order
+
+**Historical snapshot.** This was the initial file inspection. See [methods and coverage](METHODS.md) and [the actual run record](results/README.md) for the subsequent reconstruction and verdicts.
 
 This is a file inspection on 17 December 2026. **No instrument was executed or changed in this pass.** “Present” means a source file exists. “Embedded” means the source survives inside a document. “Partial” means only some reported calculations are covered. Historical checks in the November ledger keep their original dates.
 
@@ -30,7 +32,7 @@ This is a file inspection on 17 December 2026. **No instrument was executed or c
 | E504 | [Steering and release](archive/ssv/SSV-Steering-Experiment/README-steering.md) | Separate steering, release check and benchmark. |
 | E505 | [Write energy](archive/ssv/SSV-Write-Energy/README.md) | Clock, write, drive and benchmark programs share a solver. |
 
-## Uncovered work
+## Gaps at intake
 
 * **Early OPH.** E002–017 and E021 lack a complete standalone implementation here. The E012 correction is analytical. E001 and E018–022 also need coverage beyond the partial checks above.
 * **Three-body branch.** Recover the protocols behind E023–029 and numerical parts of E031–033. E030 cannot stand in for the other operators. Establish the identity of E034–043 before allocating work.

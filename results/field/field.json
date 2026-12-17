@@ -1,0 +1,37 @@
+{
+  "scope": "E503",
+  "checks": {
+    "deform_n288_dt16_L0.csv": true,
+    "deform_n288_dt16_L4.csv": true,
+    "fast_n288_dt16_L0.csv": true,
+    "fast_n288_dt16_L4.csv": true,
+    "fast_n384_dt20_L0.csv": true,
+    "fast_n384_dt20_L4.csv": true,
+    "free_n288_dt16_L0.csv": true,
+    "half_n288_dt16_L0.csv": true,
+    "half_n288_dt16_L4.csv": true,
+    "reference.csv": true,
+    "rest_n288_dt16_L0.csv": true,
+    "rest_n288_dt16_L4.csv": true,
+    "results.csv": true,
+    "slow_n288_dt16_L0.csv": true,
+    "slow_n288_dt16_L4.csv": true,
+    "slow_n384_dt20_L0.csv": true,
+    "slow_n384_dt20_L4.csv": true,
+    "steer_n192_dt10_L0.csv": true,
+    "steer_n192_dt10_L4.csv": true,
+    "steer_n288_dt16_L0.csv": true,
+    "steer_n288_dt16_L1.csv": true,
+    "steer_n288_dt16_L2.csv": true,
+    "steer_n288_dt16_L4.csv": true,
+    "steer_n288_dt16_L8.csv": true,
+    "steer_n288_dt24_L0.csv": true,
+    "steer_n288_dt24_L4.csv": true,
+    "steer_n384_dt20_L0.csv": true,
+    "steer_n384_dt20_L4.csv": true
+  },
+  "programs": [
+    "run",
+    "analyze"
+  ]
+}

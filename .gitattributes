@@ -1,1 +1,2 @@
 archive/** -text
+results/**/*.csv -text whitespace=cr-at-eol

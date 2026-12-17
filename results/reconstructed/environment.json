@@ -1,0 +1,40 @@
+{
+  "suites": [
+    "structure",
+    "scaling",
+    "geometry",
+    "waves",
+    "response",
+    "bridge",
+    "native",
+    "continuum",
+    "cube",
+    "fermions",
+    "collisions"
+  ],
+  "python": "3.12.3",
+  "machine": "x86_64",
+  "numpy": "2.4.6",
+  "scipy": "1.17.1",
+  "mpmath": "1.3.0",
+  "blas_threads_requested": 1,
+  "sha256": {
+    "run.py": "cb66301a192e4e864faeb98db69527b824ce90004d752df000de3e69fd670307",
+    "verify.py": "3728ed721014893fcc3bbb6c98fdf94e31fcca1ae4e62966b91be98459988c8f",
+    "SHA256SUMS": "34a25557c15448bb54829d00f248b1c4f41e34443fe018bf8fa02920ac5a72ee",
+    "instruments/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "instruments/replay.py": "a0428c6b53b5ddea85a3c7795027f24d246515c93c9bd68ae0393037aa15e0da",
+    "instruments/bridge.py": "263f93402438270a9775b72f93b1460138481b1cb48c693ac1bc48d8548f549f",
+    "instruments/collisions.py": "f30f3092fd56edf4aa3672bcfd31a0123ba46432d06e5274c4580da3e50466d2",
+    "instruments/continuum.py": "fdbc776f8a2c47b3ca941ddd770b6e93ef29a2aaa1cece887eb7c1cd8a19c5c2",
+    "instruments/cube.py": "1b82d630ecc545bfb5d1175bd8cbad01500c1fc67a7e2d3ea14f470c01793ea5",
+    "instruments/fermions.py": "ba01c734773169119a84f874328e0c95a3b9982a3d3bc8472cca648e8b1df377",
+    "instruments/geometry.py": "283ad8ef2625ec93c7863e2ec40a727cf31402033bf5d156af9e183ae4e65226",
+    "instruments/native.py": "b0b876a21a89f4d9f4d54c969bf5dc03697720f1298b1d4ebca3b29eacef1c33",
+    "instruments/response.py": "f19d0f7c2259d0b8798e0d634b0ac64593095085aff72f323795cc53be75a9f4",
+    "instruments/scaling.py": "6d0a1170f4a70bf7aa24acde71ac412be664ea664494b9b5d11541331524c262",
+    "instruments/structure.py": "87875e20a843bca95b1f134d4625a0b59896aa056382ad1393715547457f561b",
+    "instruments/waves.py": "7c4228286203728cd4a69a4a5263a38eebeb073427bd42d42f7c18d5880a2ed4"
+  },
+  "matplotlib": "3.11.0"
+}

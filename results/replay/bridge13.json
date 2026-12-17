@@ -1,0 +1,23 @@
+{
+  "scope": "E113",
+  "checks": {
+    "main_prior_then_coast.csv": true,
+    "main_prior_turn.csv": true,
+    "main_slow16.csv": true,
+    "main_slow32.csv": true,
+    "main_slow64.csv": true,
+    "main_straight.csv": true,
+    "main_turn.csv": true,
+    "refined_prior_then_coast.csv": true,
+    "refined_prior_turn.csv": true,
+    "refined_slow16.csv": true,
+    "refined_slow32.csv": true,
+    "refined_slow64.csv": true,
+    "refined_straight.csv": true,
+    "refined_turn.csv": true,
+    "results.json": true
+  },
+  "programs": [
+    "run"
+  ]
+}

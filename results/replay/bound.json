@@ -1,0 +1,14 @@
+{
+  "scope": "E030",
+  "checks": {
+    "enclosure below unity": true
+  },
+  "log": [
+    "energy subdivisions 256, angular cells per axis 512",
+    "regular intervals 5760, origin intervals 256",
+    "origin weighted density <= 0.905241458175868",
+    "origin Schur ratios <= 0.857051643683062",
+    "regular Schur ratios <= 0.976849408929704 at [0.00112152099609375, 0.001125335693359375]",
+    "overall enclosure <= 0.976849408929704"
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "scope": "E201\u2013232 selected independent controls, E115",
+  "checks": {
+    "control_results.json": true,
+    "dm32_results.json": true,
+    "dm29-results.txt": true,
+    "bond": true,
+    "archived DM thresholds": true
+  },
+  "bond_probe": [
+    {
+      "defect_sites": [
+        0,
+        2
+      ],
+      "stationarity_residual": 1.1102230246251565e-16,
+      "lowest_positive_curvature": 1.813057710141304e-05,
+      "multiplicity": 3,
+      "soft_subspace_overlap_ratio": 1.7704912027226839e-15,
+      "probe_norm": 0.007774851504678409,
+      "positive_subspace_overlap_ratio": 0.9999999999999992,
+      "next_distinct_curvature": 2.1742077946354997e-05
+    },
+    {
+      "defect_sites": [
+        0,
+        1
+      ],
+      "stationarity_residual": 1.1102230246251565e-16,
+      "lowest_positive_curvature": 2.409976727516435e-06,
+      "multiplicity": 3,
+      "soft_subspace_overlap_ratio": 8.999321782098478e-16,
+      "probe_norm": 0.005486779603354496,
+      "positive_subspace_overlap_ratio": 0.9999999999999996,
+      "next_distinct_curvature": 2.7534724067120104e-06
+    }
+  ],
+  "curvature_ratio": 7.523133686065605
+}

@@ -1,0 +1,25 @@
+{
+  "scope": "E430, E434\u2013439",
+  "checks": {
+    "SSV_Experiment_30_trace.csv": true,
+    "SSV_Experiment_34_measurements.csv": true,
+    "SSV_Experiment_34_shape_trace.csv": true,
+    "SSV_Experiment_35_results.json": true,
+    "SSV_Experiment_36_trace.csv": true,
+    "SSV_Experiment_37_trace.csv": true,
+    "SSV_Experiment_39_results.json": true,
+    "E439 assertions": true,
+    "E438 log": true
+  },
+  "programs": [
+    "SSV_Experiment_30",
+    "SSV_Experiment_34",
+    "SSV_Experiment_34_checks",
+    "SSV_Experiment_34_shape",
+    "SSV_Experiment_35",
+    "SSV_Experiment_36",
+    "SSV_Experiment_37",
+    "SSV_Experiment_38",
+    "SSV_Experiment_39"
+  ]
+}

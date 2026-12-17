@@ -1,0 +1,22 @@
+{
+  "scope": "E502",
+  "checks": {
+    "balanced_north.csv": true,
+    "balanced_south.csv": true,
+    "coast.csv": true,
+    "erased.csv": true,
+    "free_balanced_north.csv": true,
+    "free_balanced_south.csv": true,
+    "free_north.csv": true,
+    "free_south.csv": true,
+    "north.csv": true,
+    "results.json": true,
+    "smooth_north.csv": true,
+    "smooth_south.csv": true,
+    "south.csv": true,
+    "stop.csv": true
+  },
+  "programs": [
+    "direction"
+  ]
+}

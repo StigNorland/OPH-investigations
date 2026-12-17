@@ -1,0 +1,130 @@
+{
+  "checks": {
+    "E302 confined pulse example": true,
+    "E306 local continuity": true,
+    "E304 pinned scalar field": true,
+    "E307 invariant interval": true,
+    "E311 boosted kink": true,
+    "E312 planar stress trace": true,
+    "E313 trial profile": true,
+    "E314 ring": true,
+    "E315 static elimination": true,
+    "E315 multiplets": true,
+    "E316 original stiffness": true,
+    "E317 restricted energy and lower phase": true,
+    "E330 Gaussian equilibrium": true,
+    "E331 free scale": true,
+    "E305 E335 TT and lattice zero": true,
+    "E336 double curl": true,
+    "E337 three vector copies": true
+  },
+  "pulse_final_positive_sites": [
+    19,
+    20,
+    21
+  ],
+  "pulse_final_center": 0.44319925740648825,
+  "pulse_positive_count_range_last_five": [
+    3,
+    3
+  ],
+  "trial_soliton_A_B_radius_energy": [
+    50.69303871694058,
+    106.91398949538753,
+    1.4522557517801349,
+    147.23851410378003
+  ],
+  "simplex_spectrum": [
+    -1.1131427216608678e-15,
+    -1.3709685269812878e-16,
+    1.43410714048254e-15,
+    4.710013822674648e-15,
+    6.715280588061803e-15,
+    7.993862267345052e-15,
+    1.5781249999999984,
+    1.5781249999999991,
+    1.5781250000000002,
+    1.578125000000004,
+    7.812499999999976,
+    7.812499999999979,
+    7.812499999999981,
+    7.812500000000009,
+    7.8125000000000115
+  ],
+  "five_cells": {
+    "cells": 5,
+    "defects": [
+      0
+    ],
+    "energy": 0.2933586497735514,
+    "amplitude": [
+      0.040889004159229136
+    ],
+    "symmetry_rank": 6,
+    "symmetry_residual": 4.094455057721351e-15,
+    "smallest_after_symmetry_projection": 1.1104169278675544e-05,
+    "projected_gradient": 1.6653345369377348e-16,
+    "min_eigenvalue": -2.1828391057171952e-15,
+    "negative_below_minus_1e_13": 0,
+    "zero_band_1e_13": 6,
+    "first_positive_above_1e_13": [
+      1.110416928009411e-05,
+      1.110416928175129e-05,
+      1.1104169282115073e-05,
+      0.0011855273313083911,
+      0.0011855273313084828,
+      0.0011855273313088163,
+      0.004001166406398655,
+      0.004001166406398745,
+      0.00400116640639896
+    ],
+    "max_directional_curvature_error": 9.602119654950059e-09
+  },
+  "competing_isolated_cell": [
+    0.4344345250818769,
+    -0.013199682340720886
+  ],
+  "competing_homogeneous_minima_per_cell": [
+    [
+      0.43586975421925195,
+      -0.006204054641773392
+    ],
+    [
+      0.46256475026479954,
+      0.1028052603771847
+    ]
+  ],
+  "restricted_impulses": [
+    [
+      0.025,
+      0.0025000000000003353,
+      1.9872992140790302e-13,
+      0.0
+    ],
+    [
+      0.05,
+      0.010000000000000342,
+      4.233724482105572e-12,
+      0.0
+    ],
+    [
+      0.1,
+      0.04000000000000037,
+      3.867295372828039e-12,
+      0.035
+    ],
+    [
+      0.2,
+      0.16000000000000036,
+      6.272482533375978e-12,
+      0.05
+    ],
+    [
+      0.4,
+      0.6400000000000006,
+      1.299127472265127e-11,
+      0.42
+    ]
+  ],
+  "elastic_energy": -0.00191551880369218
+}

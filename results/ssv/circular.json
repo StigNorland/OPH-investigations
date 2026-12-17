@@ -1,0 +1,9 @@
+{
+  "scope": "E501",
+  "checks": {
+    "circular-results.csv": true
+  },
+  "programs": [
+    "SSV-Circular-Motion"
+  ]
+}

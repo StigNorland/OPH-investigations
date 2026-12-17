@@ -4,7 +4,7 @@ Working draft for review · 17 December 2026
 
 The strongest direct test in this collection is a **stationary excitation with an exterior clock**. It gives a precise control for a question that remains open in these records. Can an excitation that carries physical energy change an independent clock’s rate at a distance through the native update law?
 
-The figures below come from archived reports. They await fresh runs. The experiments concern different laws and preparations, so their conclusions cannot be combined into a single derivation.
+The [December replays](results/README.md) reproduce the clock readouts, nine-cell curvature ratio and finite slab checks. The full limiting arguments retain the assumptions in their reports. The experiments concern different laws and preparations, so their conclusions cannot be combined into a single derivation.
 
 ## A clock that avoids contact
 
@@ -29,9 +29,9 @@ A second preparation allowed overlap. A single update produced capture probabili
 The [November audit](archive/gravity/OPH_Gravity_Red_Team.md) and [corrections](archive/gravity/OPH_Repairs_12_20_22.md) constrain three earlier claims.
 
 * **E012.** The clock comparison holds the state fixed. Comparing different ground states requires separate justification.
-* **E020.** The corrected finite run reports near-minus-far phase 0.11666169 radians at τ = 2, replacing 0.11389 for that comparison. It does not reproduce every earlier far-source value.
+* **E020.** The corrected finite run reports near-minus-far phase 0.11666169 radians at τ = 2, replacing 0.11389 for that comparison. In a separate diagnostic, reversing the Weyl hopping sign at fixed coordinates reproduces the older far-source values. This isolates a candidate convention difference. The original program is missing.
 * **E022.** The cutoff estimate applies to the specified exchange operator. Extending it to the native operator requires control of omitted channels. The later [three-body work](INVENTORY.md#three-body-follow-up) should be reviewed under its own assumptions.
 
 ## Question for the maintainers
 
-Which current native preparation and observable should represent a persistent gravitating source and a calibrated exterior clock? A mapping to the current law would let us test whether the zero-contact control survives and identify the mechanism responsible for any departure. The first contribution to consider is a version-pinned clock replay with both controls, after the [instrument review](INSTRUMENTS.md).
+Which current native preparation and observable should represent a persistent gravitating source and a calibrated exterior clock? A mapping to the current law would let us test whether the zero-contact control survives and identify the mechanism responsible for any departure. The first contribution to consider is a version-pinned clock replay with both controls, after the [method and revision review](METHODS.md).

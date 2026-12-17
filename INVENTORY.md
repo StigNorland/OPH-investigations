@@ -1,6 +1,6 @@
 # Recovery inventory
 
-Catalogue as of 17 December 2026. E-numbers are local references. Original labels remain beside them and in the unmodified source files. See the [instrument audit](INSTRUMENTS.md) before interpreting an entry as reproducible. A row may cover several checks. Numbers do not count independent experiments.
+Catalogue as of 17 December 2026. E-numbers are local references. Original labels remain beside them and in the unmodified source files. Use the [coverage table](METHODS.md) and [new run record](results/README.md) to distinguish replays, reconstructions and limited controls. A row may cover several checks. Numbers do not count independent experiments.
 
 ## Gravity investigations 1–22
 
@@ -33,7 +33,16 @@ Catalogue as of 17 December 2026. E-numbers are local references. Original label
 
 ## Three-body follow-up
 
-E023, E027 and E034–E043 have no individually confirmed result here. For partial records of E024–E026 and E028 see the [recovery notes](RECOVERY.md). Continuity across branches is unconfirmed.
+Dated [conversation records](RECOVERY.md) now support a working mapping of E023–028. The [continuum instrument](instruments/continuum.py) isolates the numerical subclaims.
+
+| ID | Working identification |
+|---|---|
+| E023 | Eight-valley threshold detunings |
+| E024 | Detuning and helicity separation |
+| E025 | Below-threshold Gaussian response |
+| E026 | Resonant and detuned channel scaling |
+| E027 | Small periodic box obstruction with a Pauli exclusion constraint |
+| E028 | Watson integral and lower bound |
 
 - E029 · [Investigation 29 — The positive exchange spectrum at the eight-valley threshold](archive/gravity/OPH_Investigation_29_Exchange_Bound.md)
 - E030 · [Investigation 30 — A certified upper bound on the full three-body exchange operator](archive/gravity/OPH_Investigation_30_Positivity.md) · [Verifier](archive/gravity/oph30_verify.py)
@@ -41,9 +50,27 @@ E023, E027 and E034–E043 have no individually confirmed result here. For parti
 - E032 · [Investigation 32 — The physical three-fermion resolvent below threshold](archive/gravity/OPH_Investigation_32_Physical_Resolvent.md)
 - E033 · [Investigation 33 — Approach to the atom–dimer threshold](archive/gravity/OPH_Investigation_33_Atom_Dimer_Threshold.md)
 
+## Electromagnetic memory and protected excitation
+
+The [recovered branch](RECOVERY.md#second-number-33-and-the-november-sequence) starts with another 33. E033 remains the threshold investigation. The [response instrument](instruments/response.py) implements the following sequence. There is no assumption of continuity with the three-body work.
+
+| ID | Topic |
+|---|---|
+| E033b | Shared EM link register and binary readout |
+| E034 | Polarization and state transfer on a prescribed background |
+| E035 | Nonunique electromagnetic coupling for a given clock law |
+| E036 | Reciprocal screen and light energy |
+| E037 | Optical coupling in the shared metric |
+| E038 | Electromagnetic stress as a gravitational source |
+| E039 | Quadrupolar relaxation |
+| E040 | Persistent gravitational-state candidates |
+| E041 | Anchored and mobile occupation potentials |
+| E042 | Protected local spin excitation |
+| E043 | Transient and dephased response |
+
 ## Later OPH work
 
-OPH-44–46 have [summary entries](archive/ledger/gravity-research-ledger/EXPERIMENT_REGISTRY.md). OPH-47–50 and the time series 1–10 lack original protocols here. The [November handoff](archive/handoff/Pasted%20text.txt) records the following results and proposes 72–78. [Later conversation records](RECOVERY.md) provide reported results for E047–E050 and E072–E074. E075–E078 remain proposals in the available material.
+OPH-44–46 have [summary entries](archive/ledger/gravity-research-ledger/EXPERIMENT_REGISTRY.md). OPH-47–50 have partial conversation records. See [methods](METHODS.md) for reconstructed tests. The [November handoff](archive/handoff/Pasted%20text.txt) records the following results and proposes 72–78. [Later conversation records](RECOVERY.md) provide reported results for E047–E050 and E072–E074. E075–E078 remain proposals in the available material.
 
 | ID | Handoff summary only |
 |---|---|
@@ -73,7 +100,7 @@ OPH-44–46 have [summary entries](archive/ledger/gravity-research-ledger/EXPERI
 
 [Reconciliation](archive/audit/reconciliation.md) · [Verification package](archive/audit/verification-evidence/README.md) · [Clock replay](archive/audit/oph-stationary-field-replay/protocol.md) · [DM-32](archive/audit/oph-dm32-bond-probe/check_bond_probe.py)
 
-The [audit](archive/audit/experiment-crosswalk.md) distinguishes calculations from reported results and proposals. DM-33 was a proposal at that date.
+The [audit](archive/audit/experiment-crosswalk.md) distinguishes calculations from reported results and proposals. DM-33 was a proposal at that date. The following table preserves the November verdicts. Consult [the December coverage table](METHODS.md#dark-matter) for the new replays and alternative collision runs.
 
 | ID | November audit text |
 |---|---|
@@ -115,7 +142,23 @@ The [audit](archive/audit/experiment-crosswalk.md) distinguishes calculations fr
 
 ## Bridge and SSV controls
 
-Bridge 11 remains unidentified. [E115 · Bridge 15](archive/bridge/SSV_OPH_Experiment_15.md) contains its solver. [SSV working note](archive/ssv/SSV%20Working%20Note-%20Gravity,%20Inertia,%20Substrate%20Deformation,%20and%20Spin.md) is background. The working note was imported as extracted text, so its hash covers the local text copy.
+The [time series](instruments/bridge.py) is distinct from OPH-G01–11. Its working labels follow the dated [time records](RECOVERY.md#time-series).
+
+| ID | Topic |
+|---|---|
+| E101 | Field inertia of a Gaussian deformation |
+| E102 | Nonlinear strain and effective inertia |
+| E103 | Local oscillator clock |
+| E104 | Strain, bending and a second clock |
+| E105 | Prescribed exponential lapse and spatial scale |
+| E106 | Agreement graph with relaxation or inertia |
+| E107 | Temporal coefficient lower bounds |
+| E108 | Identical temporal response with different pole speeds |
+| E109 | Hubbard pair dispersion and residue |
+| E110 | Particle and pair speeds and masses |
+| E111 | Scalar shifts, gradients and hopping clocks |
+
+[E115 · Bridge 15](archive/bridge/SSV_OPH_Experiment_15.md) contains its solver. [SSV working note](archive/ssv/SSV%20Working%20Note-%20Gravity,%20Inertia,%20Substrate%20Deformation,%20and%20Spin.md) is background. The working note was imported as extracted text, so its hash covers the local text copy.
 
 - E501 · [SSV-Circular-Motion](archive/ssv/SSV-Circular-Motion/)
 - E502 · [SSV-Directional-Memory](archive/ssv/SSV-Directional-Memory/)
@@ -136,9 +179,21 @@ The catalogue assigns stable IDs to the research questions. Alternative implemen
 | E071A–E071C | OPH-71A–C | [Details of three subtests](RECOVERY.md) under E071. |
 | E073a, E073b | OPH-73, two November 28 reports | [Memory transfer and clock response](RECOVERY.md). Local suffixes distinguish the reports. |
 | E079 | Stationary excitation and exterior clock | [Protocol](archive/audit/oph-stationary-field-replay/protocol.md). Local allocation for an unnumbered test. No claim of historical OPH-79. |
-| E101–E110 | Time/energy 1–10 | Reserved pending original mapping. E111 also reserved until the identity of 11 is known. |
+| E101–E111 | Time/energy 1–11 | [Reconstructed bridge sequence](#bridge-and-ssv-controls). |
 | E302, E304–307, E311–317, E330–332, E335–337 | SSV-G, same last two digits | [October structural records](archive/ledger/gravity-research-ledger/EXPERIMENT_REGISTRY.md). Some findings survive only as group summaries. |
 | E430, E434–439 | SSV-H30 and H34–39 | [History records](archive/audit/verification-evidence/history/). H34 includes checks and a shape variant. |
 | E601–606 | SSV-M1–M6 | Separate November series on causal screen response. Reserved for external references. No M-series packages imported here. |
 
 For example, E015 is the two-time kernel, E115 is the slab, E215 is DM-15, and E315 is the tetrahedral excitation. Cite the catalogue ID with the original label on first use.
+
+## External SSV series
+
+The E601–606 allocation remains separate. The November 5 output folders contain original runnable packages, so they need no replacement instrument in this OPH pass. These scripts can overwrite neighboring outputs. Use a fresh copy of the complete package for any future rerun. No M-series result is included in the December totals.
+
+| ID | Existing package folder | Primary program |
+|---|---|---|
+| E601–602 | m-series-m1-m2 | run_experiments.py |
+| E603 | m-series-m3 | run_m3.py |
+| E604 | m-series-m4 | run_m4.py |
+| E605 | m-series-m5 | run_m5.py |
+| E606 | m-series-m6 | run_m6.py |

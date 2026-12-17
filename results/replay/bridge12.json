@@ -1,0 +1,33 @@
+{
+  "scope": "E112",
+  "checks": {
+    "hubbard_frozen.csv": true,
+    "hubbard_half_kick.csv": true,
+    "hubbard_mobile.csv": true,
+    "hubbard_quarter_kick.csv": true,
+    "hubbard_refined.csv": true,
+    "hubbard_results.json": true,
+    "hubbard_screen_mass_125.csv": true,
+    "hubbard_screen_mass_500.csv": true,
+    "hubbard_unforced.csv": true,
+    "results.json": false,
+    "trace_frozen.csv": false,
+    "trace_half_dt.csv": true,
+    "trace_half_kick.csv": true,
+    "trace_mobile.csv": true,
+    "trace_unforced.csv": true
+  },
+  "frozen_pair_end_baseline_and_fresh": [
+    -0.08821885676538899,
+    -0.08821391570688508
+  ],
+  "mass_baseline_and_fresh": [
+    122.11983862014989,
+    122.11990464839062
+  ],
+  "frozen_pair_max_error": 4.941058503904472e-06,
+  "programs": [
+    "experiment12",
+    "hubbard12"
+  ]
+}

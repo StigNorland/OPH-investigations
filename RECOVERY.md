@@ -1,17 +1,55 @@
 # Results recovered from conversation summaries
 
-These are leads from dated assistant replies located on 17 December 2026. They have lower evidentiary weight than complete protocols or archived outputs. The dates below are UTC. No value here was newly calculated. The original [November handoff](archive/handoff/Pasted%20text.txt) is a historical plan. Its proposed topics can differ from the work subsequently reported under the same numbers.
+These are leads from dated assistant replies located on 17 December 2026. They have lower evidentiary weight than complete protocols or archived outputs. The dates below are UTC. The numbers in this document are historical targets. Fresh values and checks are in the [run record](results/README.md). The original [November handoff](archive/handoff/Pasted%20text.txt) is a historical plan. Its proposed topics can differ from the work subsequently reported under the same numbers.
 
 ## Three-body calculations
 
 | ID | Historical record | Reported result and open question |
 |---|---|---|
+| E023 | Investigation 23, Nov 10 14:32 | Threshold groups at 0, 0.112931784350, 0.225863568700 and 0.338795353051. |
 | E024 | Investigation 24, Nov 10 14:53 | Seven channels detune as 1/a. Negative helicity decouples at order a². Upper-band breakup across valleys remained unresolved. |
 | E025 | Investigation 25, Nov 10 15:11 | Reported invertibility for E ≤ −1.5 and Gaussian response ratios 0.887228 (s), 1.016332 (p). Recover packet normalization and regulator before comparing. |
 | E026 | Investigation 26, Nov 11 | Compact resonant convergence with order-a decoupling of detuned valleys. Full microscopic Schur convergence remained open at this step. |
+| E027 | Investigation 27, Nov 11 08:52 | 4³ periodic witness at total momentum (π/2,π/2,π/2). Excluding the spectator leaves contact weight 1/32 and an upper bound containing −1/48. |
 | E028 | Investigation 28, Nov 11 09:12 | Reported W₀ > 5/6 and projected lower bound a²(1/60 − aγ/π). The fixed-energy inverse on the full ultraviolet complement was still missing at this step. Compare with the assumptions in [E029](archive/gravity/OPH_Investigation_29_Exchange_Bound.md). |
 
-The joint record for 26–28 mentions a finite-volume obstruction. It does not uniquely assign that result to 27.
+A more specific Nov 11 record links the finite-volume obstruction to 27. The conversation summaries cannot establish a complete proof. The [continuum comparison](results/reconstructed/continuum.json) tests the numerical pieces.
+
+## Second number 33 and the November sequence
+
+The Nov 11 evening EM sequence uses 33 independently of the earlier atom–dimer work. The local suffix b preserves that overlap. The model descriptions below come from dated assistant responses. They are sufficient for different levels of [reconstruction](METHODS.md#electromagnetic-branch-and-later-oph-work).
+
+| ID | UTC record | Reported inputs or comparison |
+|---|---|---|
+| E033b | Nov 11 19:11 | Link states 1 and 3. Readout probabilities 1/120 and 0. |
+| E034 | Nov 11 19:25 | Background u = 0.1 and γ = −1, 0, 1. Transfer probabilities 1, 0.977821, 0.921092. |
+| E035 | Nov 11 19:47 | At s = 0.1 the change in arrival probability is 4641/58564. |
+| E036 | Nov 11 20:02 | Unit-frequency mode, u = 0.1, initial light energy 0.5. At t = 1, screen coordinates 0.419153 and 0.624889 for powers 1 and 2. |
+| E037 | Nov 11 22:12 | Shared metric gives optical speed exp(−(1+γ)u) in units of c. |
+| E038 | Nov 11 23:22 | Electromagnetic stress and a standing-wave source with assumed metric dynamics. |
+| E039 | Nov 11 23:34 | Quadrupoles have Laplacian eigenvalue 6 and decay as 0.9ⁿ. |
+| E040 | Nov 12 08:36 | Pinned five-site equilibrium changes from (0.05, 0.10, 0.05) to (0.06, 0.12, 0.06). |
+| E041 | Nov 14 09:36 | One anchored particle and another uniform over eleven other ports give 35/198 at port zero. |
+| E042 | Nov 14 09:44 | Eight-site source with a Z₀ kick. Energy change 1.82586119506 and initial contrast 0.67095014. |
+| E043 | Nov 14 10:20 | Nearest contrast −0.621905 at t = 1 and stationary exterior difference +0.184973 at t = 0.5. Check index order in the [new results](results/reconstructed/response.json). |
+| E044–045 | Nov 14 10:57 and 11:15 | Edge and face waves. Vertex tensor divergence applied to neighboring differences has rank 36. Seven modes at squared frequency 6. |
+
+## Time series
+
+The [bridge record](results/reconstructed/bridge.json) follows the separate time-derivation branch.
+
+| IDs | UTC records | Historical targets |
+|---|---|---|
+| E101–102 | Nov 14 23:31, 23:58 | Gaussian width 0.8, mass 0.05311, energy −0.1223, restoring coefficient about 0.01756 at k = 0.1885. At strain 0.6 the nonlinear inertia changes +35.8% and −48.3%. |
+| E103–106 | Nov 15 04:12, 04:19, 04:29, 04:44 | Periods 4.44290 and 5.40348. Bending distinguishes the clocks. A common metric and an inertial evolution are separate assumptions. |
+| E107–108 | Nov 15 05:04, 05:09 | Quoted bounds 1.4398–1.6246 with unsigned adjacency. Pole model Z = 1.25 with speeds 0.60, 0.80, 1.00. |
+| E109–111 | Nov 15 05:22, 05:33, 05:47 | Hubbard hopping 1/16, interaction 1, pair mass 64. Scalar gradient accelerations −g/8 and −g/32. |
+
+## Supplementary records
+
+Oct 12–15 structural SSV replies supply the pinned scalar field, local energy identity, simplex flatness function, radial trial profile and the early tetrahedral model. In particular, the Oct 13 replies at 22:05, 22:16 and 23:02 separate the isolated simplex, the five-cell equilibrium and the transfer test. The October coupling 0.4 differs from the later DM-32 value 0.35.
+
+Nov 18 replies at 17:37, 18:21 and 23:41 identify the signed-density expression, the agreement resolvent and the capacity energy. Nov 19 replies at 07:00, 08:37 and 08:46 identify the collision equation, pulse scales, 3D box and candidate gravity kernels. The exact initial data and remnant estimator remain missing. See [collision choices](METHODS.md#dark-matter).
 
 ## Geometry and propagation
 

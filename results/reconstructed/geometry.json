@@ -1,0 +1,72 @@
+{
+  "checks": {
+    "E001 seam counts": true,
+    "E001 volume and area": true,
+    "E002 uniform resampling": true,
+    "E003 sector shift": true,
+    "E003 illustrative coherence": true,
+    "E004 clocks": true,
+    "E005 charges": true,
+    "E005 energy gap": true,
+    "E007 hull": true,
+    "E006 entropy slopes": true,
+    "E007 variable G": true,
+    "E008 clock normalization": true,
+    "E009 determinant 0.2": true,
+    "E009 determinant 0.7": true,
+    "E011 variance on assumed density interval": true,
+    "E011 free cone": true,
+    "E012 two-pole moments": true,
+    "E012 same-state identity": true
+  },
+  "cuts": [
+    10,
+    18
+  ],
+  "move_probability": 0.1515151515151515,
+  "coherence_control": {
+    "relative_entropy": 0.8314428981046336,
+    "energy_difference": 0.0
+  },
+  "area_volume": [
+    9.57454138327394,
+    2.5361507101204097
+  ],
+  "second_derivatives": [
+    0.12235740576294063,
+    0.12235719459852135,
+    0.12235713242603197
+  ],
+  "q_entropy_slope_area_slope_G": [
+    [
+      0.25,
+      1.098612288907841,
+      -0.0017637691307470502,
+      0.00040136296229228855
+    ],
+    [
+      0.3333333333333333,
+      0.6931471806748134,
+      -0.0011751696504802567,
+      0.00042385285666752994
+    ],
+    [
+      0.4,
+      0.4054651081553117,
+      -0.0007048939210108073,
+      0.0004346205794487257
+    ]
+  ],
+  "same_state_moments": [
+    [
+      1.0,
+      0.5,
+      0.5
+    ],
+    [
+      1.0,
+      0.0,
+      0.25
+    ]
+  ]
+}

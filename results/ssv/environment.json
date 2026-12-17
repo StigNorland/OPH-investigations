@@ -1,0 +1,24 @@
+{
+  "suites": [
+    "history",
+    "screen",
+    "circular",
+    "direction",
+    "steering",
+    "write"
+  ],
+  "python": "3.12.3",
+  "machine": "x86_64",
+  "numpy": "2.4.6",
+  "scipy": "1.17.1",
+  "mpmath": "1.3.0",
+  "blas_threads_requested": 1,
+  "sha256": {
+    "run.py": "cb66301a192e4e864faeb98db69527b824ce90004d752df000de3e69fd670307",
+    "verify.py": "3728ed721014893fcc3bbb6c98fdf94e31fcca1ae4e62966b91be98459988c8f",
+    "SHA256SUMS": "34a25557c15448bb54829d00f248b1c4f41e34443fe018bf8fa02920ac5a72ee",
+    "instruments/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "instruments/replay.py": "a0428c6b53b5ddea85a3c7795027f24d246515c93c9bd68ae0393037aa15e0da"
+  },
+  "matplotlib": "3.11.0"
+}

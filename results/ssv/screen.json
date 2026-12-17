@@ -1,0 +1,11 @@
+{
+  "scope": "E332",
+  "checks": {
+    "ssv_exp32_results_N5.json": true,
+    "ssv_exp32_results_N7.json": true,
+    "ssv_exp32_results_N9.json": true
+  },
+  "programs": [
+    "replay"
+  ]
+}

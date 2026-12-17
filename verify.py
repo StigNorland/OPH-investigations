@@ -1,26 +1,35 @@
-"""Check archived bytes and extracted files. No research code is executed."""
+"""Check the extracted archive against its manifest without running any experiment."""
+
+import hashlib
 from pathlib import Path
-from hashlib import sha256
-from zipfile import ZipFile
-import csv, os
-os.chdir(Path(__file__).resolve().parent)
-files = set()
-members = set()
-with open('sources.tsv', encoding='utf8') as f:
-    for row in csv.DictReader(f, delimiter='\t'):
-        p = Path(row['path'])
-        if p in files or sha256(p.read_bytes()).hexdigest() != row['sha256']:
-            raise SystemExit(f'Duplicate or changed: {p}')
-        files.add(p)
-        if p.suffix == '.zip':
-            with ZipFile(p) as z:
-                for item in z.infolist():
-                    if item.is_dir():
-                        continue
-                    dest = Path('packages') / p.stem / item.filename
-                    if dest in members or dest.read_bytes() != z.read(item):
-                        raise SystemExit(f'Duplicate or changed: {dest}')
-                    members.add(dest)
-if files != {p for p in Path('archive').rglob('*') if p.is_file()}:
-    raise SystemExit('Archive and manifest differ')
-print(f'Checked {len(files)} sources and {len(members)} extracted files.')
+
+ROOT = Path(__file__).resolve().parent
+
+
+def verify(root=ROOT):
+    expected = set()
+    for row in (root / "SHA256SUMS").read_text().splitlines():
+        digest, name = row.split("  ", 1)
+        path = Path(name)
+        if path.parts[0] != "archive" or ".." in path.parts or path in expected:
+            raise ValueError(f"Invalid or duplicate archive path {name}")
+        file = root / path
+        if (
+            not file.is_file()
+            or hashlib.sha256(file.read_bytes()).hexdigest() != digest
+        ):
+            raise ValueError(f"Missing or changed file {name}")
+        expected.add(path)
+    actual = set()
+    for file in (root / "archive").rglob("*"):
+        if file.is_symlink():
+            raise ValueError(f"Unexpected symlink {file}")
+        if file.is_file():
+            actual.add(file.relative_to(root))
+    if not expected or actual != expected:
+        raise ValueError(f"Archive inventory mismatch {actual ^ expected}")
+    return len(expected)
+
+
+if __name__ == "__main__":
+    print(f"Verified {verify()} archived files.")
