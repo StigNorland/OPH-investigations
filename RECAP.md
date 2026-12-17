@@ -1,0 +1,37 @@
+# What the archived tests establish about OPH gravity
+
+Working draft for review · 17 December 2026
+
+The strongest direct test in this collection is a **stationary excitation with an exterior clock**. It gives a precise control for a question that remains open in these records. Can an excitation that carries physical energy change an independent clock’s rate at a distance through the native update law?
+
+The figures below come from archived reports. They await fresh runs. The experiments concern different laws and preparations, so their conclusions cannot be combined into a single derivation.
+
+## A clock that avoids contact
+
+[E079](archive/audit/oph-stationary-field.md) used the [historical executable specification](https://github.com/FloatingPragma/observer-patch-holography/blob/3db6e6d74416c26ca0f2e1be4bb3da2f6ad9d5fa/simulator/SPEC.md). The source occupied a stationary loop. A standing-wave clock had a node along the source axis. The joint amplitude for coincident positions vanished, leaving the contact interaction inactive. Under these conditions, the clock evolved exactly as it did without the source.
+
+| Spatial carrier | Readable sites | Maximum absolute rate difference from vacuum, radians per update |
+|---|---:|---:|
+| 8 × 8 × 4 | 240 | 2.50 × 10⁻¹⁵ |
+| 12 × 12 × 4 | 560 | 4.05 × 10⁻¹⁵ |
+| 16 × 16 × 4 | 944 | 3.83 × 10⁻¹⁵ |
+
+A second preparation allowed overlap. A single update produced capture probability 5.9270 × 10⁻⁵ and disturbed the source. This control confirms sensitivity to contact. The first test reads one extended clock at multiple locations. The excitation has no calibrated gravitational mass here. These limitations prevent a general conclusion about redshift or tidal gravity.
+
+## Two independent model results
+
+**Binding changes response.** In [E232](archive/audit/reconciliation.md), adjacent defects on a nine-cell ring had lower energy and about 7.52 times smaller first positive energy curvature than separated defects. This measures the local energy landscape of a prepared system. Connecting that response to gravitational stress or motion remains a separate problem.
+
+**Boundary conditions change the force law.** [E115](archive/bridge/SSV_OPH_Experiment_15.md) derives an inverse-square response on a two-dimensional boundary in the infinite-depth limit of a harmonic model. Finite depth changes its long-distance behavior. The construction supplies no native OPH identification of the boundary variable with the metric read by clocks and light.
+
+## What changed under review
+
+The [November audit](archive/gravity/OPH_Gravity_Red_Team.md) and [corrections](archive/gravity/OPH_Repairs_12_20_22.md) constrain three earlier claims.
+
+* **E012.** The clock comparison holds the state fixed. Comparing different ground states requires separate justification.
+* **E020.** The corrected finite run reports near-minus-far phase 0.11666169 radians at τ = 2, replacing 0.11389 for that comparison. It does not reproduce every earlier far-source value.
+* **E022.** The cutoff estimate applies to the specified exchange operator. Extending it to the native operator requires control of omitted channels. The later [three-body work](INVENTORY.md#three-body-follow-up) should be reviewed under its own assumptions.
+
+## Question for the maintainers
+
+Which current native preparation and observable should represent a persistent gravitating source and a calibrated exterior clock? A mapping to the current law would let us test whether the zero-contact control survives and identify the mechanism responsible for any departure. The first contribution to consider is a version-pinned clock replay with both controls, after the [instrument review](INSTRUMENTS.md).
