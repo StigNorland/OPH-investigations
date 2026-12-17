@@ -71,7 +71,7 @@ OPH-44–46 have [summary entries](packages/gravity-research-ledger/gravity-rese
 
 ## Dark matter and independent checks
 
-[Reconciliation](archive/audit/reconciliation.md) · [Verification package](packages/verification-evidence/README.md) · [Clock replay](packages/oph-stationary-field-replay/protocol.md) · [DM-32](packages/oph-dm32-bond-probe/REPORT.md)
+[Reconciliation](archive/audit/reconciliation.md) · [Verification package](packages/verification-evidence/README.md) · [Clock replay](packages/oph-stationary-field-replay/protocol.md) · [DM-32](packages/oph-dm32-bond-probe/check_bond_probe.py)
 
 The [audit](archive/audit/experiment-crosswalk.md) distinguishes calculations from reported results and proposals. DM-33 was a proposal at that date.
 
