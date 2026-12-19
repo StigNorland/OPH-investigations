@@ -8,7 +8,7 @@ Can a boundary support an inverse-square response?
 
 ## Verdict
 
-The harmonic model approaches inverse-square behavior at infinite depth. Finite boundaries change the stiffness.
+In the continuum half-space, a point source gives a 1/r boundary potential and an inverse-square gradient. The rerun checks eight finite-slab stiffness values. Depth and coupling are model inputs. The response of clocks remains open.
 
 **Comparison [OK](results.json)** · [Saved checks and available measurements](results.json)
 
@@ -24,6 +24,7 @@ The script runs the shared calculations and selects the checks for E115. It prin
 
 ## Evidence
 
+- [December OPH audit](../../../docs/OPH-AUDIT.md)
 - [slab instrument](../../../instruments/replay.py) · [Full suite report](../../../results/replay/slab.json)
 - [dm instrument](../../../instruments/replay.py) · [Full suite report](../../../results/replay/dm.json)
 - [Research record](../../../archive/bridge/SSV_OPH_Experiment_15.md) · [Methods and limits](../../../docs/METHODS.md)

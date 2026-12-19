@@ -8,7 +8,7 @@ Can entropy stationarity remove the extra scalar?
 
 ## Verdict
 
-Conditional entropy stationarity produces the linearized curvature constraint that excludes the scalar vacuum mode while retaining matter-sourced curvature.
+The [rank check](../../../instruments/waves.py) starts with six symmetric tensor components. Transversality leaves three. Imposing the vacuum curvature constraint leaves two. The experiment assumes that constraint. It does not derive entropy stationarity or test a matter source.
 
 **Comparison [OK](results.json)** · [Saved checks and available measurements](results.json)
 
@@ -24,5 +24,6 @@ The script runs the shared calculations and selects the checks for E058. It prin
 
 ## Evidence
 
+- [December OPH audit](../../../docs/OPH-AUDIT.md)
 - [waves instrument](../../../instruments/waves.py) · [Full suite report](../../../results/reconstructed/waves.json)
 - [Research record](../../../docs/RECOVERY.md) · [Methods and limits](../../../docs/METHODS.md)

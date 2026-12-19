@@ -1,6 +1,6 @@
 # What the archived tests establish about OPH gravity
 
-Working draft for review · 17 December 2026
+Historical results · 17 December 2026 · [19 December audit of the current reference law](OPH-AUDIT.md)
 
 The strongest direct test in this collection is a **stationary excitation with an exterior clock**. It gives a precise control for a question that remains open in these records. Can an excitation that carries physical energy change an independent clock’s rate at a distance through the native update law?
 
@@ -20,7 +20,7 @@ A second preparation allowed overlap. A single update produced capture probabili
 
 ## Two independent model results
 
-**Binding changes response.** In [E232](../archive/audit/reconciliation.md), adjacent defects on a nine-cell ring had lower energy and about 7.52 times smaller first positive energy curvature than separated defects. This measures the local energy landscape of a prepared system. Connecting that response to gravitational stress or motion remains a separate problem.
+**Binding changes response.** In [E232](../archive/audit/reconciliation.md), adjacent defects on a nine-cell ring had lower energy and about 7.52 times smaller first positive energy curvature than separated defects. The [bond probes](../experiments/DM/E232/results.json) have relative overlap below 2 × 10⁻¹⁵ with the softest positive subspace in both configurations. This measures the local energy landscape of a prepared system. Connecting that response to gravitational stress or motion remains a separate problem.
 
 **Boundary conditions change the force law.** [E115](../archive/bridge/SSV_OPH_Experiment_15.md) derives an inverse-square response on a two-dimensional boundary in the infinite-depth limit of a harmonic model. Finite depth changes its long-distance behavior. The construction supplies no native OPH identification of the boundary variable with the metric read by clocks and light.
 
@@ -40,4 +40,4 @@ The reconstructed one-dimensional DM-19 collision has two charge concentrations 
 
 ## Question for the maintainers
 
-Which current native preparation and observable should represent a persistent gravitating source and a calibrated exterior clock? A mapping to the current law would let us test whether the zero-contact control survives and identify the mechanism responsible for any departure. The first contribution to consider is a version-pinned clock replay with both controls, after the [method and revision review](METHODS.md).
+Which preparation in Unison Spindle could change the source while keeping proper volume fixed, and which independent area survey and off-centre clock would read those same events? The [December audit](OPH-AUDIT.md) explains how a change that preserves total load can escape a local gate measurement. The historical E079 replay supplies a control design for a future comparison.
