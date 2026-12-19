@@ -1,6 +1,6 @@
 # OPH investigations
 
-Independent experiments on [Observer Patch Holography](https://github.com/FloatingPragma/observer-patch-holography), dark matter and the Screen-State View.
+Independent experiments on [Observer Patch Holography](https://github.com/FloatingPragma/observer-patch-holography), dark matter and the Saturated Superfluid Vacuum.
 
 ## [Browse all 159 experiments and controls](experiments/README.md)
 
