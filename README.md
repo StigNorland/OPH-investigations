@@ -17,6 +17,8 @@ Open a number to see the question, verdict, saved results and runnable script. T
 
 ## Run the instruments
 
+The [instrument guide](instruments/README.md) explains what each calculation measures, which assumptions we made and how to interpret the results.
+
 From the repository root, set up Python and try the source movement test.
 
 ```sh
