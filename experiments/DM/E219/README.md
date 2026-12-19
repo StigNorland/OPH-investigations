@@ -22,6 +22,10 @@ python3 experiments/DM/E219/run.py
 
 The script runs the shared calculations and selects the checks for E219. It prints a fresh output path under `.scratch/`. The saved result stays unchanged.
 
+## Collision plot
+
+[View the saved plot](../../../results/followup/collision-readout.png) to see how the observation window affects the measured charge. Run [plot_remnants.py](plot_remnants.py) with `python3 plot_remnants.py` from this folder to rebuild the figure from the saved diagnostics.
+
 ## Evidence
 
 - [collisions instrument](../../../instruments/collisions.py) · [Full suite report](../../../results/reconstructed/collisions.json)

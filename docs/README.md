@@ -13,4 +13,5 @@ Use the recap for a short account, the methods for the assumptions and the follo
 - [METHODS.md](METHODS.md)
 - [RECAP.md](RECAP.md)
 - [RECOVERY.md](RECOVERY.md)
+- [RUNNING.md](RUNNING.md) · Setup, batch runs, diagnostics and archive verification
 - [sources.tsv](sources.tsv)

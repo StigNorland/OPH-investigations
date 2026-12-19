@@ -82,7 +82,7 @@ For the alternating oscillator with k = 1 and modulation 0.6, all four reported 
 
 ## E219 · Localized charge and the binding criterion
 
-[Python driver](../instruments/remnants.py) · [Leapfrog kernel](../instruments/charge_line.cpp) · [Full measurements](../results/followup/diagnostics/remnants.json) · [Plot script](../plot_remnants.py)
+[Python driver](../instruments/remnants.py) · [Leapfrog kernel](../instruments/charge_line.cpp) · [Full measurements](../results/followup/diagnostics/remnants.json) · [Plot script](../experiments/DM/E219/plot_remnants.py)
 
 On the finest grid, the positive concentration in the left half of the box meets the reported rest-energy criterion in two small windows. The verdict for the widest window changes when the time step is halved. **The surviving evidence cannot establish robust binding.** The pulse shape and initial time derivative are reconstructions. This result leaves the original experiment open.
 
@@ -106,4 +106,4 @@ The [November summary](RECOVERY.md#supplementary-records) reports charges 2.033,
 
 Across the nine runs, the largest sampled absolute total charge is below 3.1 × 10⁻¹² and the largest sampled relative energy drift is below 0.23%. The C++ and NumPy evolutions agree to better than 10⁻⁹ in the complex field at time 25 on the coarsest standard run. These checks test integration and symmetry. A finite moving window can exchange energy and charge with its surroundings.
 
-To regenerate the graph from the saved results, run `python3 plot_remnants.py`.
+To regenerate the graph from the saved results, run `python3 experiments/DM/E219/plot_remnants.py` from the repository root.

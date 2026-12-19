@@ -135,4 +135,4 @@ def plot(folder):
 
 
 if __name__ == "__main__":
-    plot(Path(__file__).resolve().parent / "results/followup")
+    plot(Path(__file__).resolve().parents[3] / "results/followup")
