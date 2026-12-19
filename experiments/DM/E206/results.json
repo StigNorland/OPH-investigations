@@ -1,0 +1,41 @@
+{
+  "id": "E206",
+  "comparison": "OK",
+  "failed": [],
+  "suites": {
+    "dm": {
+      "checks": {
+        "DM06_continuum": true
+      },
+      "measurements": {
+        "DM06_continuum": [
+          {
+            "k": 0.001,
+            "quadrature": 1.56979632712823e-09,
+            "formula": 1.56979632712823e-09
+          },
+          {
+            "k": 0.01,
+            "quadrature": 1.5607966601082435e-06,
+            "formula": 1.5607966601082317e-06
+          },
+          {
+            "k": 0.1,
+            "quadrature": 0.0014711276743037353,
+            "formula": 0.001471127674303735
+          },
+          {
+            "k": 1,
+            "quadrature": 0.7853981633974484,
+            "formula": 0.7853981633974483
+          },
+          {
+            "k": 10,
+            "quadrature": 99.66865249116202,
+            "formula": 99.66865249116204
+          }
+        ]
+      }
+    }
+  }
+}

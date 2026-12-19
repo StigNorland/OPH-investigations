@@ -1,0 +1,33 @@
+{
+  "id": "E111",
+  "comparison": "OK",
+  "failed": [],
+  "suites": {
+    "bridge": {
+      "checks": {
+        "E111 scalar shift and differential acceleration": true,
+        "E111 hopping affects clocks differently": true
+      },
+      "measurements": {
+        "acceleration_per_gradient": [
+          -0.125,
+          -0.03125
+        ],
+        "clock_scale_single_pair": [
+          [
+            0.8,
+            0.6434767743291818
+          ],
+          [
+            1,
+            1.0
+          ],
+          [
+            1.2,
+            1.4306625118109464
+          ]
+        ]
+      }
+    }
+  }
+}

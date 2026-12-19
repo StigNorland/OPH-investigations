@@ -1,0 +1,12 @@
+{
+  "id": "E304",
+  "comparison": "OK",
+  "failed": [],
+  "suites": {
+    "structure": {
+      "checks": {
+        "E304 pinned scalar field": true
+      }
+    }
+  }
+}

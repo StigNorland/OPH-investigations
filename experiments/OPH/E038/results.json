@@ -1,0 +1,12 @@
+{
+  "id": "E038",
+  "comparison": "OK",
+  "failed": [],
+  "suites": {
+    "response": {
+      "checks": {
+        "E038 radiation trace and flux": true
+      }
+    }
+  }
+}

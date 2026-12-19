@@ -1,0 +1,15 @@
+{
+  "id": "E231",
+  "comparison": "OK",
+  "failed": [],
+  "suites": {
+    "dm": {
+      "checks": {
+        "DM31_thin_wall_time_per_radius": true
+      },
+      "measurements": {
+        "DM31_thin_wall_time_per_radius": 1.3110287771460598
+      }
+    }
+  }
+}

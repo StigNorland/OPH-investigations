@@ -1,0 +1,32 @@
+{
+  "id": "E110",
+  "comparison": "OK",
+  "failed": [],
+  "suites": {
+    "bridge": {
+      "checks": {
+        "E110 maximum pair speed": true,
+        "E110 mass": true
+      },
+      "measurements": {
+        "coupling_top_speed_mass": [
+          [
+            0.8,
+            0.019076365356003464,
+            51.2
+          ],
+          [
+            1.0,
+            0.015388203202207568,
+            64.0
+          ],
+          [
+            1.2,
+            0.012882533606563143,
+            76.8
+          ]
+        ]
+      }
+    }
+  }
+}

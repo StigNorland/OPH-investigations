@@ -1,0 +1,12 @@
+{
+  "id": "E214",
+  "comparison": "OK",
+  "failed": [],
+  "suites": {
+    "scaling": {
+      "checks": {
+        "E214 joint shift": true
+      }
+    }
+  }
+}

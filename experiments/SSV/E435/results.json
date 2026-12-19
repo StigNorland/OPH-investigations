@@ -1,0 +1,12 @@
+{
+  "id": "E435",
+  "comparison": "OK",
+  "failed": [],
+  "suites": {
+    "history": {
+      "checks": {
+        "SSV_Experiment_35_results.json": true
+      }
+    }
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "id": "E314",
+  "comparison": "OK",
+  "failed": [],
+  "suites": {
+    "structure": {
+      "checks": {
+        "E314 ring": true
+      }
+    }
+  }
+}

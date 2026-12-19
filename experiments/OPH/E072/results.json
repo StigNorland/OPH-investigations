@@ -1,0 +1,14 @@
+{
+  "id": "E072",
+  "comparison": "OK",
+  "failed": [],
+  "suites": {
+    "native": {
+      "checks": {
+        "E072 exact intertwiner": true,
+        "E072 echo": true,
+        "E072 scaled generator": true
+      }
+    }
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "id": "E434",
+  "comparison": "OK",
+  "failed": [],
+  "suites": {
+    "history": {
+      "checks": {
+        "SSV_Experiment_34_measurements.csv": true,
+        "SSV_Experiment_34_shape_trace.csv": true
+      }
+    }
+  }
+}

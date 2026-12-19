@@ -1,0 +1,42 @@
+{
+  "id": "E504",
+  "comparison": "OK",
+  "failed": [],
+  "suites": {
+    "steering": {
+      "checks": {
+        "bench/bench_reference.csv": true,
+        "bench/bench_summary.csv": true,
+        "steering/coast.csv": true,
+        "steering/coast_dipole_T10.csv": true,
+        "steering/coast_dipole_T20.csv": true,
+        "steering/coast_dipole_T5.csv": true,
+        "steering/coast_direct_T10.csv": true,
+        "steering/coast_direct_T20.csv": true,
+        "steering/coast_direct_T5.csv": true,
+        "steering/coast_matched_T10.csv": true,
+        "steering/coast_matched_T20.csv": true,
+        "steering/coast_matched_T5.csv": true,
+        "steering/dipole_T10.csv": true,
+        "steering/dipole_T20.csv": true,
+        "steering/dipole_T5.csv": true,
+        "steering/direct_T10.csv": true,
+        "steering/direct_T20.csv": true,
+        "steering/direct_T5.csv": true,
+        "steering/matched_T10.csv": true,
+        "steering/matched_T20.csv": true,
+        "steering/matched_T5.csv": true,
+        "steering/summary.csv": true
+      },
+      "measurements": {
+        "scope": "E504",
+        "excluded_blank_template": "bench/trial_sheet.csv",
+        "programs": [
+          "steering/steering",
+          "steering/release_check",
+          "bench/bench"
+        ]
+      }
+    }
+  }
+}

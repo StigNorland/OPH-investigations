@@ -1,0 +1,12 @@
+{
+  "id": "E307",
+  "comparison": "OK",
+  "failed": [],
+  "suites": {
+    "structure": {
+      "checks": {
+        "E307 invariant interval": true
+      }
+    }
+  }
+}

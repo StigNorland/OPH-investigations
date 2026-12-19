@@ -1,0 +1,15 @@
+{
+  "id": "E216",
+  "comparison": "OK",
+  "failed": [],
+  "suites": {
+    "dm": {
+      "checks": {
+        "DM15_16_IR_coefficient": true
+      },
+      "measurements": {
+        "DM15_16_IR_coefficient": 0.5174861450445362
+      }
+    }
+  }
+}

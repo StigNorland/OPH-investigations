@@ -1,0 +1,12 @@
+{
+  "id": "E053",
+  "comparison": "OK",
+  "failed": [],
+  "suites": {
+    "waves": {
+      "checks": {
+        "E053 equal energy distinct stress": true
+      }
+    }
+  }
+}

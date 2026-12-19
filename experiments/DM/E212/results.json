@@ -1,0 +1,12 @@
+{
+  "id": "E212",
+  "comparison": "OK",
+  "failed": [],
+  "suites": {
+    "scaling": {
+      "checks": {
+        "E212 line of zero modes": true
+      }
+    }
+  }
+}

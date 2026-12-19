@@ -1,0 +1,19 @@
+{
+  "id": "E059",
+  "comparison": "OK",
+  "failed": [],
+  "suites": {
+    "waves": {
+      "checks": {
+        "E059 constraint waves": true,
+        "E059 delayed instability": true
+      },
+      "measurements": {
+        "delayed_growth": [
+          -0.3181315052047642,
+          0.08640800142
+        ]
+      }
+    }
+  }
+}

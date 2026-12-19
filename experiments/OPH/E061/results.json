@@ -1,0 +1,19 @@
+{
+  "id": "E061",
+  "comparison": "OK",
+  "failed": [],
+  "suites": {
+    "waves": {
+      "checks": {
+        "E061 spatial discretization": true
+      },
+      "measurements": {
+        "momentum_drift": [
+          -0.17844067559569723,
+          -0.04728376492071869,
+          -0.011993362256266404
+        ]
+      }
+    }
+  }
+}

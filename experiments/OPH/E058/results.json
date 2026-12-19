@@ -1,0 +1,12 @@
+{
+  "id": "E058",
+  "comparison": "OK",
+  "failed": [],
+  "suites": {
+    "waves": {
+      "checks": {
+        "E058 conditional vacuum": true
+      }
+    }
+  }
+}

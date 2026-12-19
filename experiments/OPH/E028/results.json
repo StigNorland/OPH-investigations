@@ -1,0 +1,16 @@
+{
+  "id": "E028",
+  "comparison": "OK",
+  "failed": [],
+  "suites": {
+    "continuum": {
+      "checks": {
+        "E028 W0 and critical contact": true
+      },
+      "measurements": {
+        "W0": 1.0109240394346422,
+        "coupling": 1.1422667554290349
+      }
+    }
+  }
+}

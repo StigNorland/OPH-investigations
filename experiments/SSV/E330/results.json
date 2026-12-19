@@ -1,0 +1,15 @@
+{
+  "id": "E330",
+  "comparison": "OK",
+  "failed": [],
+  "suites": {
+    "structure": {
+      "checks": {
+        "E330 Gaussian equilibrium": true
+      },
+      "measurements": {
+        "elastic_energy": -0.00191551880369218
+      }
+    }
+  }
+}

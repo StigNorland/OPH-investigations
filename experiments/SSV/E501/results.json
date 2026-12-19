@@ -1,0 +1,18 @@
+{
+  "id": "E501",
+  "comparison": "OK",
+  "failed": [],
+  "suites": {
+    "circular": {
+      "checks": {
+        "circular-results.csv": true
+      },
+      "measurements": {
+        "scope": "E501",
+        "programs": [
+          "SSV-Circular-Motion"
+        ]
+      }
+    }
+  }
+}

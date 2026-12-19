@@ -1,0 +1,20 @@
+{
+  "id": "E224",
+  "comparison": "OK",
+  "failed": [],
+  "suites": {
+    "dm": {
+      "checks": {
+        "DM24_Plummer_Rcrit": true
+      },
+      "measurements": {
+        "DM24_Plummer_Rcrit": [
+          7.147818200180397,
+          3.857311853251575,
+          3.4095840212674022,
+          3.25046360321658
+        ]
+      }
+    }
+  }
+}

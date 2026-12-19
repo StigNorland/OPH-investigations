@@ -1,0 +1,26 @@
+{
+  "id": "E036",
+  "comparison": "OK",
+  "failed": [],
+  "suites": {
+    "response": {
+      "checks": {
+        "E036 reciprocal coupling": true
+      },
+      "measurements": {
+        "screen_light_energy_error": [
+          [
+            0.41915336925542673,
+            0.3510146570216288,
+            4.873879078104437e-14
+          ],
+          [
+            0.6248893221947218,
+            0.16045070487147112,
+            6.228351168147128e-14
+          ]
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "id": "E203",
+  "comparison": "OK",
+  "failed": [],
+  "suites": {
+    "scaling": {
+      "checks": {
+        "E203 compatible geometry only": true
+      },
+      "measurements": {
+        "signed_example": [
+          0.0,
+          14.00000000000001,
+          -34.00000000000002
+        ],
+        "signed_another_geometry": [
+          0.0,
+          -0.17677669529663673,
+          -2.298097038856277
+        ]
+      }
+    }
+  }
+}

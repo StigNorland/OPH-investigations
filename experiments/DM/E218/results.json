@@ -1,0 +1,12 @@
+{
+  "id": "E218",
+  "comparison": "OK",
+  "failed": [],
+  "suites": {
+    "scaling": {
+      "checks": {
+        "E218 competing charge": true
+      }
+    }
+  }
+}

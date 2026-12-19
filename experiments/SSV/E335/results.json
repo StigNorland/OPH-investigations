@@ -1,0 +1,12 @@
+{
+  "id": "E335",
+  "comparison": "OK",
+  "failed": [],
+  "suites": {
+    "structure": {
+      "checks": {
+        "E305 E335 TT and lattice zero": true
+      }
+    }
+  }
+}

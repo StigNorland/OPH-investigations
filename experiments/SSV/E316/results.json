@@ -1,0 +1,43 @@
+{
+  "id": "E316",
+  "comparison": "OK",
+  "failed": [],
+  "suites": {
+    "structure": {
+      "checks": {
+        "E316 original stiffness": true
+      },
+      "measurements": {
+        "five_cells": {
+          "cells": 5,
+          "defects": [
+            0
+          ],
+          "energy": 0.2933586497735514,
+          "amplitude": [
+            0.040889004159229136
+          ],
+          "symmetry_rank": 6,
+          "symmetry_residual": 4.094455057721351e-15,
+          "smallest_after_symmetry_projection": 1.1104169278675544e-05,
+          "projected_gradient": 1.6653345369377348e-16,
+          "min_eigenvalue": -2.1828391057171952e-15,
+          "negative_below_minus_1e_13": 0,
+          "zero_band_1e_13": 6,
+          "first_positive_above_1e_13": [
+            1.110416928009411e-05,
+            1.110416928175129e-05,
+            1.1104169282115073e-05,
+            0.0011855273313083911,
+            0.0011855273313084828,
+            0.0011855273313088163,
+            0.004001166406398655,
+            0.004001166406398745,
+            0.00400116640639896
+          ],
+          "max_directional_curvature_error": 9.602119654950059e-09
+        }
+      }
+    }
+  }
+}

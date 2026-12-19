@@ -1,0 +1,31 @@
+{
+  "id": "E502",
+  "comparison": "OK",
+  "failed": [],
+  "suites": {
+    "direction": {
+      "checks": {
+        "balanced_north.csv": true,
+        "balanced_south.csv": true,
+        "coast.csv": true,
+        "erased.csv": true,
+        "free_balanced_north.csv": true,
+        "free_balanced_south.csv": true,
+        "free_north.csv": true,
+        "free_south.csv": true,
+        "north.csv": true,
+        "results.json": true,
+        "smooth_north.csv": true,
+        "smooth_south.csv": true,
+        "south.csv": true,
+        "stop.csv": true
+      },
+      "measurements": {
+        "scope": "E502",
+        "programs": [
+          "direction"
+        ]
+      }
+    }
+  }
+}

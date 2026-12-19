@@ -1,0 +1,23 @@
+{
+  "id": "E225",
+  "comparison": "OK",
+  "failed": [],
+  "suites": {
+    "scaling": {
+      "checks": {
+        "E225 screened response": true,
+        "E225 Schur control": true
+      },
+      "measurements": {
+        "yukawa_first_sites": [
+          0.16439898750230272,
+          0.11797670903020843,
+          0.08466295378369286,
+          0.06075619340203209,
+          0.04360012117615263,
+          0.031288506858734584
+        ]
+      }
+    }
+  }
+}

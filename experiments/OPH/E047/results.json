@@ -1,0 +1,16 @@
+{
+  "id": "E047",
+  "comparison": "OK",
+  "failed": [],
+  "suites": {
+    "waves": {
+      "checks": {
+        "E047 one-form constraints": true,
+        "E047 rechart": true
+      },
+      "measurements": {
+        "pure_gauge_norm_squared": 858.0
+      }
+    }
+  }
+}

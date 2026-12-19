@@ -1,0 +1,19 @@
+{
+  "id": "E003",
+  "comparison": "OK",
+  "failed": [],
+  "suites": {
+    "geometry": {
+      "checks": {
+        "E003 sector shift": true,
+        "E003 illustrative coherence": true
+      },
+      "measurements": {
+        "coherence_control": {
+          "relative_entropy": 0.8314428981046336,
+          "energy_difference": 0.0
+        }
+      }
+    }
+  }
+}

@@ -1,12 +1,27 @@
 # OPH investigations
 
-[Follow-up findings](FOLLOWUP.md) · [Run record](results/README.md) · [Methods and coverage](METHODS.md) · [Research recap](RECAP.md) · [Inventory](INVENTORY.md) · [Recovery notes](RECOVERY.md)
+Independent experiments on [Observer Patch Holography](https://github.com/FloatingPragma/observer-patch-holography), dark matter and the Screen-State View.
 
-Independent research notes and experiments on [Observer Patch Holography](https://github.com/FloatingPragma/observer-patch-holography), gravity, dark matter and inertia. This local collection includes separate Screen-State View (SSV) models. It is incomplete.
+## [Browse all 159 experiments and controls](experiments/README.md)
+
+| Series | Entries | Where to start |
+|---|---:|---|
+| [OPH](experiments/OPH/) | 80 | [Can a stationary source slow an exterior clock?](experiments/OPH/E079/) |
+| [DM](experiments/DM/) | 34 | [What happens when two defects bind?](experiments/DM/E232/) |
+| [SSV](experiments/SSV/) | 30 | [Does turning require a universal write cost?](experiments/SSV/E505/) |
+| [Bridge](experiments/Bridge/) | 15 | [Can a boundary produce an inverse-square response?](experiments/Bridge/E115/) |
+
+Open a number to see the question, verdict, saved results and runnable script. The three open comparisons are in [E101](experiments/Bridge/E101/) and [E112](experiments/Bridge/E112/). A successful comparison can reproduce a negative finding.
+
+[Research recap](docs/RECAP.md) · [Methods](docs/METHODS.md) · [Follow-up](docs/FOLLOWUP.md) · [Run record](results/README.md) · [Original sources](archive/README.md)
+
+## Verification after reorganization
+
+All 32 suites ran again. Of 438 comparisons, 435 passed. The three existing discrepancies remained. The selected results for all 159 entries agreed with the saved records within the comparison tolerances. The [baseline](results/README.md) and [follow-up](docs/FOLLOWUP.md) retain their original dates and counts.
 
 ## Run the instruments
 
-The [December run](results/README.md) completed 28 suites. Three of 405 checks need review, one in E101 and two in E112. The [methods table](METHODS.md) maps the catalogue to the commands and identifies which tests are narrower controls or new alternatives. The [original instrument audit](INSTRUMENTS.md) preserves the position before reconstruction.
+The [December run](results/README.md) completed 28 suites. Three of 405 checks need review, one in E101 and two in E112. The [methods table](docs/METHODS.md) maps the catalogue to the commands and identifies which tests are narrower controls or new alternatives. The [original instrument audit](docs/INSTRUMENTS.md) preserves the position before reconstruction.
 
 Tested with Python 3.12 on Linux. From the repository root, install the [tested dependencies](requirements.txt) in a virtual environment if needed. The field suite also requires g++ with C++17. Archive verification uses only the standard library.
 
@@ -15,6 +30,7 @@ python3 verify.py
 python3 -m venv .venv
 . .venv/bin/activate
 python -m pip install -r requirements.txt
+python experiments/OPH/E002/run.py
 python run.py --list
 python run.py geometry response waves native continuum
 python -m unittest discover -s tests -v
@@ -26,7 +42,7 @@ Exit 0 means every requested check passed. Exit 1 signals comparisons requiring 
 
 ## Follow-up diagnostics
 
-The [follow-up](FOLLOWUP.md) adds 33 independent checks in four suites. All passed, including the check that the literal E101 mismatch is retained. The three original discrepancies remain in the baseline. The follow-up distinguishes preparation and time-step sensitivity, recalculates both cube models, checks probe direction with physical kicks, computes E071 statistics and tests local charge at four spatial resolutions.
+The [follow-up](docs/FOLLOWUP.md) adds 33 independent checks in four suites. All passed, including the check that the literal E101 mismatch is retained. The three original discrepancies remain in the baseline. The follow-up distinguishes preparation and time-step sensitivity, recalculates both cube models, checks probe direction with physical kicks, computes E071 statistics and tests local charge at four spatial resolutions.
 
 ```sh
 python3 -m instruments.followup --list
@@ -37,7 +53,7 @@ The E219 refinement suite requires g++ with C++17. Its [plot](results/followup/c
 
 ## Scope
 
-The active catalogue includes the early OPH investigations, the second EM sequence beginning at E033b, late OPH controls, the time and inertia bridge, the dark-matter series and selected SSV controls. E075–078 and E233 remain proposals in the available records. The [separate M-series](INVENTORY.md#external-ssv-series) has existing external programs. The historical source, reconstructed measurements and later interpretations are stored separately.
+The active catalogue includes the early OPH investigations, the second EM sequence beginning at E033b, late OPH controls, the time and inertia bridge, the dark-matter series and selected SSV controls. E075–078 and E233 remain proposals in the available records. The [separate M-series](docs/INVENTORY.md#external-ssv-series) has existing external programs. The historical source, reconstructed measurements and later interpretations are stored separately.
 
 ## Three results worth reviewing
 
@@ -49,8 +65,24 @@ The active catalogue includes the early OPH investigations, the second EM sequen
 
 The [red-team audit](archive/gravity/OPH_Gravity_Red_Team.md) and [repairs](archive/gravity/OPH_Repairs_12_20_22.md) qualify the early gravity log. The [research ledger](archive/ledger/gravity-research-ledger/README.md) and [crosswalk](archive/audit/experiment-crosswalk.md) explain the overlapping numbering. Historical plans in source files describe work at the time of writing.
 
-The current [SHA256SUMS](SHA256SUMS) covers the 313 archived files. From the repository root, use `sha256sum -c SHA256SUMS` for byte integrity. The original [import manifest](sources.tsv) identifies the source ZIPs, retained in Git at `4fccdbb`. The current [verify.py](verify.py) checks the extracted layout, including unexpected files. The former ZIP checker remains in Git at `ab9000c`. File integrity and scientific replication are separate checks.
+The current [SHA256SUMS](SHA256SUMS) covers 313 original files and 29 navigation pages. Eight original README files now sit beside the indexes as `ORIGINAL.md`. The [original checksums](docs/ARCHIVE-ORIGINAL.sha256) preserve the paths and digests used by the recorded runs. From the repository root, use `sha256sum -c SHA256SUMS` for byte integrity. The original [import manifest](docs/sources.tsv) identifies the source ZIPs, retained in Git at `4fccdbb`. The current [verify.py](verify.py) checks the extracted layout, including unexpected files. The former ZIP checker remains in Git at `ab9000c`. File integrity and scientific replication are separate checks.
 
 ## Before sharing
 
 Recover missing protocols, match each direct test to its upstream revision and check any later corrections. The local upstream checkout at intake was `c55a7cd06910ad65ba393adc13cf6447b73e047e`. That is not a blanket attribution for earlier tests. Review chat links, provenance, redistribution terms and bundled third-party code before publication. Prepare a short report for the OPH maintainers after that review.
+
+## Contents
+
+- [archive](archive)
+- [docs](docs)
+- [experiments](experiments)
+- [instruments](instruments)
+- [results](results)
+- [tests](tests)
+- [.gitattributes](.gitattributes)
+- [.gitignore](.gitignore)
+- [plot_remnants.py](plot_remnants.py)
+- [requirements.txt](requirements.txt)
+- [run.py](run.py)
+- [SHA256SUMS](SHA256SUMS)
+- [verify.py](verify.py)

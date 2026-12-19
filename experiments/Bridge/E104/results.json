@@ -1,0 +1,18 @@
+{
+  "id": "E104",
+  "comparison": "OK",
+  "failed": [],
+  "suites": {
+    "bridge": {
+      "checks": {
+        "E104 nonuniversal": true
+      },
+      "measurements": {
+        "clock_B_ratios": [
+          0.917877987534291,
+          1.0862780491200215
+        ]
+      }
+    }
+  }
+}

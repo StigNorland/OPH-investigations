@@ -1,0 +1,12 @@
+{
+  "id": "E008",
+  "comparison": "OK",
+  "failed": [],
+  "suites": {
+    "geometry": {
+      "checks": {
+        "E008 clock normalization": true
+      }
+    }
+  }
+}

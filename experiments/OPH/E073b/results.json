@@ -1,0 +1,75 @@
+{
+  "id": "E073b",
+  "comparison": "OK",
+  "failed": [],
+  "suites": {
+    "native": {
+      "checks": {
+        "E073b alternative matching scan": true
+      },
+      "measurements": {
+        "example_only": [
+          [
+            [
+              0,
+              10
+            ],
+            [
+              1,
+              8
+            ],
+            [
+              2,
+              11
+            ],
+            [
+              3,
+              4
+            ],
+            [
+              5,
+              9
+            ],
+            [
+              6,
+              7
+            ]
+          ],
+          [
+            [
+              0,
+              11
+            ],
+            [
+              1,
+              7
+            ],
+            [
+              2,
+              4
+            ],
+            [
+              3,
+              8
+            ],
+            [
+              5,
+              9
+            ],
+            [
+              6,
+              10
+            ]
+          ]
+        ],
+        "matching_scan": {
+          "unordered_pairs_rounding_to_47.39_percent": 20,
+          "count": 125,
+          "max_tv": 0.6062774156093304,
+          "nearest_to_reported": 0.4739257880481665,
+          "max_complex_clock_error": 2.541982903041387e-13
+        }
+      }
+    }
+  }
+}

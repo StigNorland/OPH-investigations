@@ -1,0 +1,27 @@
+{
+  "id": "E045",
+  "comparison": "OK",
+  "failed": [],
+  "suites": {
+    "waves": {
+      "checks": {
+        "E045 TT evolution": true,
+        "E045 native divergence": true,
+        "E045 generic failure and projected control": true
+      },
+      "measurements": {
+        "tensor": {
+          "kernel": 24,
+          "invariant_modes": {
+            "0": 5,
+            "2.76393202250021": 0,
+            "6": 7,
+            "7.23606797749979": 0
+          },
+          "leakage": 1.2569766503030506,
+          "projected_leakage": 8.43423700971003e-15
+        }
+      }
+    }
+  }
+}

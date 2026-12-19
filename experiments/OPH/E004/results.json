@@ -1,0 +1,12 @@
+{
+  "id": "E004",
+  "comparison": "OK",
+  "failed": [],
+  "suites": {
+    "geometry": {
+      "checks": {
+        "E004 clocks": true
+      }
+    }
+  }
+}

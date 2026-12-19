@@ -1,0 +1,12 @@
+{
+  "id": "E039",
+  "comparison": "OK",
+  "failed": [],
+  "suites": {
+    "response": {
+      "checks": {
+        "E039 quadrupoles": true
+      }
+    }
+  }
+}

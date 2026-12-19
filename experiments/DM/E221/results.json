@@ -1,0 +1,583 @@
+{
+  "id": "E221",
+  "comparison": "OK",
+  "failed": [],
+  "suites": {
+    "collisions": {
+      "checks": {
+        "E221 identical initial density dx=1.5": true,
+        "E221 identical initial density dx=1.2": true
+      },
+      "measurements": {
+        "3d_1.5": [
+          {
+            "shape": [
+              56,
+              32,
+              32
+            ],
+            "dx": 1.5,
+            "dt": 0.1,
+            "gravity": "off",
+            "charge_balance": 3.8369291514000445e-13,
+            "trace": [
+              {
+                "t": 0,
+                "charge": 0.0,
+                "left_charge": 0.0,
+                "intrinsic": 4107.835148186399,
+                "interaction": 0.0,
+                "left_rest_per_charge": null,
+                "max_density": 2.2255457858173955
+              },
+              {
+                "t": 7.5,
+                "charge": -2.927345865710862e-18,
+                "left_charge": 0.022280008733709524,
+                "intrinsic": 4107.608502397045,
+                "interaction": 0.0,
+                "left_rest_per_charge": 81731.06877047975,
+                "max_density": 1.9985850998288783
+              },
+              {
+                "t": 15.0,
+                "charge": -1.199040866595169e-14,
+                "left_charge": 13.651188900356862,
+                "intrinsic": 4106.686506090062,
+                "interaction": 0.0,
+                "left_rest_per_charge": 138.6811877199574,
+                "max_density": 2.052320343665347
+              },
+              {
+                "t": 22.5,
+                "charge": 3.836930773104541e-13,
+                "left_charge": 125.95652100624281,
+                "intrinsic": 4106.6950585616205,
+                "interaction": 0.0,
+                "left_rest_per_charge": 16.028204424652817,
+                "max_density": 2.363523696095275
+              },
+              {
+                "t": 30.0,
+                "charge": -1.438849039914203e-13,
+                "left_charge": 392.5427279012299,
+                "intrinsic": 4105.291738983946,
+                "interaction": 0.0,
+                "left_rest_per_charge": 5.1123056039510155,
+                "max_density": 2.021185211106032
+              },
+              {
+                "t": 37.5,
+                "charge": 1.438849039914203e-13,
+                "left_charge": 267.24133137055355,
+                "intrinsic": 4090.1862047291197,
+                "interaction": 0.0,
+                "left_rest_per_charge": 7.495661784382803,
+                "max_density": 2.1543403765699773
+              },
+              {
+                "t": 45.0,
+                "charge": -4.796163466380676e-14,
+                "left_charge": 217.61022733856666,
+                "intrinsic": 4046.3452548139153,
+                "interaction": 0.0,
+                "left_rest_per_charge": 9.109153710553032,
+                "max_density": 1.8295094973615273
+              },
+              {
+                "t": 52.5,
+                "charge": -2.877698079828406e-13,
+                "left_charge": 224.86939095237665,
+                "intrinsic": 3978.1732400853452,
+                "interaction": 0.0,
+                "left_rest_per_charge": 8.737918661491157,
+                "max_density": 2.1825418063277184
+              },
+              {
+                "t": 60.0,
+                "charge": 2.398081733190338e-13,
+                "left_charge": 243.04030635900907,
+                "intrinsic": 3873.1097750204212,
+                "interaction": 0.0,
+                "left_rest_per_charge": 7.8730746666126805,
+                "max_density": 2.237404305520826
+              }
+            ]
+          },
+          {
+            "shape": [
+              56,
+              32,
+              32
+            ],
+            "dx": 1.5,
+            "dt": 0.1,
+            "gravity": "newton",
+            "charge_balance": 4.796011300434702e-13,
+            "trace": [
+              {
+                "t": 0,
+                "charge": 0.0,
+                "left_charge": 0.0,
+                "intrinsic": 4107.835148186399,
+                "interaction": -33.677410609511085,
+                "left_rest_per_charge": null,
+                "max_density": 2.2255457858173955
+              },
+              {
+                "t": 7.5,
+                "charge": -1.7564075194265172e-17,
+                "left_charge": 0.02240748352185515,
+                "intrinsic": 4100.5446544289125,
+                "interaction": -26.469439974723848,
+                "left_rest_per_charge": 81284.37164933706,
+                "max_density": 1.8703835156370248
+              },
+              {
+                "t": 15.0,
+                "charge": -5.995204332975845e-15,
+                "left_charge": 14.414287033331227,
+                "intrinsic": 4095.249113080283,
+                "interaction": -21.708780107696843,
+                "left_rest_per_charge": 131.35425266448408,
+                "max_density": 2.0095151569135656
+              },
+              {
+                "t": 22.5,
+                "charge": -2.1582735598713043e-13,
+                "left_charge": 137.5441261811504,
+                "intrinsic": 4108.19591318448,
+                "interaction": -34.61899980225286,
+                "left_rest_per_charge": 14.623938830445452,
+                "max_density": 2.418245907649338
+              },
+              {
+                "t": 30.0,
+                "charge": -4.796163466380676e-13,
+                "left_charge": 238.9783023057982,
+                "intrinsic": 4110.315270016648,
+                "interaction": -38.29017946426154,
+                "left_rest_per_charge": 8.398713530360187,
+                "max_density": 2.239210252697092
+              },
+              {
+                "t": 37.5,
+                "charge": -4.556355293061642e-13,
+                "left_charge": 150.8112877438142,
+                "intrinsic": 4080.7964494646553,
+                "interaction": -23.580696038002486,
+                "left_rest_per_charge": 13.192725052855117,
+                "max_density": 2.2657245686890435
+              },
+              {
+                "t": 45.0,
+                "charge": -2.517985819849855e-13,
+                "left_charge": 77.35630307044548,
+                "intrinsic": 4036.792754292464,
+                "interaction": -21.72656877775105,
+                "left_rest_per_charge": 25.566349495473833,
+                "max_density": 1.9547123793137164
+              },
+              {
+                "t": 52.5,
+                "charge": -3.1175062531474396e-13,
+                "left_charge": 94.4792741558945,
+                "intrinsic": 3964.2648425566686,
+                "interaction": -15.210994106645428,
+                "left_rest_per_charge": 20.72279950116657,
+                "max_density": 2.42430286961424
+              },
+              {
+                "t": 60.0,
+                "charge": -9.592326932761353e-14,
+                "left_charge": 113.30244286941225,
+                "intrinsic": 3852.5982319027166,
+                "interaction": -10.149770260744697,
+                "left_rest_per_charge": 16.808465586419512,
+                "max_density": 2.41629789936998
+              }
+            ]
+          },
+          {
+            "shape": [
+              56,
+              32,
+              32
+            ],
+            "dx": 1.5,
+            "dt": 0.1,
+            "gravity": "collective",
+            "charge_balance": 3.83417855788419e-13,
+            "trace": [
+              {
+                "t": 0,
+                "charge": 0.0,
+                "left_charge": 0.0,
+                "intrinsic": 4107.835148186399,
+                "interaction": -136.5191125830043,
+                "left_rest_per_charge": null,
+                "max_density": 2.2255457858173955
+              },
+              {
+                "t": 7.5,
+                "charge": 1.7564075194265172e-17,
+                "left_charge": 0.021778228999447292,
+                "intrinsic": 4089.699480552046,
+                "interaction": -116.84167876961679,
+                "left_rest_per_charge": 84082.49572316329,
+                "max_density": 1.692081333889617
+              },
+              {
+                "t": 15.0,
+                "charge": 5.995204332975845e-15,
+                "left_charge": 14.777949544739808,
+                "intrinsic": 4143.717633543152,
+                "interaction": -171.3379490944812,
+                "left_rest_per_charge": 130.43660287505696,
+                "max_density": 2.4862343791922803
+              },
+              {
+                "t": 22.5,
+                "charge": 2.398081733190338e-14,
+                "left_charge": 214.05532964912638,
+                "intrinsic": 4168.257595981571,
+                "interaction": -197.71445158430723,
+                "left_rest_per_charge": 9.729981902600228,
+                "max_density": 2.4613832034554846
+              },
+              {
+                "t": 30.0,
+                "charge": 9.592326932761353e-14,
+                "left_charge": 149.03552382473393,
+                "intrinsic": 4231.6873707574105,
+                "interaction": -260.5216280005734,
+                "left_rest_per_charge": 13.831997136503801,
+                "max_density": 3.2451670970199085
+              },
+              {
+                "t": 37.5,
+                "charge": 3.836930773104541e-13,
+                "left_charge": 131.5539820782297,
+                "intrinsic": 4059.107152613098,
+                "interaction": -104.98112112326903,
+                "left_rest_per_charge": 15.076656254811324,
+                "max_density": 1.5669888519553168
+              },
+              {
+                "t": 45.0,
+                "charge": 2.937650123158164e-13,
+                "left_charge": -37.011434425732844,
+                "intrinsic": 4032.5305311448537,
+                "interaction": -116.01420708365947,
+                "left_rest_per_charge": 53.65707622122206,
+                "max_density": 2.3419953357327388
+              },
+              {
+                "t": 52.5,
+                "charge": 6.145084441300241e-14,
+                "left_charge": 8.685785776061714,
+                "intrinsic": 3901.7404230566913,
+                "interaction": -48.74704484293386,
+                "left_rest_per_charge": 221.91068882761803,
+                "max_density": 1.4232132948175635
+              },
+              {
+                "t": 60.0,
+                "charge": 8.168465903679589e-14,
+                "left_charge": 5.628039256503984,
+                "intrinsic": 3821.2622206378783,
+                "interaction": -80.18411160466599,
+                "left_rest_per_charge": 335.7225239247184,
+                "max_density": 2.47193058269906
+              }
+            ]
+          }
+        ],
+        "3d_1.2": [
+          {
+            "shape": [
+              70,
+              40,
+              40
+            ],
+            "dx": 1.2,
+            "dt": 0.1,
+            "gravity": "off",
+            "charge_balance": 9.822521720645219e-14,
+            "trace": [
+              {
+                "t": 0,
+                "charge": 0.0,
+                "left_charge": 0.0,
+                "intrinsic": 5153.949604073583,
+                "interaction": 0.0,
+                "left_rest_per_charge": null,
+                "max_density": 4.322676149282792
+              },
+              {
+                "t": 7.5,
+                "charge": 2.0983215165415456e-17,
+                "left_charge": 0.017751009405756798,
+                "intrinsic": 5139.463430977021,
+                "interaction": 0.0,
+                "left_rest_per_charge": 122988.18280766673,
+                "max_density": 2.365206737974369
+              },
+              {
+                "t": 15.0,
+                "charge": 6.139089236967265e-15,
+                "left_charge": 38.29996642166486,
+                "intrinsic": 5137.577306766998,
+                "interaction": 0.0,
+                "left_rest_per_charge": 59.18174521300337,
+                "max_density": 2.2704553476054965
+              },
+              {
+                "t": 22.5,
+                "charge": 9.822542779147624e-14,
+                "left_charge": 273.7392888579707,
+                "intrinsic": 5136.223476961489,
+                "interaction": 0.0,
+                "left_rest_per_charge": 9.355085457264524,
+                "max_density": 2.455283829484646
+              },
+              {
+                "t": 30.0,
+                "charge": -2.455635694786906e-14,
+                "left_charge": 82.91312123843996,
+                "intrinsic": 5131.097782029213,
+                "interaction": 0.0,
+                "left_rest_per_charge": 29.934800599420424,
+                "max_density": 1.6764118033715176
+              },
+              {
+                "t": 37.5,
+                "charge": 1.227817847393453e-14,
+                "left_charge": -63.98049160725624,
+                "intrinsic": 5079.361771571505,
+                "interaction": 0.0,
+                "left_rest_per_charge": 37.75850076857284,
+                "max_density": 2.361623967022941
+              },
+              {
+                "t": 45.0,
+                "charge": 1.227817847393453e-14,
+                "left_charge": -55.1812644381544,
+                "intrinsic": 4989.548098986516,
+                "interaction": 0.0,
+                "left_rest_per_charge": 43.28525344052761,
+                "max_density": 2.379878316831628
+              },
+              {
+                "t": 52.5,
+                "charge": 1.8417267710901794e-14,
+                "left_charge": -29.663891230792046,
+                "intrinsic": 4839.2513799250755,
+                "interaction": 0.0,
+                "left_rest_per_charge": 78.81658254192384,
+                "max_density": 1.8135828099778082
+              },
+              {
+                "t": 60.0,
+                "charge": 0.0,
+                "left_charge": -13.627715049153233,
+                "intrinsic": 4618.086741211503,
+                "interaction": 0.0,
+                "left_rest_per_charge": 164.34135604268658,
+                "max_density": 2.405964253026707
+              }
+            ]
+          },
+          {
+            "shape": [
+              70,
+              40,
+              40
+            ],
+            "dx": 1.2,
+            "dt": 0.1,
+            "gravity": "newton",
+            "charge_balance": 5.340392848121125e-13,
+            "trace": [
+              {
+                "t": 0,
+                "charge": 0.0,
+                "left_charge": 0.0,
+                "intrinsic": 5153.949604073583,
+                "interaction": -33.953325918179836,
+                "left_rest_per_charge": null,
+                "max_density": 4.322676149282792
+              },
+              {
+                "t": 7.5,
+                "charge": -5.9952043329758445e-18,
+                "left_charge": 0.018245699821270382,
+                "intrinsic": 5133.013353067845,
+                "interaction": -28.074397680030753,
+                "left_rest_per_charge": 119711.95212415638,
+                "max_density": 2.2822568499203597
+              },
+              {
+                "t": 15.0,
+                "charge": 0.0,
+                "left_charge": 37.52818519610538,
+                "intrinsic": 5142.288916868016,
+                "interaction": -36.9627471619076,
+                "left_rest_per_charge": 60.66045076333725,
+                "max_density": 2.31266123819435
+              },
+              {
+                "t": 22.5,
+                "charge": -3.4378899727016683e-13,
+                "left_charge": 292.393640986065,
+                "intrinsic": 5152.6160241462185,
+                "interaction": -47.65633197190693,
+                "left_rest_per_charge": 8.783966457741402,
+                "max_density": 2.6539607586077523
+              },
+              {
+                "t": 30.0,
+                "charge": -5.341007636161521e-13,
+                "left_charge": 50.8359201210911,
+                "intrinsic": 5128.286666598602,
+                "interaction": -32.036739406868676,
+                "left_rest_per_charge": 48.869918349704236,
+                "max_density": 1.881007094545063
+              },
+              {
+                "t": 37.5,
+                "charge": -3.8369307731045405e-13,
+                "left_charge": 9.667687344452732,
+                "intrinsic": 5072.628324709542,
+                "interaction": -24.046510785609833,
+                "left_rest_per_charge": 249.25357231288237,
+                "max_density": 1.6547767049425048
+              },
+              {
+                "t": 45.0,
+                "charge": -3.2537172955926504e-13,
+                "left_charge": -25.96521499147367,
+                "intrinsic": 4972.722955464334,
+                "interaction": -13.029550243622866,
+                "left_rest_per_charge": 91.36303669443382,
+                "max_density": 1.9250306857158803
+              },
+              {
+                "t": 52.5,
+                "charge": -3.671942749861045e-13,
+                "left_charge": 0.6313315256586088,
+                "intrinsic": 4833.341014815343,
+                "interaction": -20.800092604107014,
+                "left_rest_per_charge": 3685.1172539148256,
+                "max_density": 2.0606798757090052
+              },
+              {
+                "t": 60.0,
+                "charge": -3.130935510853305e-13,
+                "left_charge": -1.9565930463852101,
+                "intrinsic": 4609.451953035454,
+                "interaction": -9.424238729795062,
+                "left_rest_per_charge": 1140.5835265447586,
+                "max_density": 1.8599411699833401
+              }
+            ]
+          },
+          {
+            "shape": [
+              70,
+              40,
+              40
+            ],
+            "dx": 1.2,
+            "dt": 0.1,
+            "gravity": "collective",
+            "charge_balance": 1.964502767953648e-13,
+            "trace": [
+              {
+                "t": 0,
+                "charge": 0.0,
+                "left_charge": 0.0,
+                "intrinsic": 5153.949604073583,
+                "interaction": -136.66053629408037,
+                "left_rest_per_charge": null,
+                "max_density": 4.322676149282792
+              },
+              {
+                "t": 7.5,
+                "charge": -2.3980817331903378e-17,
+                "left_charge": 0.026644958607342832,
+                "intrinsic": 5146.9932453878955,
+                "interaction": -145.03006818863165,
+                "left_rest_per_charge": 82601.08767135243,
+                "max_density": 2.160648176718098
+              },
+              {
+                "t": 15.0,
+                "charge": 2.455635694786906e-14,
+                "left_charge": 55.72763049260041,
+                "intrinsic": 5192.918863904435,
+                "interaction": -188.491023396417,
+                "left_rest_per_charge": 41.42488840857605,
+                "max_density": 2.515822519073693
+              },
+              {
+                "t": 22.5,
+                "charge": 1.9645085558295247e-13,
+                "left_charge": 329.8572296323156,
+                "intrinsic": 5204.342725246253,
+                "interaction": -202.9463751626436,
+                "left_rest_per_charge": 7.883273560003993,
+                "max_density": 1.958233239813943
+              },
+              {
+                "t": 30.0,
+                "charge": -7.366907084360718e-14,
+                "left_charge": 128.13003549643807,
+                "intrinsic": 5154.12244674162,
+                "interaction": -161.54963256398983,
+                "left_rest_per_charge": 19.289861811035895,
+                "max_density": 1.820802698465063
+              },
+              {
+                "t": 37.5,
+                "charge": 3.683453542180359e-14,
+                "left_charge": 85.18390322959215,
+                "intrinsic": 5032.100476984649,
+                "interaction": -89.60832696945232,
+                "left_rest_per_charge": 28.340827989149858,
+                "max_density": 1.881169935992442
+              },
+              {
+                "t": 45.0,
+                "charge": -1.227817847393453e-14,
+                "left_charge": 51.57876708841466,
+                "intrinsic": 4945.78016741006,
+                "interaction": -82.52932466256406,
+                "left_rest_per_charge": 46.229947373188814,
+                "max_density": 1.9635492806942467
+              },
+              {
+                "t": 52.5,
+                "charge": 0.0,
+                "left_charge": 60.67047439700322,
+                "intrinsic": 4741.930303062593,
+                "interaction": -33.537300166381605,
+                "left_rest_per_charge": 37.78752777459661,
+                "max_density": 2.3987551776849054
+              },
+              {
+                "t": 60.0,
+                "charge": 6.139089236967265e-14,
+                "left_charge": 62.55904695766817,
+                "intrinsic": 4508.557194362,
+                "interaction": -51.096002371836626,
+                "left_rest_per_charge": 34.88829916747915,
+                "max_density": 2.2373602073933467
+              }
+            ]
+          }
+        ]
+      }
+    }
+  }
+}

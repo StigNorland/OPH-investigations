@@ -1,0 +1,12 @@
+{
+  "id": "E222",
+  "comparison": "OK",
+  "failed": [],
+  "suites": {
+    "scaling": {
+      "checks": {
+        "E222 prescribed stress vertex": true
+      }
+    }
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "id": "E002",
+  "comparison": "OK",
+  "failed": [],
+  "suites": {
+    "geometry": {
+      "checks": {
+        "E002 uniform resampling": true
+      },
+      "measurements": {
+        "move_probability": 0.1515151515151515
+      }
+    }
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "id": "E312",
+  "comparison": "OK",
+  "failed": [],
+  "suites": {
+    "structure": {
+      "checks": {
+        "E312 planar stress trace": true
+      }
+    }
+  }
+}

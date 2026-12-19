@@ -1,0 +1,12 @@
+{
+  "id": "E073",
+  "comparison": "OK",
+  "failed": [],
+  "suites": {
+    "native": {
+      "checks": {
+        "E073 clock decoupling": true
+      }
+    }
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "id": "E311",
+  "comparison": "OK",
+  "failed": [],
+  "suites": {
+    "structure": {
+      "checks": {
+        "E311 boosted kink": true
+      }
+    }
+  }
+}

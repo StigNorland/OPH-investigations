@@ -1,0 +1,12 @@
+{
+  "id": "E068",
+  "comparison": "OK",
+  "failed": [],
+  "suites": {
+    "waves": {
+      "checks": {
+        "E068 balanced access": true
+      }
+    }
+  }
+}

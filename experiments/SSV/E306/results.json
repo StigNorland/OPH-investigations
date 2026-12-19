@@ -1,0 +1,12 @@
+{
+  "id": "E306",
+  "comparison": "OK",
+  "failed": [],
+  "suites": {
+    "structure": {
+      "checks": {
+        "E306 local continuity": true
+      }
+    }
+  }
+}

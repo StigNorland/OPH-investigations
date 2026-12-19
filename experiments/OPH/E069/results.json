@@ -1,0 +1,12 @@
+{
+  "id": "E069",
+  "comparison": "OK",
+  "failed": [],
+  "suites": {
+    "waves": {
+      "checks": {
+        "E069 six independent dyadics": true
+      }
+    }
+  }
+}

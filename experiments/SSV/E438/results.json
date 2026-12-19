@@ -1,0 +1,12 @@
+{
+  "id": "E438",
+  "comparison": "OK",
+  "failed": [],
+  "suites": {
+    "history": {
+      "checks": {
+        "E438 log": true
+      }
+    }
+  }
+}

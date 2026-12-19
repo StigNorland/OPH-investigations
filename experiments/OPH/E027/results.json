@@ -1,0 +1,23 @@
+{
+  "id": "E027",
+  "comparison": "OK",
+  "failed": [],
+  "suites": {
+    "continuum": {
+      "checks": {
+        "E027 witness normalization": true,
+        "E027 fixed box obstruction control": true
+      },
+      "measurements": {
+        "m1_contact_weight": 0.03125,
+        "finite_box_upper": -0.02083333145041295,
+        "E027 pole term at eta=1e-6": [
+          15625.0,
+          1953.125,
+          244.140625,
+          30.517578125
+        ]
+      }
+    }
+  }
+}

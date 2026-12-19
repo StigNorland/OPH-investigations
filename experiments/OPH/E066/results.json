@@ -1,0 +1,21 @@
+{
+  "id": "E066",
+  "comparison": "OK",
+  "failed": [],
+  "suites": {
+    "waves": {
+      "checks": {
+        "E066 scalar vector tensor": true
+      },
+      "measurements": {
+        "single_cell": [
+          -1.6630952413030957e-34,
+          0.12251482265544142,
+          0.27639320225002095,
+          0.5441518440112254,
+          0.723606797749979
+        ]
+      }
+    }
+  }
+}

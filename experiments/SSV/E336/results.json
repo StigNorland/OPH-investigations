@@ -1,0 +1,12 @@
+{
+  "id": "E336",
+  "comparison": "OK",
+  "failed": [],
+  "suites": {
+    "structure": {
+      "checks": {
+        "E336 double curl": true
+      }
+    }
+  }
+}

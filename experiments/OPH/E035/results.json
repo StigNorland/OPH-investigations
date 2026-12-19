@@ -1,0 +1,15 @@
+{
+  "id": "E035",
+  "comparison": "OK",
+  "failed": [],
+  "suites": {
+    "response": {
+      "checks": {
+        "E035 choice of coupling": true
+      },
+      "measurements": {
+        "arrival_difference": 0.07924663615873237
+      }
+    }
+  }
+}

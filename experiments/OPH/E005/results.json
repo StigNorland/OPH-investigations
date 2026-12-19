@@ -1,0 +1,13 @@
+{
+  "id": "E005",
+  "comparison": "OK",
+  "failed": [],
+  "suites": {
+    "geometry": {
+      "checks": {
+        "E005 charges": true,
+        "E005 energy gap": true
+      }
+    }
+  }
+}

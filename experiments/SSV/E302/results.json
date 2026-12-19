@@ -1,0 +1,24 @@
+{
+  "id": "E302",
+  "comparison": "OK",
+  "failed": [],
+  "suites": {
+    "structure": {
+      "checks": {
+        "E302 confined pulse example": true
+      },
+      "measurements": {
+        "pulse_final_positive_sites": [
+          19,
+          20,
+          21
+        ],
+        "pulse_final_center": 0.44319925740648825,
+        "pulse_positive_count_range_last_five": [
+          3,
+          3
+        ]
+      }
+    }
+  }
+}

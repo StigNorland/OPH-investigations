@@ -1,0 +1,12 @@
+{
+  "id": "E210",
+  "comparison": "OK",
+  "failed": [],
+  "suites": {
+    "scaling": {
+      "checks": {
+        "E210 bounded curvature": true
+      }
+    }
+  }
+}

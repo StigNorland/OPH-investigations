@@ -1,0 +1,12 @@
+{
+  "id": "E037",
+  "comparison": "OK",
+  "failed": [],
+  "suites": {
+    "response": {
+      "checks": {
+        "E037 assumed metric": true
+      }
+    }
+  }
+}

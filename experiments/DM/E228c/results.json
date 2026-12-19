@@ -1,0 +1,36 @@
+{
+  "id": "E228c",
+  "comparison": "OK",
+  "failed": [],
+  "suites": {
+    "dm": {
+      "checks": {
+        "DM28b_icosahedron/antipodal_chain_DM28c": true
+      },
+      "measurements": {
+        "DM28b_icosahedron/antipodal_chain_DM28c": [
+          [
+            8,
+            0.03316327186769907
+          ],
+          [
+            16,
+            0.008498697485752158
+          ],
+          [
+            32,
+            0.0021375570526068937
+          ],
+          [
+            64,
+            0.0005351926654319874
+          ],
+          [
+            128,
+            0.00013384835123322024
+          ]
+        ]
+      }
+    }
+  }
+}

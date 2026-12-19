@@ -1,0 +1,19 @@
+{
+  "id": "E048",
+  "comparison": "OK",
+  "failed": [],
+  "suites": {
+    "waves": {
+      "checks": {
+        "E048 chart": true
+      },
+      "measurements": {
+        "intervals": [
+          0.03760000000000001,
+          0.03760000000000001,
+          0.0475
+        ]
+      }
+    }
+  }
+}

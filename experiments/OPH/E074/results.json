@@ -1,0 +1,17 @@
+{
+  "id": "E074",
+  "comparison": "OK",
+  "failed": [],
+  "suites": {
+    "native": {
+      "checks": {
+        "E074 conserved load": true,
+        "E074 conserved squares": true,
+        "E074 conserved doubles": true,
+        "E074 conserved class": true,
+        "E074 strict repair": true,
+        "E074 adjacency contrast": true
+      }
+    }
+  }
+}

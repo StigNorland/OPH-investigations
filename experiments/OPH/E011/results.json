@@ -1,0 +1,13 @@
+{
+  "id": "E011",
+  "comparison": "OK",
+  "failed": [],
+  "suites": {
+    "geometry": {
+      "checks": {
+        "E011 variance on assumed density interval": true,
+        "E011 free cone": true
+      }
+    }
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "id": "E026",
+  "comparison": "OK",
+  "failed": [],
+  "suites": {
+    "continuum": {
+      "checks": {
+        "E026 diagonal scaling only": true
+      },
+      "measurements": {
+        "detuned_inverse": [
+          0.1447319527656132,
+          0.03497454057132809,
+          0.008671234182911143,
+          0.000540553383823692
+        ]
+      }
+    }
+  }
+}

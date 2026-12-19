@@ -1,0 +1,12 @@
+{
+  "id": "E204",
+  "comparison": "OK",
+  "failed": [],
+  "suites": {
+    "scaling": {
+      "checks": {
+        "E204 radial requirement": true
+      }
+    }
+  }
+}

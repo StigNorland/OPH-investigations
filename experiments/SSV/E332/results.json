@@ -1,0 +1,20 @@
+{
+  "id": "E332",
+  "comparison": "OK",
+  "failed": [],
+  "suites": {
+    "screen": {
+      "checks": {
+        "ssv_exp32_results_N5.json": true,
+        "ssv_exp32_results_N7.json": true,
+        "ssv_exp32_results_N9.json": true
+      },
+      "measurements": {
+        "scope": "E332",
+        "programs": [
+          "replay"
+        ]
+      }
+    }
+  }
+}

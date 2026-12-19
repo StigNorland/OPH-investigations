@@ -1,0 +1,59 @@
+{
+  "id": "E101",
+  "comparison": "REVIEW",
+  "failed": [
+    "bridge / E101 restoring coefficient at stated k"
+  ],
+  "suites": {
+    "equilibrium": {
+      "checks": {
+        "E101 quadrature agrees with the analytic derivative": true,
+        "E101 overlapping rounding intervals": true,
+        "E101 literal mismatch retained": true
+      },
+      "measurements": {
+        "E101": {
+          "stated_k": 0.1885,
+          "convolution": 0.01756526257265051,
+          "analytic": 0.017565262572650606,
+          "reported": 0.01756,
+          "nominal_error": 5.262572650606423e-06,
+          "nominal_rounding_match": false,
+          "k_interval_if_rounded": [
+            0.18845,
+            0.18855
+          ],
+          "coefficient_range_if_rounded": [
+            0.017556051250572097,
+            0.01757447622658132
+          ],
+          "k_interval_for_target": [
+            0.18844429289933404,
+            0.18849857490399316
+          ],
+          "common_interval": [
+            0.18845,
+            0.18849857490399316
+          ]
+        }
+      }
+    },
+    "bridge": {
+      "checks": {
+        "E101 static field": true,
+        "E101 restoring coefficient at stated k": false,
+        "E101 restoring coefficient within rounding of k": true
+      },
+      "measurements": {
+        "gaussian_mass_energy_restoring": [
+          0.05311150243706629,
+          -0.1222751473057787,
+          [
+            0.017565262572650606,
+            0.017564444368346945
+          ]
+        ]
+      }
+    }
+  }
+}

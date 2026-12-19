@@ -46,7 +46,18 @@ class Followup(unittest.TestCase):
         self.assertEqual(set(environment["suites"]), expected)
         for name, digest in environment["sha256"].items():
             self.assertEqual(
-                hashlib.sha256((BASE / name).read_bytes()).hexdigest(), digest, name
+                hashlib.sha256(
+                    (
+                        BASE
+                        / (
+                            "docs/ARCHIVE-ORIGINAL.sha256"
+                            if name == "SHA256SUMS"
+                            else name
+                        )
+                    ).read_bytes()
+                ).hexdigest(),
+                digest,
+                name,
             )
         for name in expected:
             report = json.loads((RECORD / (name + ".json")).read_text())

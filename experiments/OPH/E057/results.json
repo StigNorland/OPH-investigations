@@ -1,0 +1,12 @@
+{
+  "id": "E057",
+  "comparison": "OK",
+  "failed": [],
+  "suites": {
+    "waves": {
+      "checks": {
+        "E057 transverse scalar": true
+      }
+    }
+  }
+}

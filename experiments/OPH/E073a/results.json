@@ -1,0 +1,12 @@
+{
+  "id": "E073a",
+  "comparison": "OK",
+  "failed": [],
+  "suites": {
+    "native": {
+      "checks": {
+        "E073a memory-only commutator": true
+      }
+    }
+  }
+}

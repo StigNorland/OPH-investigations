@@ -1,0 +1,50 @@
+{
+  "id": "E071C",
+  "comparison": "OK",
+  "failed": [],
+  "suites": {
+    "telegraph": {
+      "checks": {
+        "E071C unstable band": true,
+        "E071C stable reference points": true
+      },
+      "measurements": {
+        "resonance": {
+          "lower": 1.329846333802242,
+          "upper": 1.9463177330153054,
+          "test_half_period": 1.655764710966017,
+          "multipliers": [
+            -0.547065577127525,
+            -1.827934422872475
+          ],
+          "determinant": 0.9999999999999999
+        }
+      }
+    },
+    "waves": {
+      "checks": {
+        "E071C exact monodromy": true
+      },
+      "measurements": {
+        "floquet": [
+          [
+            1.006287549560289,
+            1.0253638579651327
+          ],
+          [
+            1.001041443570118,
+            1.0041614454446282
+          ],
+          [
+            1.0002403598145013,
+            1.0009611198813972
+          ],
+          [
+            1.0000093843405942,
+            1.0000375368356358
+          ]
+        ]
+      }
+    }
+  }
+}

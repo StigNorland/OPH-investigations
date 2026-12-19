@@ -1,0 +1,12 @@
+{
+  "id": "E065",
+  "comparison": "OK",
+  "failed": [],
+  "suites": {
+    "waves": {
+      "checks": {
+        "E065 inertia": true
+      }
+    }
+  }
+}

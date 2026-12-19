@@ -1,0 +1,28 @@
+{
+  "id": "E108",
+  "comparison": "OK",
+  "failed": [],
+  "suites": {
+    "bridge": {
+      "checks": {
+        "E108 pole": true
+      },
+      "measurements": {
+        "temporal_and_speed": [
+          [
+            1.25,
+            0.5999999999395378
+          ],
+          [
+            1.25,
+            0.7999999999813711
+          ],
+          [
+            1.25,
+            0.9999999999843466
+          ]
+        ]
+      }
+    }
+  }
+}

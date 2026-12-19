@@ -1,0 +1,18 @@
+{
+  "id": "E103",
+  "comparison": "OK",
+  "failed": [],
+  "suites": {
+    "bridge": {
+      "checks": {
+        "E103 oscillator within 0.01 percent of numerical periods": true
+      },
+      "measurements": {
+        "linear_periods": [
+          4.442882938158366,
+          5.403703639262097
+        ]
+      }
+    }
+  }
+}

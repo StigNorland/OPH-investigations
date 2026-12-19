@@ -1,0 +1,12 @@
+{
+  "id": "E337",
+  "comparison": "OK",
+  "failed": [],
+  "suites": {
+    "structure": {
+      "checks": {
+        "E337 three vector copies": true
+      }
+    }
+  }
+}

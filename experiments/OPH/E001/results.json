@@ -1,0 +1,31 @@
+{
+  "id": "E001",
+  "comparison": "OK",
+  "failed": [],
+  "suites": {
+    "geometry": {
+      "checks": {
+        "E001 seam counts": true,
+        "E001 volume and area": true
+      },
+      "measurements": {
+        "cuts": [
+          10,
+          18
+        ]
+      }
+    },
+    "audit": {
+      "checks": {
+        "entropy": true
+      },
+      "measurements": {
+        "observed/arithmetic": {
+          "entropy": 2.422811832607953,
+          "cutoff_lower": 0.06885088656361406,
+          "finite_claim": 0.06738604281361406
+        }
+      }
+    }
+  }
+}

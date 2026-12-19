@@ -1,0 +1,30 @@
+{
+  "id": "E022",
+  "comparison": "OK",
+  "failed": [],
+  "suites": {
+    "fermions": {
+      "checks": {
+        "E022 Gram": true,
+        "E022 conditional cutoff": true
+      },
+      "measurements": {
+        "conditional_lower": 0.06738604281361406
+      }
+    },
+    "audit": {
+      "checks": {
+        "exchange": true
+      },
+      "measurements": {
+        "observed/exchange_norms": {
+          "3": 0.0020505386232013813,
+          "4": 0.002049538625558113,
+          "5": 0.002049574957241727,
+          "6": 0.0020495737085282897,
+          "8": 0.0020495737481142913
+        }
+      }
+    }
+  }
+}

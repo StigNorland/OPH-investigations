@@ -1,0 +1,19 @@
+{
+  "id": "E021",
+  "comparison": "OK",
+  "failed": [],
+  "suites": {
+    "fermions": {
+      "checks": {
+        "E021 contact sector": true,
+        "E021 reduced inverse": true,
+        "E021 exchange": true,
+        "E021 reference": true
+      },
+      "measurements": {
+        "relative_contact_error": 2.102965220121779e-15,
+        "reference_error_bound": 0.02704729569987172
+      }
+    }
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "id": "E062",
+  "comparison": "OK",
+  "failed": [],
+  "suites": {
+    "waves": {
+      "checks": {
+        "E062 locking": true
+      }
+    }
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "id": "E313",
+  "comparison": "OK",
+  "failed": [],
+  "suites": {
+    "structure": {
+      "checks": {
+        "E313 trial profile": true
+      },
+      "measurements": {
+        "trial_soliton_A_B_radius_energy": [
+          50.69303871694058,
+          106.91398949538753,
+          1.4522557517801349,
+          147.23851410378003
+        ]
+      }
+    }
+  }
+}

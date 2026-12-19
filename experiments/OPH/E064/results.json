@@ -1,0 +1,12 @@
+{
+  "id": "E064",
+  "comparison": "OK",
+  "failed": [],
+  "suites": {
+    "waves": {
+      "checks": {
+        "E064 local massive mode": true
+      }
+    }
+  }
+}

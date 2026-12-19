@@ -1,0 +1,15 @@
+{
+  "id": "E033b",
+  "comparison": "OK",
+  "failed": [],
+  "suites": {
+    "response": {
+      "checks": {
+        "E033b link readout arithmetic": true
+      },
+      "measurements": {
+        "information_bits": 0.004179242496952486
+      }
+    }
+  }
+}

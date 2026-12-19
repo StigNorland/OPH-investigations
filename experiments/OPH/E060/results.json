@@ -1,0 +1,21 @@
+{
+  "id": "E060",
+  "comparison": "OK",
+  "failed": [],
+  "suites": {
+    "waves": {
+      "checks": {
+        "E046 E060 restricted Einstein combination": true
+      },
+      "measurements": {
+        "gauge_divergence_singular_values": [
+          1472.6346083298054,
+          856.043366439591,
+          545.1752011968264,
+          249.11255513139582,
+          1.459605074414085e-13
+        ]
+      }
+    }
+  }
+}

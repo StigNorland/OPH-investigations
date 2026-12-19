@@ -16,7 +16,19 @@ from verify import ROOT, verify
 
 class Archive(unittest.TestCase):
     def test_intact(self):
-        self.assertEqual(verify(), 313)
+        original = (ROOT / "docs/ARCHIVE-ORIGINAL.sha256").read_text().splitlines()
+        self.assertEqual(len(original), 313)
+        for line in original:
+            digest, name = line.split("  ", 1)
+            path = ROOT / name
+            if path.name == "README.md":
+                path = path.with_name("ORIGINAL.md")
+            self.assertEqual(
+                hashlib.sha256(path.read_bytes()).hexdigest(), digest, name
+            )
+        self.assertEqual(
+            verify(), 313 + len(list((ROOT / "archive").rglob("README.md")))
+        )
 
     def test_changed_missing_extra_and_duplicate(self):
         with tempfile.TemporaryDirectory() as d:
@@ -94,7 +106,18 @@ class SavedResults(unittest.TestCase):
             env = json.loads(path.read_text())
             for name, sha in env["sha256"].items():
                 self.assertEqual(
-                    hashlib.sha256((ROOT / name).read_bytes()).hexdigest(), sha, name
+                    hashlib.sha256(
+                        (
+                            ROOT
+                            / (
+                                "docs/ARCHIVE-ORIGINAL.sha256"
+                                if name == "SHA256SUMS"
+                                else name
+                            )
+                        ).read_bytes()
+                    ).hexdigest(),
+                    sha,
+                    name,
                 )
             for key in env["suites"]:
                 self.assertNotIn(key, seen)

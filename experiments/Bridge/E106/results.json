@@ -1,0 +1,12 @@
+{
+  "id": "E106",
+  "comparison": "OK",
+  "failed": [],
+  "suites": {
+    "bridge": {
+      "checks": {
+        "E106 decay and oscillation": true
+      }
+    }
+  }
+}

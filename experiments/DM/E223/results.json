@@ -1,0 +1,12 @@
+{
+  "id": "E223",
+  "comparison": "OK",
+  "failed": [],
+  "suites": {
+    "scaling": {
+      "checks": {
+        "E223 positive exchange": true
+      }
+    }
+  }
+}
